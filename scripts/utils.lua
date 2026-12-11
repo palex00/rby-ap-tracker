@@ -121,9 +121,9 @@ function get_ap_locations()
 end
 
 function trainersanity_init(locations)
-    -- trainersanity checks have ids in the range 172000215-172000531
-    local start_index = 172000215
-    local end_index = 172000531
+    -- trainersanity checks have ids in the range 216-532
+    local start_index = 216
+    local end_index = 532
     local total = 0
     
     for i = start_index, end_index do
@@ -150,7 +150,7 @@ function dexsanity_init(locations)
 	for i = 1, 151 do
     
         --check to see if the dexsanity location exists in the list of all checks
-		local dexID = i + 172000548
+		local dexID = i + 549
 		local check_exists = locations[dexID]
         local obj = Tracker:FindObjectForCode("dexsanity_".. i)
         

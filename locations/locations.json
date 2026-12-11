@@ -224,7 +224,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Vermilion City/Gym - Rocker",
-                            "show_items, trainer_172000481, ^$uncleared|Kanto/Vermilion City/Gym - Rocker"
+                            "show_items, trainer_482, ^$uncleared|Kanto/Vermilion City/Gym - Rocker"
                         ]
                     },
                     {
@@ -237,7 +237,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Vermilion City/Gym - Sailor",
-                            "show_items, trainer_172000480, ^$uncleared|Kanto/Vermilion City/Gym - Sailor"
+                            "show_items, trainer_481, ^$uncleared|Kanto/Vermilion City/Gym - Sailor"
                         ]
                     },
                     {
@@ -250,7 +250,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Vermilion City/Gym - Gentleman",
-                            "show_items, trainer_172000482, ^$uncleared|Kanto/Vermilion City/Gym - Gentleman"
+                            "show_items, trainer_483, ^$uncleared|Kanto/Vermilion City/Gym - Gentleman"
                         ]
                     },
                     {
@@ -518,7 +518,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Fuchsia City/Gym - Juggler 1",
-                            "show_items, trainer_172000467, ^$uncleared|Kanto/Fuchsia City/Gym - Juggler 1"
+                            "show_items, trainer_468, ^$uncleared|Kanto/Fuchsia City/Gym - Juggler 1"
                         ]
                     },
                     {
@@ -531,7 +531,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Fuchsia City/Gym - Juggler 2",
-                            "show_items, trainer_172000468, ^$uncleared|Kanto/Fuchsia City/Gym - Juggler 2"
+                            "show_items, trainer_469, ^$uncleared|Kanto/Fuchsia City/Gym - Juggler 2"
                         ]
                     },
                     {
@@ -544,7 +544,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Fuchsia City/Gym - Juggler 3",
-                            "show_items, trainer_172000469, ^$uncleared|Kanto/Fuchsia City/Gym - Juggler 3"
+                            "show_items, trainer_470, ^$uncleared|Kanto/Fuchsia City/Gym - Juggler 3"
                         ]
                     },
                     {
@@ -557,7 +557,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Fuchsia City/Gym - Tamer 1",
-                            "show_items, trainer_172000470, ^$uncleared|Kanto/Fuchsia City/Gym - Tamer 1"
+                            "show_items, trainer_471, ^$uncleared|Kanto/Fuchsia City/Gym - Tamer 1"
                         ]
                     },
                     {
@@ -570,7 +570,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Fuchsia City/Gym - Juggler 4",
-                            "show_items, trainer_172000472, ^$uncleared|Kanto/Fuchsia City/Gym - Juggler 4"
+                            "show_items, trainer_473, ^$uncleared|Kanto/Fuchsia City/Gym - Juggler 4"
                         ]
                     },
                     {
@@ -583,7 +583,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Fuchsia City/Gym - Tamer 2",
-                            "show_items, trainer_172000471, ^$uncleared|Kanto/Fuchsia City/Gym - Tamer 2"
+                            "show_items, trainer_472, ^$uncleared|Kanto/Fuchsia City/Gym - Tamer 2"
                         ]
                     },
                     {
@@ -667,7 +667,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 12 South/Rocker",
-                            "show_items, trainer_172000389, ^$uncleared|Kanto/Route 12 South/Rocker"
+                            "show_items, trainer_390, ^$uncleared|Kanto/Route 12 South/Rocker"
                         ]
                     },
                     {
@@ -680,7 +680,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 12 South/Fisherman 5",
-                            "show_items, trainer_172000391, ^$uncleared|Kanto/Route 12 South/Fisherman 5"
+                            "show_items, trainer_392, ^$uncleared|Kanto/Route 12 South/Fisherman 5"
                         ]
                     },
                     {
@@ -703,7 +703,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 12 South/Jr. Trainer M",
-                            "show_items, trainer_172000390, ^$uncleared|Kanto/Route 12 South/Jr. Trainer M"
+                            "show_items, trainer_391, ^$uncleared|Kanto/Route 12 South/Jr. Trainer M"
                         ]
                     },
                     {
@@ -1666,7 +1666,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Celadon City/Gym - Lass 1",
-                            "show_items, trainer_172000473, ^$uncleared|Kanto/Celadon City/Gym - Lass 1"
+                            "show_items, trainer_474, ^$uncleared|Kanto/Celadon City/Gym - Lass 1"
                         ]
                     },
                     {
@@ -1679,7 +1679,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Celadon City/Gym - Beauty 1",
-                            "show_items, trainer_172000474, ^$uncleared|Kanto/Celadon City/Gym - Beauty 1"
+                            "show_items, trainer_475, ^$uncleared|Kanto/Celadon City/Gym - Beauty 1"
                         ]
                     },
                     {
@@ -1692,7 +1692,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Celadon City/Gym - Beauty 2",
-                            "show_items, trainer_172000475, ^$uncleared|Kanto/Celadon City/Gym - Beauty 2"
+                            "show_items, trainer_476, ^$uncleared|Kanto/Celadon City/Gym - Beauty 2"
                         ]
                     },
                     {
@@ -1703,7 +1703,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Celadon City/Gym - Cool Trainer F",
-                            "show_items, trainer_172000478, ^$uncleared|Kanto/Celadon City/Gym - Cool Trainer F"
+                            "show_items, trainer_479, ^$uncleared|Kanto/Celadon City/Gym - Cool Trainer F"
                         ]
                     },
                     {
@@ -1716,7 +1716,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Celadon City/Gym - Lass 2",
-                            "show_items, trainer_172000477, ^$uncleared|Kanto/Celadon City/Gym - Lass 2"
+                            "show_items, trainer_478, ^$uncleared|Kanto/Celadon City/Gym - Lass 2"
                         ]
                     },
                     {
@@ -1763,7 +1763,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Celadon City/Gym - Jr. Trainer F",
-                            "show_items, trainer_172000476, ^$uncleared|Kanto/Celadon City/Gym - Jr. Trainer F"
+                            "show_items, trainer_477, ^$uncleared|Kanto/Celadon City/Gym - Jr. Trainer F"
                         ]
                     },
                     {
@@ -1776,7 +1776,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Celadon City/Gym - Beauty 3",
-                            "show_items, trainer_172000479, ^$uncleared|Kanto/Celadon City/Gym - Beauty 3"
+                            "show_items, trainer_480, ^$uncleared|Kanto/Celadon City/Gym - Beauty 3"
                         ]
                     }
                 ],
@@ -2004,7 +2004,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Viridian City/Gym - Blackbelt 2",
-                            "show_items, trainer_172000506, ^$uncleared|Kanto/Viridian City/Gym - Blackbelt 2"
+                            "show_items, trainer_507, ^$uncleared|Kanto/Viridian City/Gym - Blackbelt 2"
                         ]
                     },
                     {
@@ -2017,7 +2017,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Viridian City/Gym - Cooltrainer M 2",
-                            "show_items, trainer_172000505, ^$uncleared|Kanto/Viridian City/Gym - Cooltrainer M 2"
+                            "show_items, trainer_506, ^$uncleared|Kanto/Viridian City/Gym - Cooltrainer M 2"
                         ]
                     },
                     {
@@ -2030,7 +2030,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Viridian City/Gym - Tamer 1",
-                            "show_items, trainer_172000502, ^$uncleared|Kanto/Viridian City/Gym - Tamer 1"
+                            "show_items, trainer_503, ^$uncleared|Kanto/Viridian City/Gym - Tamer 1"
                         ]
                     },
                     {
@@ -2043,7 +2043,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Viridian City/Gym - Cooltrainer M 3",
-                            "show_items, trainer_172000509, ^$uncleared|Kanto/Viridian City/Gym - Cooltrainer M 3"
+                            "show_items, trainer_510, ^$uncleared|Kanto/Viridian City/Gym - Cooltrainer M 3"
                         ]
                     },
                     {
@@ -2056,7 +2056,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Viridian City/Gym - Tamer 2",
-                            "show_items, trainer_172000507, ^$uncleared|Kanto/Viridian City/Gym - Tamer 2"
+                            "show_items, trainer_508, ^$uncleared|Kanto/Viridian City/Gym - Tamer 2"
                         ]
                     },
                     {
@@ -2069,7 +2069,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Viridian City/Gym - Blackbelt 3",
-                            "show_items, trainer_172000508, ^$uncleared|Kanto/Viridian City/Gym - Blackbelt 3"
+                            "show_items, trainer_509, ^$uncleared|Kanto/Viridian City/Gym - Blackbelt 3"
                         ]
                     },
                     {
@@ -2082,7 +2082,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Viridian City/Gym - Blackbelt 1",
-                            "show_items, trainer_172000503, ^$uncleared|Kanto/Viridian City/Gym - Blackbelt 1"
+                            "show_items, trainer_504, ^$uncleared|Kanto/Viridian City/Gym - Blackbelt 1"
                         ]
                     },
                     {
@@ -2095,7 +2095,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Viridian City/Gym - Cooltrainer M 1",
-                            "show_items, trainer_172000504, ^$uncleared|Kanto/Viridian City/Gym - Cooltrainer M 1"
+                            "show_items, trainer_505, ^$uncleared|Kanto/Viridian City/Gym - Cooltrainer M 1"
                         ]
                     },
                     {
@@ -2502,7 +2502,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pewter City/Gym - Jr. Trainer M",
-                            "show_items, trainer_172000501, ^$uncleared|Kanto/Pewter City/Gym - Jr. Trainer M"
+                            "show_items, trainer_502, ^$uncleared|Kanto/Pewter City/Gym - Jr. Trainer M"
                         ]
                     },
                     {
@@ -2803,7 +2803,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Cerulean City/Gym - Swimmer",
-                            "show_items, trainer_172000499, ^$uncleared|Kanto/Cerulean City/Gym - Swimmer"
+                            "show_items, trainer_500, ^$uncleared|Kanto/Cerulean City/Gym - Swimmer"
                         ]
                     },
                     {
@@ -2850,7 +2850,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Cerulean City/Gym - Jr. Trainer F",
-                            "show_items, trainer_172000500, ^$uncleared|Kanto/Cerulean City/Gym - Jr. Trainer F"
+                            "show_items, trainer_501, ^$uncleared|Kanto/Cerulean City/Gym - Jr. Trainer F"
                         ]
                     },
                     {
@@ -2911,7 +2911,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 24/Bug Catcher",
-                            "show_items, trainer_172000301, ^$uncleared|Kanto/Route 24/Bug Catcher"
+                            "show_items, trainer_302, ^$uncleared|Kanto/Route 24/Bug Catcher"
                         ]
                     },
                     {
@@ -2924,7 +2924,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 24/Lass 1",
-                            "show_items, trainer_172000302, ^$uncleared|Kanto/Route 24/Lass 1"
+                            "show_items, trainer_303, ^$uncleared|Kanto/Route 24/Lass 1"
                         ]
                     },
                     {
@@ -2937,7 +2937,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 24/Youngster",
-                            "show_items, trainer_172000303, ^$uncleared|Kanto/Route 24/Youngster"
+                            "show_items, trainer_304, ^$uncleared|Kanto/Route 24/Youngster"
                         ]
                     },
                     {
@@ -2950,7 +2950,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 24/Lass 2",
-                            "show_items, trainer_172000304, ^$uncleared|Kanto/Route 24/Lass 2"
+                            "show_items, trainer_305, ^$uncleared|Kanto/Route 24/Lass 2"
                         ]
                     },
                     {
@@ -2963,7 +2963,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 24/Jr. Trainer M 1",
-                            "show_items, trainer_172000305, ^$uncleared|Kanto/Route 24/Jr. Trainer M 1"
+                            "show_items, trainer_306, ^$uncleared|Kanto/Route 24/Jr. Trainer M 1"
                         ]
                     },
                     {
@@ -2986,7 +2986,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 24/Jr. Trainer M 2",
-                            "show_items, trainer_172000306, ^$uncleared|Kanto/Route 24/Jr. Trainer M 2"
+                            "show_items, trainer_307, ^$uncleared|Kanto/Route 24/Jr. Trainer M 2"
                         ]
                     },
                     {
@@ -3059,7 +3059,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 25/Hiker 1",
-                            "show_items, trainer_172000292, ^$uncleared|Kanto/Route 25/Hiker 1"
+                            "show_items, trainer_293, ^$uncleared|Kanto/Route 25/Hiker 1"
                         ]
                     },
                     {
@@ -3082,7 +3082,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 25/Youngster 1",
-                            "show_items, trainer_172000293, ^$uncleared|Kanto/Route 25/Youngster 1"
+                            "show_items, trainer_294, ^$uncleared|Kanto/Route 25/Youngster 1"
                         ]
                     },
                     {
@@ -3095,7 +3095,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 25/Hiker 2",
-                            "show_items, trainer_172000294, ^$uncleared|Kanto/Route 25/Hiker 2"
+                            "show_items, trainer_295, ^$uncleared|Kanto/Route 25/Hiker 2"
                         ]
                     },
                     {
@@ -3108,7 +3108,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 25/Youngster 2",
-                            "show_items, trainer_172000295, ^$uncleared|Kanto/Route 25/Youngster 2"
+                            "show_items, trainer_296, ^$uncleared|Kanto/Route 25/Youngster 2"
                         ]
                     },
                     {
@@ -3121,7 +3121,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 25/Lass 1",
-                            "show_items, trainer_172000296, ^$uncleared|Kanto/Route 25/Lass 1"
+                            "show_items, trainer_297, ^$uncleared|Kanto/Route 25/Lass 1"
                         ]
                     },
                     {
@@ -3134,7 +3134,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 25/Hiker 3",
-                            "show_items, trainer_172000297, ^$uncleared|Kanto/Route 25/Hiker 3"
+                            "show_items, trainer_298, ^$uncleared|Kanto/Route 25/Hiker 3"
                         ]
                     },
                     {
@@ -3147,7 +3147,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 25/Jr. Trainer M",
-                            "show_items, trainer_172000298, ^$uncleared|Kanto/Route 25/Jr. Trainer M"
+                            "show_items, trainer_299, ^$uncleared|Kanto/Route 25/Jr. Trainer M"
                         ]
                     },
                     {
@@ -3170,7 +3170,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 25/Youngster 3",
-                            "show_items, trainer_172000299, ^$uncleared|Kanto/Route 25/Youngster 3"
+                            "show_items, trainer_300, ^$uncleared|Kanto/Route 25/Youngster 3"
                         ]
                     },
                     {
@@ -3183,7 +3183,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 25/Lass 2",
-                            "show_items, trainer_172000300, ^$uncleared|Kanto/Route 25/Lass 2"
+                            "show_items, trainer_301, ^$uncleared|Kanto/Route 25/Lass 2"
                         ]
                     },
                     {
@@ -3443,7 +3443,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 12 North/Fisherman 1",
-                            "show_items, trainer_172000385, ^$uncleared|Kanto/Route 12 North/Fisherman 1"
+                            "show_items, trainer_386, ^$uncleared|Kanto/Route 12 North/Fisherman 1"
                         ]
                     },
                     {
@@ -3466,7 +3466,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 12 North/Fisherman 3",
-                            "show_items, trainer_172000387, ^$uncleared|Kanto/Route 12 North/Fisherman 3"
+                            "show_items, trainer_388, ^$uncleared|Kanto/Route 12 North/Fisherman 3"
                         ]
                     },
                     {
@@ -3479,7 +3479,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 12 North/Fisherman 2",
-                            "show_items, trainer_172000386, ^$uncleared|Kanto/Route 12 North/Fisherman 2"
+                            "show_items, trainer_387, ^$uncleared|Kanto/Route 12 North/Fisherman 2"
                         ]
                     },
                     {
@@ -3492,7 +3492,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 12 North/Fisherman 4",
-                            "show_items, trainer_172000388, ^$uncleared|Kanto/Route 12 North/Fisherman 4"
+                            "show_items, trainer_389, ^$uncleared|Kanto/Route 12 North/Fisherman 4"
                         ]
                     },
                     {
@@ -3848,7 +3848,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 1F - 6F/2F - Rocket 1",
-                            "show_items, trainer_172000247, ^$uncleared|Kanto/Silph Co 1F - 6F/2F - Rocket 1"
+                            "show_items, trainer_248, ^$uncleared|Kanto/Silph Co 1F - 6F/2F - Rocket 1"
                         ]
                     },
                     {
@@ -3861,7 +3861,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 1F - 6F/2F - Rocket 2",
-                            "show_items, trainer_172000248, ^$uncleared|Kanto/Silph Co 1F - 6F/2F - Rocket 2"
+                            "show_items, trainer_249, ^$uncleared|Kanto/Silph Co 1F - 6F/2F - Rocket 2"
                         ]
                     },
                     {
@@ -3874,7 +3874,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 1F - 6F/2F - Scientist 1",
-                            "show_items, trainer_172000249, ^$uncleared|Kanto/Silph Co 1F - 6F/2F - Scientist 1"
+                            "show_items, trainer_250, ^$uncleared|Kanto/Silph Co 1F - 6F/2F - Scientist 1"
                         ]
                     },
                     {
@@ -3887,7 +3887,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 1F - 6F/2F - Scientist 2",
-                            "show_items, trainer_172000250, ^$uncleared|Kanto/Silph Co 1F - 6F/2F - Scientist 2"
+                            "show_items, trainer_251, ^$uncleared|Kanto/Silph Co 1F - 6F/2F - Scientist 2"
                         ]
                     },
                     {
@@ -4020,7 +4020,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 1F - 6F/3F - Rocket",
-                            "show_items, trainer_172000246, ^$uncleared|Kanto/Silph Co 1F - 6F/3F - Rocket"
+                            "show_items, trainer_247, ^$uncleared|Kanto/Silph Co 1F - 6F/3F - Rocket"
                         ]
                     },
                     {
@@ -4033,7 +4033,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 1F - 6F/3F - Scientist",
-                            "show_items, trainer_172000245, ^$uncleared|Kanto/Silph Co 1F - 6F/3F - Scientist"
+                            "show_items, trainer_246, ^$uncleared|Kanto/Silph Co 1F - 6F/3F - Scientist"
                         ]
                     },
                     {
@@ -4133,7 +4133,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 1F - 6F/4F - Rocket 1",
-                            "show_items, trainer_172000242, ^$uncleared|Kanto/Silph Co 1F - 6F/4F - Rocket 1"
+                            "show_items, trainer_243, ^$uncleared|Kanto/Silph Co 1F - 6F/4F - Rocket 1"
                         ]
                     },
                     {
@@ -4146,7 +4146,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 1F - 6F/4F - Rocket 2",
-                            "show_items, trainer_172000243, ^$uncleared|Kanto/Silph Co 1F - 6F/4F - Rocket 2"
+                            "show_items, trainer_244, ^$uncleared|Kanto/Silph Co 1F - 6F/4F - Rocket 2"
                         ]
                     },
                     {
@@ -4159,7 +4159,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 1F - 6F/4F - Scientist",
-                            "show_items, trainer_172000244, ^$uncleared|Kanto/Silph Co 1F - 6F/4F - Scientist"
+                            "show_items, trainer_245, ^$uncleared|Kanto/Silph Co 1F - 6F/4F - Scientist"
                         ]
                     },
                     {
@@ -4300,7 +4300,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 1F - 6F/5F - Scientist",
-                            "show_items, trainer_172000240, ^$uncleared|Kanto/Silph Co 1F - 6F/5F - Scientist"
+                            "show_items, trainer_241, ^$uncleared|Kanto/Silph Co 1F - 6F/5F - Scientist"
                         ]
                     },
                     {
@@ -4323,7 +4323,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 1F - 6F/5F - Rocket 2",
-                            "show_items, trainer_172000241, ^$uncleared|Kanto/Silph Co 1F - 6F/5F - Rocket 2"
+                            "show_items, trainer_242, ^$uncleared|Kanto/Silph Co 1F - 6F/5F - Rocket 2"
                         ]
                     },
                     {
@@ -4336,7 +4336,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 1F - 6F/5F - Rocket 1",
-                            "show_items, trainer_172000238, ^$uncleared|Kanto/Silph Co 1F - 6F/5F - Rocket 1"
+                            "show_items, trainer_239, ^$uncleared|Kanto/Silph Co 1F - 6F/5F - Rocket 1"
                         ]
                     },
                     {
@@ -4359,7 +4359,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 1F - 6F/5F - Juggler",
-                            "show_items, trainer_172000239, ^$uncleared|Kanto/Silph Co 1F - 6F/5F - Juggler"
+                            "show_items, trainer_240, ^$uncleared|Kanto/Silph Co 1F - 6F/5F - Juggler"
                         ]
                     },
                     {
@@ -4448,7 +4448,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 1F - 6F/6F - Rocket 1",
-                            "show_items, trainer_172000235, ^$uncleared|Kanto/Silph Co 1F - 6F/6F - Rocket 1"
+                            "show_items, trainer_236, ^$uncleared|Kanto/Silph Co 1F - 6F/6F - Rocket 1"
                         ]
                     },
                     {
@@ -4472,7 +4472,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 1F - 6F/6F - Scientist",
-                            "show_items, trainer_172000236, ^$uncleared|Kanto/Silph Co 1F - 6F/6F - Scientist"
+                            "show_items, trainer_237, ^$uncleared|Kanto/Silph Co 1F - 6F/6F - Scientist"
                         ]
                     },
                     {
@@ -4485,7 +4485,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 1F - 6F/6F - Rocket 2",
-                            "show_items, trainer_172000237, ^$uncleared|Kanto/Silph Co 1F - 6F/6F - Rocket 2"
+                            "show_items, trainer_238, ^$uncleared|Kanto/Silph Co 1F - 6F/6F - Rocket 2"
                         ]
                     },
                     {
@@ -4575,7 +4575,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/11F - Rocket 2",
-                            "show_items, trainer_172000222, ^$uncleared|Kanto/Silph Co 7F - 11F/11F - Rocket 2"
+                            "show_items, trainer_223, ^$uncleared|Kanto/Silph Co 7F - 11F/11F - Rocket 2"
                         ]
                     },
                     {
@@ -4663,7 +4663,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/7F - Rocket 3",
-                            "show_items, trainer_172000234, ^$uncleared|Kanto/Silph Co 7F - 11F/7F - Rocket 3"
+                            "show_items, trainer_235, ^$uncleared|Kanto/Silph Co 7F - 11F/7F - Rocket 3"
                         ]
                     },
                     {
@@ -4686,7 +4686,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/7F - Rocket 1",
-                            "show_items, trainer_172000231, ^$uncleared|Kanto/Silph Co 7F - 11F/7F - Rocket 1"
+                            "show_items, trainer_232, ^$uncleared|Kanto/Silph Co 7F - 11F/7F - Rocket 1"
                         ]
                     },
                     {
@@ -4699,7 +4699,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/7F - Rocket 2",
-                            "show_items, trainer_172000232, ^$uncleared|Kanto/Silph Co 7F - 11F/7F - Rocket 2"
+                            "show_items, trainer_233, ^$uncleared|Kanto/Silph Co 7F - 11F/7F - Rocket 2"
                         ]
                     },
                     {
@@ -4723,7 +4723,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/7F - Scientist",
-                            "show_items, trainer_172000233, ^$uncleared|Kanto/Silph Co 7F - 11F/7F - Scientist"
+                            "show_items, trainer_234, ^$uncleared|Kanto/Silph Co 7F - 11F/7F - Scientist"
                         ]
                     },
                     {
@@ -4823,7 +4823,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/8F - Rocket 2",
-                            "show_items, trainer_172000229, ^$uncleared|Kanto/Silph Co 7F - 11F/8F - Rocket 2"
+                            "show_items, trainer_230, ^$uncleared|Kanto/Silph Co 7F - 11F/8F - Rocket 2"
                         ]
                     },
                     {
@@ -4836,7 +4836,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/8F - Scientist",
-                            "show_items, trainer_172000230, ^$uncleared|Kanto/Silph Co 7F - 11F/8F - Scientist"
+                            "show_items, trainer_231, ^$uncleared|Kanto/Silph Co 7F - 11F/8F - Scientist"
                         ]
                     },
                     {
@@ -4860,7 +4860,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/8F - Rocket 1",
-                            "show_items, trainer_172000228, ^$uncleared|Kanto/Silph Co 7F - 11F/8F - Rocket 1"
+                            "show_items, trainer_229, ^$uncleared|Kanto/Silph Co 7F - 11F/8F - Rocket 1"
                         ]
                     },
                     {
@@ -4928,7 +4928,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/9F - Rocket 2",
-                            "show_items, trainer_172000227, ^$uncleared|Kanto/Silph Co 7F - 11F/9F - Rocket 2"
+                            "show_items, trainer_228, ^$uncleared|Kanto/Silph Co 7F - 11F/9F - Rocket 2"
                         ]
                     },
                     {
@@ -4962,7 +4962,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/9F - Rocket 1",
-                            "show_items, trainer_172000225, ^$uncleared|Kanto/Silph Co 7F - 11F/9F - Rocket 1"
+                            "show_items, trainer_226, ^$uncleared|Kanto/Silph Co 7F - 11F/9F - Rocket 1"
                         ]
                     },
                     {
@@ -4975,7 +4975,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/9F - Scientist",
-                            "show_items, trainer_172000226, ^$uncleared|Kanto/Silph Co 7F - 11F/9F - Scientist"
+                            "show_items, trainer_227, ^$uncleared|Kanto/Silph Co 7F - 11F/9F - Scientist"
                         ]
                     },
                     {
@@ -5054,7 +5054,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/10F - Scientist",
-                            "show_items, trainer_172000223, ^$uncleared|Kanto/Silph Co 7F - 11F/10F - Scientist"
+                            "show_items, trainer_224, ^$uncleared|Kanto/Silph Co 7F - 11F/10F - Scientist"
                         ]
                     },
                     {
@@ -5078,7 +5078,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/10F - Rocket",
-                            "show_items, trainer_172000224, ^$uncleared|Kanto/Silph Co 7F - 11F/10F - Rocket"
+                            "show_items, trainer_225, ^$uncleared|Kanto/Silph Co 7F - 11F/10F - Rocket"
                         ]
                     },
                     {
@@ -5143,7 +5143,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/11F - Rocket 1",
-                            "show_items, trainer_172000221, ^$uncleared|Kanto/Silph Co 7F - 11F/11F - Rocket 1"
+                            "show_items, trainer_222, ^$uncleared|Kanto/Silph Co 7F - 11F/11F - Rocket 1"
                         ]
                     },
                     {
@@ -5290,7 +5290,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 16/Biker 1",
-                            "show_items, trainer_172000349, ^$uncleared|Kanto/Route 16/Biker 1"
+                            "show_items, trainer_350, ^$uncleared|Kanto/Route 16/Biker 1"
                         ]
                     },
                     {
@@ -5303,7 +5303,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 16/Cue Ball 1",
-                            "show_items, trainer_172000350, ^$uncleared|Kanto/Route 16/Cue Ball 1"
+                            "show_items, trainer_351, ^$uncleared|Kanto/Route 16/Cue Ball 1"
                         ]
                     },
                     {
@@ -5316,7 +5316,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 16/Cue Ball 2",
-                            "show_items, trainer_172000351, ^$uncleared|Kanto/Route 16/Cue Ball 2"
+                            "show_items, trainer_352, ^$uncleared|Kanto/Route 16/Cue Ball 2"
                         ]
                     },
                     {
@@ -5329,7 +5329,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 16/Biker 2",
-                            "show_items, trainer_172000352, ^$uncleared|Kanto/Route 16/Biker 2"
+                            "show_items, trainer_353, ^$uncleared|Kanto/Route 16/Biker 2"
                         ]
                     },
                     {
@@ -5342,7 +5342,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 16/Cue Ball 3",
-                            "show_items, trainer_172000353, ^$uncleared|Kanto/Route 16/Cue Ball 3"
+                            "show_items, trainer_354, ^$uncleared|Kanto/Route 16/Cue Ball 3"
                         ]
                     },
                     {
@@ -5355,7 +5355,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 16/Biker 3",
-                            "show_items, trainer_172000354, ^$uncleared|Kanto/Route 16/Biker 3"
+                            "show_items, trainer_355, ^$uncleared|Kanto/Route 16/Biker 3"
                         ]
                     },
                     {
@@ -5516,7 +5516,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 15/Jr. Trainer F 2",
-                            "show_items, trainer_172000357, ^$uncleared|Kanto/Route 15/Jr. Trainer F 2"
+                            "show_items, trainer_358, ^$uncleared|Kanto/Route 15/Jr. Trainer F 2"
                         ]
                     },
                     {
@@ -5529,7 +5529,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 15/Beauty 1",
-                            "show_items, trainer_172000356, ^$uncleared|Kanto/Route 15/Beauty 1"
+                            "show_items, trainer_357, ^$uncleared|Kanto/Route 15/Beauty 1"
                         ]
                     },
                     {
@@ -5542,7 +5542,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 15/Biker 1",
-                            "show_items, trainer_172000358, ^$uncleared|Kanto/Route 15/Biker 1"
+                            "show_items, trainer_359, ^$uncleared|Kanto/Route 15/Biker 1"
                         ]
                     },
                     {
@@ -5555,7 +5555,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 15/Biker 2",
-                            "show_items, trainer_172000359, ^$uncleared|Kanto/Route 15/Biker 2"
+                            "show_items, trainer_360, ^$uncleared|Kanto/Route 15/Biker 2"
                         ]
                     },
                     {
@@ -5568,7 +5568,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 15/Beauty 2",
-                            "show_items, trainer_172000361, ^$uncleared|Kanto/Route 15/Beauty 2"
+                            "show_items, trainer_362, ^$uncleared|Kanto/Route 15/Beauty 2"
                         ]
                     },
                     {
@@ -5581,7 +5581,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 15/Jr. Trainer F 1",
-                            "show_items, trainer_172000355, ^$uncleared|Kanto/Route 15/Jr. Trainer F 1"
+                            "show_items, trainer_356, ^$uncleared|Kanto/Route 15/Jr. Trainer F 1"
                         ]
                     },
                     {
@@ -5594,7 +5594,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 15/Jr. Trainer F 3",
-                            "show_items, trainer_172000360, ^$uncleared|Kanto/Route 15/Jr. Trainer F 3"
+                            "show_items, trainer_361, ^$uncleared|Kanto/Route 15/Jr. Trainer F 3"
                         ]
                     },
                     {
@@ -5607,7 +5607,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 15/Bird Keeper 1",
-                            "show_items, trainer_172000362, ^$uncleared|Kanto/Route 15/Bird Keeper 1"
+                            "show_items, trainer_363, ^$uncleared|Kanto/Route 15/Bird Keeper 1"
                         ]
                     },
                     {
@@ -5620,7 +5620,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 15/Bird Keeper 2",
-                            "show_items, trainer_172000363, ^$uncleared|Kanto/Route 15/Bird Keeper 2"
+                            "show_items, trainer_364, ^$uncleared|Kanto/Route 15/Bird Keeper 2"
                         ]
                     },
                     {
@@ -5643,7 +5643,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 15/Jr. Trainer F 4",
-                            "show_items, trainer_172000364, ^$uncleared|Kanto/Route 15/Jr. Trainer F 4"
+                            "show_items, trainer_365, ^$uncleared|Kanto/Route 15/Jr. Trainer F 4"
                         ]
                     },
                     {
@@ -6500,7 +6500,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Cinnabar Island/Gym - Burglar 1",
-                            "show_items, trainer_172000525, ^$uncleared|Kanto/Cinnabar Island/Gym - Burglar 1"
+                            "show_items, trainer_526, ^$uncleared|Kanto/Cinnabar Island/Gym - Burglar 1"
                         ]
                     },
                     {
@@ -6513,7 +6513,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Cinnabar Island/Gym - Super Nerd 1",
-                            "show_items, trainer_172000526, ^$uncleared|Kanto/Cinnabar Island/Gym - Super Nerd 1"
+                            "show_items, trainer_527, ^$uncleared|Kanto/Cinnabar Island/Gym - Super Nerd 1"
                         ]
                     },
                     {
@@ -6526,7 +6526,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Cinnabar Island/Gym - Super Nerd 2",
-                            "show_items, trainer_172000527, ^$uncleared|Kanto/Cinnabar Island/Gym - Super Nerd 2"
+                            "show_items, trainer_528, ^$uncleared|Kanto/Cinnabar Island/Gym - Super Nerd 2"
                         ]
                     },
                     {
@@ -6539,7 +6539,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Cinnabar Island/Gym - Burglar 2",
-                            "show_items, trainer_172000528, ^$uncleared|Kanto/Cinnabar Island/Gym - Burglar 2"
+                            "show_items, trainer_529, ^$uncleared|Kanto/Cinnabar Island/Gym - Burglar 2"
                         ]
                     },
                     {
@@ -6552,7 +6552,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Cinnabar Island/Gym - Super Nerd 3",
-                            "show_items, trainer_172000529, ^$uncleared|Kanto/Cinnabar Island/Gym - Super Nerd 3"
+                            "show_items, trainer_530, ^$uncleared|Kanto/Cinnabar Island/Gym - Super Nerd 3"
                         ]
                     },
                     {
@@ -6565,7 +6565,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Cinnabar Island/Gym - Burglar 3",
-                            "show_items, trainer_172000530, ^$uncleared|Kanto/Cinnabar Island/Gym - Burglar 3"
+                            "show_items, trainer_531, ^$uncleared|Kanto/Cinnabar Island/Gym - Burglar 3"
                         ]
                     },
                     {
@@ -6578,7 +6578,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Cinnabar Island/Gym - Super Nerd 4",
-                            "show_items, trainer_172000531, ^$uncleared|Kanto/Cinnabar Island/Gym - Super Nerd 4"
+                            "show_items, trainer_532, ^$uncleared|Kanto/Cinnabar Island/Gym - Super Nerd 4"
                         ]
                     },
                     {
@@ -6880,7 +6880,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Saffron City/Fighting Dojo - Blackbelt 1",
-                            "show_items, trainer_172000463, ^$uncleared|Kanto/Saffron City/Fighting Dojo - Blackbelt 1"
+                            "show_items, trainer_464, ^$uncleared|Kanto/Saffron City/Fighting Dojo - Blackbelt 1"
                         ]
                     },
                     {
@@ -6893,7 +6893,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Saffron City/Fighting Dojo - Blackbelt 2",
-                            "show_items, trainer_172000464, ^$uncleared|Kanto/Saffron City/Fighting Dojo - Blackbelt 2"
+                            "show_items, trainer_465, ^$uncleared|Kanto/Saffron City/Fighting Dojo - Blackbelt 2"
                         ]
                     },
                     {
@@ -6906,7 +6906,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Saffron City/Fighting Dojo - Blackbelt 3",
-                            "show_items, trainer_172000465, ^$uncleared|Kanto/Saffron City/Fighting Dojo - Blackbelt 3"
+                            "show_items, trainer_466, ^$uncleared|Kanto/Saffron City/Fighting Dojo - Blackbelt 3"
                         ]
                     },
                     {
@@ -6919,7 +6919,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Saffron City/Fighting Dojo - Blackbelt 4",
-                            "show_items, trainer_172000466, ^$uncleared|Kanto/Saffron City/Fighting Dojo - Blackbelt 4"
+                            "show_items, trainer_467, ^$uncleared|Kanto/Saffron City/Fighting Dojo - Blackbelt 4"
                         ]
                     },
                     {
@@ -7316,7 +7316,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Saffron City/Gym - Psychic 1",
-                            "show_items, trainer_172000456, ^$uncleared|Kanto/Saffron City/Gym - Psychic 1"
+                            "show_items, trainer_457, ^$uncleared|Kanto/Saffron City/Gym - Psychic 1"
                         ]
                     },
                     {
@@ -7329,7 +7329,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Saffron City/Gym - Psychic 2",
-                            "show_items, trainer_172000457, ^$uncleared|Kanto/Saffron City/Gym - Psychic 2"
+                            "show_items, trainer_458, ^$uncleared|Kanto/Saffron City/Gym - Psychic 2"
                         ]
                     },
                     {
@@ -7342,7 +7342,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Saffron City/Gym - Channeler 3",
-                            "show_items, trainer_172000462, ^$uncleared|Kanto/Saffron City/Gym - Channeler 3"
+                            "show_items, trainer_463, ^$uncleared|Kanto/Saffron City/Gym - Channeler 3"
                         ]
                     },
                     {
@@ -7355,7 +7355,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Saffron City/Gym - Channeler 2",
-                            "show_items, trainer_172000461, ^$uncleared|Kanto/Saffron City/Gym - Channeler 2"
+                            "show_items, trainer_462, ^$uncleared|Kanto/Saffron City/Gym - Channeler 2"
                         ]
                     },
                     {
@@ -7368,7 +7368,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Saffron City/Gym - Psychic 3",
-                            "show_items, trainer_172000458, ^$uncleared|Kanto/Saffron City/Gym - Psychic 3"
+                            "show_items, trainer_459, ^$uncleared|Kanto/Saffron City/Gym - Psychic 3"
                         ]
                     },
                     {
@@ -7381,7 +7381,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Saffron City/Gym - Channeler 1",
-                            "show_items, trainer_172000459, ^$uncleared|Kanto/Saffron City/Gym - Channeler 1"
+                            "show_items, trainer_460, ^$uncleared|Kanto/Saffron City/Gym - Channeler 1"
                         ]
                     },
                     {
@@ -7394,7 +7394,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Saffron City/Gym - Psychic 4",
-                            "show_items, trainer_172000460, ^$uncleared|Kanto/Saffron City/Gym - Psychic 4"
+                            "show_items, trainer_461, ^$uncleared|Kanto/Saffron City/Gym - Psychic 4"
                         ]
                     },
                     {
@@ -7543,7 +7543,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 4/Lass",
-                            "show_items, trainer_172000447, ^$uncleared|Kanto/Route 4/Lass"
+                            "show_items, trainer_448, ^$uncleared|Kanto/Route 4/Lass"
                         ]
                     },
                     {
@@ -7616,7 +7616,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 9/Jr. Trainer F 1",
-                            "show_items, trainer_172000423, ^$uncleared|Kanto/Route 9/Jr. Trainer F 1"
+                            "show_items, trainer_424, ^$uncleared|Kanto/Route 9/Jr. Trainer F 1"
                         ]
                     },
                     {
@@ -7639,7 +7639,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 9/Hiker 1",
-                            "show_items, trainer_172000424, ^$uncleared|Kanto/Route 9/Hiker 1"
+                            "show_items, trainer_425, ^$uncleared|Kanto/Route 9/Hiker 1"
                         ]
                     },
                     {
@@ -7652,7 +7652,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 9/Jr. Trainer M 1",
-                            "show_items, trainer_172000425, ^$uncleared|Kanto/Route 9/Jr. Trainer M 1"
+                            "show_items, trainer_426, ^$uncleared|Kanto/Route 9/Jr. Trainer M 1"
                         ]
                     },
                     {
@@ -7665,7 +7665,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 9/Bug Catcher 1",
-                            "show_items, trainer_172000426, ^$uncleared|Kanto/Route 9/Bug Catcher 1"
+                            "show_items, trainer_427, ^$uncleared|Kanto/Route 9/Bug Catcher 1"
                         ]
                     },
                     {
@@ -7678,7 +7678,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 9/Bug Catcher 2",
-                            "show_items, trainer_172000428, ^$uncleared|Kanto/Route 9/Bug Catcher 2"
+                            "show_items, trainer_429, ^$uncleared|Kanto/Route 9/Bug Catcher 2"
                         ]
                     },
                     {
@@ -7691,7 +7691,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 9/Hiker 2",
-                            "show_items, trainer_172000427, ^$uncleared|Kanto/Route 9/Hiker 2"
+                            "show_items, trainer_428, ^$uncleared|Kanto/Route 9/Hiker 2"
                         ]
                     },
                     {
@@ -7714,7 +7714,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 9/Jr. Trainer M 2",
-                            "show_items, trainer_172000429, ^$uncleared|Kanto/Route 9/Jr. Trainer M 2"
+                            "show_items, trainer_430, ^$uncleared|Kanto/Route 9/Jr. Trainer M 2"
                         ]
                     },
                     {
@@ -7727,7 +7727,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 9/Hiker 3",
-                            "show_items, trainer_172000430, ^$uncleared|Kanto/Route 9/Hiker 3"
+                            "show_items, trainer_431, ^$uncleared|Kanto/Route 9/Hiker 3"
                         ]
                     },
                     {
@@ -7740,7 +7740,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 9/Jr. Trainer F 2",
-                            "show_items, trainer_172000431, ^$uncleared|Kanto/Route 9/Jr. Trainer F 2"
+                            "show_items, trainer_432, ^$uncleared|Kanto/Route 9/Jr. Trainer F 2"
                         ]
                     },
                     {
@@ -8225,7 +8225,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/3F - Channeler 3",
-                            "show_items, trainer_172000485, ^$uncleared|Kanto/Pokemon Tower/3F - Channeler 3"
+                            "show_items, trainer_486, ^$uncleared|Kanto/Pokemon Tower/3F - Channeler 3"
                         ]
                     },
                     {
@@ -8238,7 +8238,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/3F - Channeler 1",
-                            "show_items, trainer_172000483, ^$uncleared|Kanto/Pokemon Tower/3F - Channeler 1"
+                            "show_items, trainer_484, ^$uncleared|Kanto/Pokemon Tower/3F - Channeler 1"
                         ]
                     },
                     {
@@ -8251,7 +8251,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/3F - Channeler 2",
-                            "show_items, trainer_172000484, ^$uncleared|Kanto/Pokemon Tower/3F - Channeler 2"
+                            "show_items, trainer_485, ^$uncleared|Kanto/Pokemon Tower/3F - Channeler 2"
                         ]
                     },
                     {
@@ -8322,7 +8322,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/4F - Channeler 1",
-                            "show_items, trainer_172000486, ^$uncleared|Kanto/Pokemon Tower/4F - Channeler 1"
+                            "show_items, trainer_487, ^$uncleared|Kanto/Pokemon Tower/4F - Channeler 1"
                         ]
                     },
                     {
@@ -8345,7 +8345,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/4F - Channeler 2",
-                            "show_items, trainer_172000487, ^$uncleared|Kanto/Pokemon Tower/4F - Channeler 2"
+                            "show_items, trainer_488, ^$uncleared|Kanto/Pokemon Tower/4F - Channeler 2"
                         ]
                     },
                     {
@@ -8378,7 +8378,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/4F - Channeler 3",
-                            "show_items, trainer_172000488, ^$uncleared|Kanto/Pokemon Tower/4F - Channeler 3"
+                            "show_items, trainer_489, ^$uncleared|Kanto/Pokemon Tower/4F - Channeler 3"
                         ]
                     },
                     {
@@ -8449,7 +8449,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/5F - Channeler 1",
-                            "show_items, trainer_172000489, ^$uncleared|Kanto/Pokemon Tower/5F - Channeler 1"
+                            "show_items, trainer_490, ^$uncleared|Kanto/Pokemon Tower/5F - Channeler 1"
                         ]
                     },
                     {
@@ -8462,7 +8462,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/5F - Channeler 2",
-                            "show_items, trainer_172000490, ^$uncleared|Kanto/Pokemon Tower/5F - Channeler 2"
+                            "show_items, trainer_491, ^$uncleared|Kanto/Pokemon Tower/5F - Channeler 2"
                         ]
                     },
                     {
@@ -8475,7 +8475,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/5F - Channeler 3",
-                            "show_items, trainer_172000491, ^$uncleared|Kanto/Pokemon Tower/5F - Channeler 3"
+                            "show_items, trainer_492, ^$uncleared|Kanto/Pokemon Tower/5F - Channeler 3"
                         ]
                     },
                     {
@@ -8488,7 +8488,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/5F - Channeler 4",
-                            "show_items, trainer_172000492, ^$uncleared|Kanto/Pokemon Tower/5F - Channeler 4"
+                            "show_items, trainer_493, ^$uncleared|Kanto/Pokemon Tower/5F - Channeler 4"
                         ]
                     },
                     {
@@ -8559,7 +8559,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/6F - Channeler 1",
-                            "show_items, trainer_172000493, ^$uncleared|Kanto/Pokemon Tower/6F - Channeler 1"
+                            "show_items, trainer_494, ^$uncleared|Kanto/Pokemon Tower/6F - Channeler 1"
                         ]
                     },
                     {
@@ -8572,7 +8572,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/6F - Channeler 2",
-                            "show_items, trainer_172000494, ^$uncleared|Kanto/Pokemon Tower/6F - Channeler 2"
+                            "show_items, trainer_495, ^$uncleared|Kanto/Pokemon Tower/6F - Channeler 2"
                         ]
                     },
                     {
@@ -8595,7 +8595,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/6F - Channeler 3",
-                            "show_items, trainer_172000495, ^$uncleared|Kanto/Pokemon Tower/6F - Channeler 3"
+                            "show_items, trainer_496, ^$uncleared|Kanto/Pokemon Tower/6F - Channeler 3"
                         ]
                     },
                     {
@@ -8655,7 +8655,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 1",
-                            "show_items, trainer_172000496, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 1"
+                            "show_items, trainer_497, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 1"
                         ]
                     },
                     {
@@ -8668,7 +8668,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 2",
-                            "show_items, trainer_172000497, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 2"
+                            "show_items, trainer_498, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 2"
                         ]
                     },
                     {
@@ -8681,7 +8681,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 3",
-                            "show_items, trainer_172000498, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 3"
+                            "show_items, trainer_499, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 3"
                         ]
                     },
                     {
@@ -8818,7 +8818,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Mansion/1F - Scientist",
-                            "show_items, trainer_172000215, ^$uncleared|Kanto/Pokemon Mansion/1F - Scientist"
+                            "show_items, trainer_216, ^$uncleared|Kanto/Pokemon Mansion/1F - Scientist"
                         ]
                     },
                     {
@@ -8890,7 +8890,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Mansion/2F - Burglar",
-                            "show_items, trainer_172000216, ^$uncleared|Kanto/Pokemon Mansion/2F - Burglar"
+                            "show_items, trainer_217, ^$uncleared|Kanto/Pokemon Mansion/2F - Burglar"
                         ]
                     },
                     {
@@ -8924,7 +8924,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Mansion/3F - Burglar",
-                            "show_items, trainer_172000218, ^$uncleared|Kanto/Pokemon Mansion/3F - Burglar"
+                            "show_items, trainer_219, ^$uncleared|Kanto/Pokemon Mansion/3F - Burglar"
                         ]
                     },
                     {
@@ -8979,7 +8979,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Mansion/3F - Scientist",
-                            "show_items, trainer_172000217, ^$uncleared|Kanto/Pokemon Mansion/3F - Scientist"
+                            "show_items, trainer_218, ^$uncleared|Kanto/Pokemon Mansion/3F - Scientist"
                         ]
                     },
                     {
@@ -9076,7 +9076,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Mansion/B1F - Scientist",
-                            "show_items, trainer_172000219, ^$uncleared|Kanto/Pokemon Mansion/B1F - Scientist"
+                            "show_items, trainer_220, ^$uncleared|Kanto/Pokemon Mansion/B1F - Scientist"
                         ]
                     },
                     {
@@ -9089,7 +9089,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Mansion/B1F - Burglar",
-                            "show_items, trainer_172000220, ^$uncleared|Kanto/Pokemon Mansion/B1F - Burglar"
+                            "show_items, trainer_221, ^$uncleared|Kanto/Pokemon Mansion/B1F - Burglar"
                         ]
                     },
                     {
@@ -9474,7 +9474,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Victory Road/1F - Cooltrainer M",
-                            "show_items, trainer_172000511, ^$uncleared|Kanto/Victory Road/1F - Cooltrainer M"
+                            "show_items, trainer_512, ^$uncleared|Kanto/Victory Road/1F - Cooltrainer M"
                         ]
                     },
                     {
@@ -9487,7 +9487,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Victory Road/1F - Cooltrainer F",
-                            "show_items, trainer_172000510, ^$uncleared|Kanto/Victory Road/1F - Cooltrainer F"
+                            "show_items, trainer_511, ^$uncleared|Kanto/Victory Road/1F - Cooltrainer F"
                         ]
                     },
                     {
@@ -9568,7 +9568,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Victory Road/2F - PokeManiac",
-                            "show_items, trainer_172000516, ^$uncleared|Kanto/Victory Road/2F - PokeManiac"
+                            "show_items, trainer_517, ^$uncleared|Kanto/Victory Road/2F - PokeManiac"
                         ]
                     },
                     {
@@ -9666,7 +9666,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Victory Road/3F - Cooltrainer M 1",
-                            "show_items, trainer_172000517, ^$uncleared|Kanto/Victory Road/3F - Cooltrainer M 1"
+                            "show_items, trainer_518, ^$uncleared|Kanto/Victory Road/3F - Cooltrainer M 1"
                         ]
                     },
                     {
@@ -9689,7 +9689,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Victory Road/3F - Cooltrainer F 1",
-                            "show_items, trainer_172000518, ^$uncleared|Kanto/Victory Road/3F - Cooltrainer F 1"
+                            "show_items, trainer_519, ^$uncleared|Kanto/Victory Road/3F - Cooltrainer F 1"
                         ]
                     },
                     {
@@ -9702,7 +9702,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Victory Road/3F - Cooltrainer M 2",
-                            "show_items, trainer_172000519, ^$uncleared|Kanto/Victory Road/3F - Cooltrainer M 2"
+                            "show_items, trainer_520, ^$uncleared|Kanto/Victory Road/3F - Cooltrainer M 2"
                         ]
                     },
                     {
@@ -9715,7 +9715,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Victory Road/3F - Cooltrainer F 2",
-                            "show_items, trainer_172000520, ^$uncleared|Kanto/Victory Road/3F - Cooltrainer F 2"
+                            "show_items, trainer_521, ^$uncleared|Kanto/Victory Road/3F - Cooltrainer F 2"
                         ]
                     },
                     {
@@ -9765,7 +9765,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Victory Road/2F - Tamer",
-                            "show_items, trainer_172000514, ^$uncleared|Kanto/Victory Road/2F - Tamer"
+                            "show_items, trainer_515, ^$uncleared|Kanto/Victory Road/2F - Tamer"
                         ]
                     },
                     {
@@ -9788,7 +9788,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Victory Road/2F - Juggler 2",
-                            "show_items, trainer_172000515, ^$uncleared|Kanto/Victory Road/2F - Juggler 2"
+                            "show_items, trainer_516, ^$uncleared|Kanto/Victory Road/2F - Juggler 2"
                         ]
                     },
                     {
@@ -9811,7 +9811,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Victory Road/2F - Juggler 1",
-                            "show_items, trainer_172000513, ^$uncleared|Kanto/Victory Road/2F - Juggler 1"
+                            "show_items, trainer_514, ^$uncleared|Kanto/Victory Road/2F - Juggler 1"
                         ]
                     },
                     {
@@ -9824,7 +9824,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Victory Road/2F - Blackbelt",
-                            "show_items, trainer_172000512, ^$uncleared|Kanto/Victory Road/2F - Blackbelt"
+                            "show_items, trainer_513, ^$uncleared|Kanto/Victory Road/2F - Blackbelt"
                         ]
                     },
                     {
@@ -9983,7 +9983,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Viridian Forest/Bug Catcher 1",
-                            "show_items, trainer_172000289, ^$uncleared|Kanto/Viridian Forest/Bug Catcher 1"
+                            "show_items, trainer_290, ^$uncleared|Kanto/Viridian Forest/Bug Catcher 1"
                         ]
                     },
                     {
@@ -10006,7 +10006,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Viridian Forest/Bug Catcher 2",
-                            "show_items, trainer_172000290, ^$uncleared|Kanto/Viridian Forest/Bug Catcher 2"
+                            "show_items, trainer_291, ^$uncleared|Kanto/Viridian Forest/Bug Catcher 2"
                         ]
                     },
                     {
@@ -10029,7 +10029,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Viridian Forest/Bug Catcher 3",
-                            "show_items, trainer_172000291, ^$uncleared|Kanto/Viridian Forest/Bug Catcher 3"
+                            "show_items, trainer_292, ^$uncleared|Kanto/Viridian Forest/Bug Catcher 3"
                         ]
                     },
                     {
@@ -10167,7 +10167,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Mt Moon/1F - Lass 1",
-                            "show_items, trainer_172000279, ^$uncleared|Kanto/Mt Moon/1F - Lass 1"
+                            "show_items, trainer_280, ^$uncleared|Kanto/Mt Moon/1F - Lass 1"
                         ]
                     },
                     {
@@ -10190,7 +10190,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Mt Moon/1F - Bug Catcher 1",
-                            "show_items, trainer_172000278, ^$uncleared|Kanto/Mt Moon/1F - Bug Catcher 1"
+                            "show_items, trainer_279, ^$uncleared|Kanto/Mt Moon/1F - Bug Catcher 1"
                         ]
                     },
                     {
@@ -10213,7 +10213,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Mt Moon/1F - Super Nerd",
-                            "show_items, trainer_172000280, ^$uncleared|Kanto/Mt Moon/1F - Super Nerd"
+                            "show_items, trainer_281, ^$uncleared|Kanto/Mt Moon/1F - Super Nerd"
                         ]
                     },
                     {
@@ -10226,7 +10226,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Mt Moon/1F - Lass 2",
-                            "show_items, trainer_172000282, ^$uncleared|Kanto/Mt Moon/1F - Lass 2"
+                            "show_items, trainer_283, ^$uncleared|Kanto/Mt Moon/1F - Lass 2"
                         ]
                     },
                     {
@@ -10239,7 +10239,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Mt Moon/1F - Bug Catcher 2",
-                            "show_items, trainer_172000281, ^$uncleared|Kanto/Mt Moon/1F - Bug Catcher 2"
+                            "show_items, trainer_282, ^$uncleared|Kanto/Mt Moon/1F - Bug Catcher 2"
                         ]
                     },
                     {
@@ -10282,7 +10282,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Mt Moon/1F - Youngster",
-                            "show_items, trainer_172000283, ^$uncleared|Kanto/Mt Moon/1F - Youngster"
+                            "show_items, trainer_284, ^$uncleared|Kanto/Mt Moon/1F - Youngster"
                         ]
                     },
                     {
@@ -10295,7 +10295,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Mt Moon/1F - Hiker",
-                            "show_items, trainer_172000284, ^$uncleared|Kanto/Mt Moon/1F - Hiker"
+                            "show_items, trainer_285, ^$uncleared|Kanto/Mt Moon/1F - Hiker"
                         ]
                     },
                     {
@@ -10377,7 +10377,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Mt Moon/B2F - Rocket 1",
-                            "show_items, trainer_172000285, ^$uncleared|Kanto/Mt Moon/B2F - Rocket 1"
+                            "show_items, trainer_286, ^$uncleared|Kanto/Mt Moon/B2F - Rocket 1"
                         ]
                     },
                     {
@@ -10433,7 +10433,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Mt Moon/B2F - Rocket 2",
-                            "show_items, trainer_172000286, ^$uncleared|Kanto/Mt Moon/B2F - Rocket 2"
+                            "show_items, trainer_287, ^$uncleared|Kanto/Mt Moon/B2F - Rocket 2"
                         ]
                     },
                     {
@@ -10510,7 +10510,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Mt Moon/B2F - Rocket 3",
-                            "show_items, trainer_172000287, ^$uncleared|Kanto/Mt Moon/B2F - Rocket 3"
+                            "show_items, trainer_288, ^$uncleared|Kanto/Mt Moon/B2F - Rocket 3"
                         ]
                     },
                     {
@@ -10523,7 +10523,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Mt Moon/B2F - Rocket 4",
-                            "show_items, trainer_172000288, ^$uncleared|Kanto/Mt Moon/B2F - Rocket 4"
+                            "show_items, trainer_289, ^$uncleared|Kanto/Mt Moon/B2F - Rocket 4"
                         ]
                     },
                     {
@@ -10667,7 +10667,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rocket Hideout/B1F - Rocket 1",
-                            "show_items, trainer_172000251, ^$uncleared|Kanto/Rocket Hideout/B1F - Rocket 1"
+                            "show_items, trainer_252, ^$uncleared|Kanto/Rocket Hideout/B1F - Rocket 1"
                         ]
                     },
                     {
@@ -10680,7 +10680,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rocket Hideout/B1F - Rocket 2",
-                            "show_items, trainer_172000252, ^$uncleared|Kanto/Rocket Hideout/B1F - Rocket 2"
+                            "show_items, trainer_253, ^$uncleared|Kanto/Rocket Hideout/B1F - Rocket 2"
                         ]
                     },
                     {
@@ -10713,7 +10713,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rocket Hideout/B1F - Rocket 5",
-                            "show_items, trainer_172000255, ^$uncleared|Kanto/Rocket Hideout/B1F - Rocket 5"
+                            "show_items, trainer_256, ^$uncleared|Kanto/Rocket Hideout/B1F - Rocket 5"
                         ]
                     },
                     {
@@ -10770,7 +10770,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rocket Hideout/B2F - Rocket",
-                            "show_items, trainer_172000256, ^$uncleared|Kanto/Rocket Hideout/B2F - Rocket"
+                            "show_items, trainer_257, ^$uncleared|Kanto/Rocket Hideout/B2F - Rocket"
                         ]
                     },
                     {
@@ -10846,7 +10846,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rocket Hideout/B3F - Rocket 1",
-                            "show_items, trainer_172000257, ^$uncleared|Kanto/Rocket Hideout/B3F - Rocket 1"
+                            "show_items, trainer_258, ^$uncleared|Kanto/Rocket Hideout/B3F - Rocket 1"
                         ]
                     },
                     {
@@ -10889,7 +10889,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rocket Hideout/B3F - Rocket 2",
-                            "show_items, trainer_172000258, ^$uncleared|Kanto/Rocket Hideout/B3F - Rocket 2"
+                            "show_items, trainer_259, ^$uncleared|Kanto/Rocket Hideout/B3F - Rocket 2"
                         ]
                     },
                     {
@@ -10923,7 +10923,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rocket Hideout/B4F - Rocket 1",
-                            "show_items, trainer_172000259, ^$uncleared|Kanto/Rocket Hideout/B4F - Rocket 1"
+                            "show_items, trainer_260, ^$uncleared|Kanto/Rocket Hideout/B4F - Rocket 1"
                         ]
                     },
                     {
@@ -10967,7 +10967,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rocket Hideout/B1F - Rocket 3",
-                            "show_items, trainer_172000253, ^$uncleared|Kanto/Rocket Hideout/B1F - Rocket 3"
+                            "show_items, trainer_254, ^$uncleared|Kanto/Rocket Hideout/B1F - Rocket 3"
                         ]
                     },
                     {
@@ -10980,7 +10980,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rocket Hideout/B1F - Rocket 4",
-                            "show_items, trainer_172000254, ^$uncleared|Kanto/Rocket Hideout/B1F - Rocket 4"
+                            "show_items, trainer_255, ^$uncleared|Kanto/Rocket Hideout/B1F - Rocket 4"
                         ]
                     },
                     {
@@ -11047,7 +11047,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rocket Hideout/B4F - Rocket 2",
-                            "show_items, trainer_172000260, ^$uncleared|Kanto/Rocket Hideout/B4F - Rocket 2"
+                            "show_items, trainer_261, ^$uncleared|Kanto/Rocket Hideout/B4F - Rocket 2"
                         ]
                     },
                     {
@@ -11060,7 +11060,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rocket Hideout/B4F - Rocket 3",
-                            "show_items, trainer_172000261, ^$uncleared|Kanto/Rocket Hideout/B4F - Rocket 3"
+                            "show_items, trainer_262, ^$uncleared|Kanto/Rocket Hideout/B4F - Rocket 3"
                         ]
                     },
                     {
@@ -11138,7 +11138,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/1F - PokeManiac",
-                            "show_items, trainer_172000402, ^$uncleared|Kanto/Rock Tunnel/1F - PokeManiac"
+                            "show_items, trainer_403, ^$uncleared|Kanto/Rock Tunnel/1F - PokeManiac"
                         ]
                     },
                     {
@@ -11173,7 +11173,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/B1F - PokeManiac 1",
-                            "show_items, trainer_172000409, ^$uncleared|Kanto/Rock Tunnel/B1F - PokeManiac 1"
+                            "show_items, trainer_410, ^$uncleared|Kanto/Rock Tunnel/B1F - PokeManiac 1"
                         ]
                     },
                     {
@@ -11186,7 +11186,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/B1F - Jr. Trainer F 1",
-                            "show_items, trainer_172000410, ^$uncleared|Kanto/Rock Tunnel/B1F - Jr. Trainer F 1"
+                            "show_items, trainer_411, ^$uncleared|Kanto/Rock Tunnel/B1F - Jr. Trainer F 1"
                         ]
                     },
                     {
@@ -11199,7 +11199,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/B1F - PokeManiac 2",
-                            "show_items, trainer_172000411, ^$uncleared|Kanto/Rock Tunnel/B1F - PokeManiac 2"
+                            "show_items, trainer_412, ^$uncleared|Kanto/Rock Tunnel/B1F - PokeManiac 2"
                         ]
                     },
                     {
@@ -11222,7 +11222,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/B1F - Hiker 2",
-                            "show_items, trainer_172000413, ^$uncleared|Kanto/Rock Tunnel/B1F - Hiker 2"
+                            "show_items, trainer_414, ^$uncleared|Kanto/Rock Tunnel/B1F - Hiker 2"
                         ]
                     },
                     {
@@ -11235,7 +11235,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/B1F - Hiker 1",
-                            "show_items, trainer_172000412, ^$uncleared|Kanto/Rock Tunnel/B1F - Hiker 1"
+                            "show_items, trainer_413, ^$uncleared|Kanto/Rock Tunnel/B1F - Hiker 1"
                         ]
                     },
                     {
@@ -11270,7 +11270,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/1F - Hiker 1",
-                            "show_items, trainer_172000403, ^$uncleared|Kanto/Rock Tunnel/1F - Hiker 1"
+                            "show_items, trainer_404, ^$uncleared|Kanto/Rock Tunnel/1F - Hiker 1"
                         ]
                     },
                     {
@@ -11283,7 +11283,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/1F - Hiker 2",
-                            "show_items, trainer_172000404, ^$uncleared|Kanto/Rock Tunnel/1F - Hiker 2"
+                            "show_items, trainer_405, ^$uncleared|Kanto/Rock Tunnel/1F - Hiker 2"
                         ]
                     },
                     {
@@ -11296,7 +11296,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/1F - Hiker 3",
-                            "show_items, trainer_172000405, ^$uncleared|Kanto/Rock Tunnel/1F - Hiker 3"
+                            "show_items, trainer_406, ^$uncleared|Kanto/Rock Tunnel/1F - Hiker 3"
                         ]
                     },
                     {
@@ -11331,7 +11331,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/B1F - Jr. Trainer F 2",
-                            "show_items, trainer_172000414, ^$uncleared|Kanto/Rock Tunnel/B1F - Jr. Trainer F 2"
+                            "show_items, trainer_415, ^$uncleared|Kanto/Rock Tunnel/B1F - Jr. Trainer F 2"
                         ]
                     },
                     {
@@ -11354,7 +11354,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/B1F - Hiker 3",
-                            "show_items, trainer_172000415, ^$uncleared|Kanto/Rock Tunnel/B1F - Hiker 3"
+                            "show_items, trainer_416, ^$uncleared|Kanto/Rock Tunnel/B1F - Hiker 3"
                         ]
                     },
                     {
@@ -11367,7 +11367,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/B1F - PokeManiac 3",
-                            "show_items, trainer_172000416, ^$uncleared|Kanto/Rock Tunnel/B1F - PokeManiac 3"
+                            "show_items, trainer_417, ^$uncleared|Kanto/Rock Tunnel/B1F - PokeManiac 3"
                         ]
                     },
                     {
@@ -11448,7 +11448,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/1F - Jr. Trainer F 1",
-                            "show_items, trainer_172000406, ^$uncleared|Kanto/Rock Tunnel/1F - Jr. Trainer F 1"
+                            "show_items, trainer_407, ^$uncleared|Kanto/Rock Tunnel/1F - Jr. Trainer F 1"
                         ]
                     },
                     {
@@ -11461,7 +11461,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/1F - Jr. Trainer F 2",
-                            "show_items, trainer_172000407, ^$uncleared|Kanto/Rock Tunnel/1F - Jr. Trainer F 2"
+                            "show_items, trainer_408, ^$uncleared|Kanto/Rock Tunnel/1F - Jr. Trainer F 2"
                         ]
                     },
                     {
@@ -11474,7 +11474,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/1F - Jr. Trainer F 3",
-                            "show_items, trainer_172000408, ^$uncleared|Kanto/Rock Tunnel/1F - Jr. Trainer F 3"
+                            "show_items, trainer_409, ^$uncleared|Kanto/Rock Tunnel/1F - Jr. Trainer F 3"
                         ]
                     },
                     {
@@ -11569,7 +11569,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 10 North/Jr. Trainer F 1",
-                            "show_items, trainer_172000417, ^$uncleared|Kanto/Route 10 North/Jr. Trainer F 1"
+                            "show_items, trainer_418, ^$uncleared|Kanto/Route 10 North/Jr. Trainer F 1"
                         ]
                     },
                     {
@@ -11582,7 +11582,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 10 North/PokeManiac 1",
-                            "show_items, trainer_172000418, ^$uncleared|Kanto/Route 10 North/PokeManiac 1"
+                            "show_items, trainer_419, ^$uncleared|Kanto/Route 10 North/PokeManiac 1"
                         ]
                     },
                     {
@@ -11656,7 +11656,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 10 South/Jr. Trainer F 2",
-                            "show_items, trainer_172000419, ^$uncleared|Kanto/Route 10 South/Jr. Trainer F 2"
+                            "show_items, trainer_420, ^$uncleared|Kanto/Route 10 South/Jr. Trainer F 2"
                         ]
                     },
                     {
@@ -11669,7 +11669,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 10 South/Hiker 1",
-                            "show_items, trainer_172000420, ^$uncleared|Kanto/Route 10 South/Hiker 1"
+                            "show_items, trainer_421, ^$uncleared|Kanto/Route 10 South/Hiker 1"
                         ]
                     },
                     {
@@ -11692,7 +11692,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 10 South/Hiker 2",
-                            "show_items, trainer_172000421, ^$uncleared|Kanto/Route 10 South/Hiker 2"
+                            "show_items, trainer_422, ^$uncleared|Kanto/Route 10 South/Hiker 2"
                         ]
                     },
                     {
@@ -11705,7 +11705,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 10 South/PokeManiac 2",
-                            "show_items, trainer_172000422, ^$uncleared|Kanto/Route 10 South/PokeManiac 2"
+                            "show_items, trainer_423, ^$uncleared|Kanto/Route 10 South/PokeManiac 2"
                         ]
                     }
                 ],
@@ -11731,7 +11731,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 13/Jr. Trainer F 1",
-                            "show_items, trainer_172000375, ^$uncleared|Kanto/Route 13/Jr. Trainer F 1"
+                            "show_items, trainer_376, ^$uncleared|Kanto/Route 13/Jr. Trainer F 1"
                         ]
                     },
                     {
@@ -11744,7 +11744,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 13/Bird Keeper 1",
-                            "show_items, trainer_172000376, ^$uncleared|Kanto/Route 13/Bird Keeper 1"
+                            "show_items, trainer_377, ^$uncleared|Kanto/Route 13/Bird Keeper 1"
                         ]
                     },
                     {
@@ -11757,7 +11757,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 13/Jr. Trainer F 2",
-                            "show_items, trainer_172000377, ^$uncleared|Kanto/Route 13/Jr. Trainer F 2"
+                            "show_items, trainer_378, ^$uncleared|Kanto/Route 13/Jr. Trainer F 2"
                         ]
                     },
                     {
@@ -11770,7 +11770,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 13/Beauty 1",
-                            "show_items, trainer_172000378, ^$uncleared|Kanto/Route 13/Beauty 1"
+                            "show_items, trainer_379, ^$uncleared|Kanto/Route 13/Beauty 1"
                         ]
                     },
                     {
@@ -11783,7 +11783,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 13/Beauty 2",
-                            "show_items, trainer_172000379, ^$uncleared|Kanto/Route 13/Beauty 2"
+                            "show_items, trainer_380, ^$uncleared|Kanto/Route 13/Beauty 2"
                         ]
                     },
                     {
@@ -11796,7 +11796,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 13/Jr. Trainer F 3",
-                            "show_items, trainer_172000380, ^$uncleared|Kanto/Route 13/Jr. Trainer F 3"
+                            "show_items, trainer_381, ^$uncleared|Kanto/Route 13/Jr. Trainer F 3"
                         ]
                     },
                     {
@@ -11809,7 +11809,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 13/Jr. Trainer F 4",
-                            "show_items, trainer_172000381, ^$uncleared|Kanto/Route 13/Jr. Trainer F 4"
+                            "show_items, trainer_382, ^$uncleared|Kanto/Route 13/Jr. Trainer F 4"
                         ]
                     },
                     {
@@ -11832,7 +11832,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 13/Bird Keeper 3",
-                            "show_items, trainer_172000383, ^$uncleared|Kanto/Route 13/Bird Keeper 3"
+                            "show_items, trainer_384, ^$uncleared|Kanto/Route 13/Bird Keeper 3"
                         ]
                     },
                     {
@@ -11845,7 +11845,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 13/Biker",
-                            "show_items, trainer_172000384, ^$uncleared|Kanto/Route 13/Biker"
+                            "show_items, trainer_385, ^$uncleared|Kanto/Route 13/Biker"
                         ]
                     },
                     {
@@ -11858,7 +11858,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 13/Bird Keeper 2",
-                            "show_items, trainer_172000382, ^$uncleared|Kanto/Route 13/Bird Keeper 2"
+                            "show_items, trainer_383, ^$uncleared|Kanto/Route 13/Bird Keeper 2"
                         ]
                     },
                     {
@@ -12525,7 +12525,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 11/Youngster 1",
-                            "show_items, trainer_172000392, ^$uncleared|Kanto/Route 11/Youngster 1"
+                            "show_items, trainer_393, ^$uncleared|Kanto/Route 11/Youngster 1"
                         ]
                     },
                     {
@@ -12538,7 +12538,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 11/Gambler 1",
-                            "show_items, trainer_172000393, ^$uncleared|Kanto/Route 11/Gambler 1"
+                            "show_items, trainer_394, ^$uncleared|Kanto/Route 11/Gambler 1"
                         ]
                     },
                     {
@@ -12551,7 +12551,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 11/Youngster 3",
-                            "show_items, trainer_172000395, ^$uncleared|Kanto/Route 11/Youngster 3"
+                            "show_items, trainer_396, ^$uncleared|Kanto/Route 11/Youngster 3"
                         ]
                     },
                     {
@@ -12564,7 +12564,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 11/Youngster 2",
-                            "show_items, trainer_172000394, ^$uncleared|Kanto/Route 11/Youngster 2"
+                            "show_items, trainer_395, ^$uncleared|Kanto/Route 11/Youngster 2"
                         ]
                     },
                     {
@@ -12577,7 +12577,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 11/Gambler 2",
-                            "show_items, trainer_172000396, ^$uncleared|Kanto/Route 11/Gambler 2"
+                            "show_items, trainer_397, ^$uncleared|Kanto/Route 11/Gambler 2"
                         ]
                     },
                     {
@@ -12590,7 +12590,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 11/Gambler 3",
-                            "show_items, trainer_172000397, ^$uncleared|Kanto/Route 11/Gambler 3"
+                            "show_items, trainer_398, ^$uncleared|Kanto/Route 11/Gambler 3"
                         ]
                     },
                     {
@@ -12603,7 +12603,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 11/Engineer 1",
-                            "show_items, trainer_172000398, ^$uncleared|Kanto/Route 11/Engineer 1"
+                            "show_items, trainer_399, ^$uncleared|Kanto/Route 11/Engineer 1"
                         ]
                     },
                     {
@@ -12616,7 +12616,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 11/Youngster 4",
-                            "show_items, trainer_172000400, ^$uncleared|Kanto/Route 11/Youngster 4"
+                            "show_items, trainer_401, ^$uncleared|Kanto/Route 11/Youngster 4"
                         ]
                     },
                     {
@@ -12629,7 +12629,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 11/Gambler 4",
-                            "show_items, trainer_172000401, ^$uncleared|Kanto/Route 11/Gambler 4"
+                            "show_items, trainer_402, ^$uncleared|Kanto/Route 11/Gambler 4"
                         ]
                     },
                     {
@@ -12652,7 +12652,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 11/Engineer 2",
-                            "show_items, trainer_172000399, ^$uncleared|Kanto/Route 11/Engineer 2"
+                            "show_items, trainer_400, ^$uncleared|Kanto/Route 11/Engineer 2"
                         ]
                     },
                     {
@@ -12704,7 +12704,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 17/Cue Ball 1",
-                            "show_items, trainer_172000339, ^$uncleared|Kanto/Route 17/Cue Ball 1"
+                            "show_items, trainer_340, ^$uncleared|Kanto/Route 17/Cue Ball 1"
                         ]
                     },
                     {
@@ -12727,7 +12727,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 17/Cue Ball 2",
-                            "show_items, trainer_172000341, ^$uncleared|Kanto/Route 17/Cue Ball 2"
+                            "show_items, trainer_342, ^$uncleared|Kanto/Route 17/Cue Ball 2"
                         ]
                     },
                     {
@@ -12740,7 +12740,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 17/Biker 1",
-                            "show_items, trainer_172000340, ^$uncleared|Kanto/Route 17/Biker 1"
+                            "show_items, trainer_341, ^$uncleared|Kanto/Route 17/Biker 1"
                         ]
                     },
                     {
@@ -12753,7 +12753,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 17/Biker 2",
-                            "show_items, trainer_172000342, ^$uncleared|Kanto/Route 17/Biker 2"
+                            "show_items, trainer_343, ^$uncleared|Kanto/Route 17/Biker 2"
                         ]
                     },
                     {
@@ -12766,7 +12766,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 17/Biker 3",
-                            "show_items, trainer_172000343, ^$uncleared|Kanto/Route 17/Biker 3"
+                            "show_items, trainer_344, ^$uncleared|Kanto/Route 17/Biker 3"
                         ]
                     },
                     {
@@ -12789,7 +12789,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 17/Cue Ball 3",
-                            "show_items, trainer_172000344, ^$uncleared|Kanto/Route 17/Cue Ball 3"
+                            "show_items, trainer_345, ^$uncleared|Kanto/Route 17/Cue Ball 3"
                         ]
                     },
                     {
@@ -12802,7 +12802,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 17/Cue Ball 4",
-                            "show_items, trainer_172000345, ^$uncleared|Kanto/Route 17/Cue Ball 4"
+                            "show_items, trainer_346, ^$uncleared|Kanto/Route 17/Cue Ball 4"
                         ]
                     },
                     {
@@ -12835,7 +12835,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 17/Cue Ball 5",
-                            "show_items, trainer_172000347, ^$uncleared|Kanto/Route 17/Cue Ball 5"
+                            "show_items, trainer_348, ^$uncleared|Kanto/Route 17/Cue Ball 5"
                         ]
                     },
                     {
@@ -12848,7 +12848,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 17/Biker 4",
-                            "show_items, trainer_172000346, ^$uncleared|Kanto/Route 17/Biker 4"
+                            "show_items, trainer_347, ^$uncleared|Kanto/Route 17/Biker 4"
                         ]
                     },
                     {
@@ -12861,7 +12861,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 17/Biker 5",
-                            "show_items, trainer_172000348, ^$uncleared|Kanto/Route 17/Biker 5"
+                            "show_items, trainer_349, ^$uncleared|Kanto/Route 17/Biker 5"
                         ]
                     },
                     {
@@ -13286,7 +13286,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/S.S. Anne/1F - Gentleman 2",
-                            "show_items, trainer_172000263, ^$uncleared|Kanto/S.S. Anne/1F - Gentleman 2"
+                            "show_items, trainer_264, ^$uncleared|Kanto/S.S. Anne/1F - Gentleman 2"
                         ]
                     },
                     {
@@ -13310,7 +13310,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/S.S. Anne/1F - Gentleman 1",
-                            "show_items, trainer_172000262, ^$uncleared|Kanto/S.S. Anne/1F - Gentleman 1"
+                            "show_items, trainer_263, ^$uncleared|Kanto/S.S. Anne/1F - Gentleman 1"
                         ]
                     },
                     {
@@ -13356,7 +13356,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/S.S. Anne/1F - Lass",
-                            "show_items, trainer_172000264, ^$uncleared|Kanto/S.S. Anne/1F - Lass"
+                            "show_items, trainer_265, ^$uncleared|Kanto/S.S. Anne/1F - Lass"
                         ]
                     },
                     {
@@ -13369,7 +13369,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/S.S. Anne/1F - Youngster",
-                            "show_items, trainer_172000265, ^$uncleared|Kanto/S.S. Anne/1F - Youngster"
+                            "show_items, trainer_266, ^$uncleared|Kanto/S.S. Anne/1F - Youngster"
                         ]
                     },
                     {
@@ -13490,7 +13490,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/S.S. Anne/B1F - Sailor 1",
-                            "show_items, trainer_172000272, ^$uncleared|Kanto/S.S. Anne/B1F - Sailor 1"
+                            "show_items, trainer_273, ^$uncleared|Kanto/S.S. Anne/B1F - Sailor 1"
                         ]
                     },
                     {
@@ -13503,7 +13503,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/S.S. Anne/B1F - Sailor 2",
-                            "show_items, trainer_172000273, ^$uncleared|Kanto/S.S. Anne/B1F - Sailor 2"
+                            "show_items, trainer_274, ^$uncleared|Kanto/S.S. Anne/B1F - Sailor 2"
                         ]
                     },
                     {
@@ -13527,7 +13527,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/S.S. Anne/B1F - Sailor 3",
-                            "show_items, trainer_172000274, ^$uncleared|Kanto/S.S. Anne/B1F - Sailor 3"
+                            "show_items, trainer_275, ^$uncleared|Kanto/S.S. Anne/B1F - Sailor 3"
                         ]
                     },
                     {
@@ -13561,7 +13561,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/S.S. Anne/B1F - Sailor 4",
-                            "show_items, trainer_172000275, ^$uncleared|Kanto/S.S. Anne/B1F - Sailor 4"
+                            "show_items, trainer_276, ^$uncleared|Kanto/S.S. Anne/B1F - Sailor 4"
                         ]
                     },
                     {
@@ -13595,7 +13595,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/S.S. Anne/B1F - Fisherman",
-                            "show_items, trainer_172000276, ^$uncleared|Kanto/S.S. Anne/B1F - Fisherman"
+                            "show_items, trainer_277, ^$uncleared|Kanto/S.S. Anne/B1F - Fisherman"
                         ]
                     },
                     {
@@ -13618,7 +13618,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/S.S. Anne/B1F - Sailor 5",
-                            "show_items, trainer_172000277, ^$uncleared|Kanto/S.S. Anne/B1F - Sailor 5"
+                            "show_items, trainer_278, ^$uncleared|Kanto/S.S. Anne/B1F - Sailor 5"
                         ]
                     },
                     {
@@ -13774,7 +13774,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/S.S. Anne/Bow - Sailor 1",
-                            "show_items, trainer_172000270, ^$uncleared|Kanto/S.S. Anne/Bow - Sailor 1"
+                            "show_items, trainer_271, ^$uncleared|Kanto/S.S. Anne/Bow - Sailor 1"
                         ]
                     },
                     {
@@ -13787,7 +13787,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/S.S. Anne/Bow - Sailor 2",
-                            "show_items, trainer_172000271, ^$uncleared|Kanto/S.S. Anne/Bow - Sailor 2"
+                            "show_items, trainer_272, ^$uncleared|Kanto/S.S. Anne/Bow - Sailor 2"
                         ]
                     },
                     {
@@ -13822,7 +13822,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/S.S. Anne/2F - Fisherman",
-                            "show_items, trainer_172000266, ^$uncleared|Kanto/S.S. Anne/2F - Fisherman"
+                            "show_items, trainer_267, ^$uncleared|Kanto/S.S. Anne/2F - Fisherman"
                         ]
                     },
                     {
@@ -13845,7 +13845,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/S.S. Anne/2F - Gentleman 1",
-                            "show_items, trainer_172000267, ^$uncleared|Kanto/S.S. Anne/2F - Gentleman 1"
+                            "show_items, trainer_268, ^$uncleared|Kanto/S.S. Anne/2F - Gentleman 1"
                         ]
                     },
                     {
@@ -13880,7 +13880,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/S.S. Anne/2F - Gentleman 2",
-                            "show_items, trainer_172000268, ^$uncleared|Kanto/S.S. Anne/2F - Gentleman 2"
+                            "show_items, trainer_269, ^$uncleared|Kanto/S.S. Anne/2F - Gentleman 2"
                         ]
                     },
                     {
@@ -13893,7 +13893,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/S.S. Anne/2F - Lass",
-                            "show_items, trainer_172000269, ^$uncleared|Kanto/S.S. Anne/2F - Lass"
+                            "show_items, trainer_270, ^$uncleared|Kanto/S.S. Anne/2F - Lass"
                         ]
                     },
                     {
@@ -13993,7 +13993,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 21/Fisherman 1",
-                            "show_items, trainer_172000307, ^$uncleared|Kanto/Route 21/Fisherman 1"
+                            "show_items, trainer_308, ^$uncleared|Kanto/Route 21/Fisherman 1"
                         ]
                     },
                     {
@@ -14006,7 +14006,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 21/Fisherman 2",
-                            "show_items, trainer_172000308, ^$uncleared|Kanto/Route 21/Fisherman 2"
+                            "show_items, trainer_309, ^$uncleared|Kanto/Route 21/Fisherman 2"
                         ]
                     },
                     {
@@ -14019,7 +14019,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 21/Swimmer 1",
-                            "show_items, trainer_172000310, ^$uncleared|Kanto/Route 21/Swimmer 1"
+                            "show_items, trainer_311, ^$uncleared|Kanto/Route 21/Swimmer 1"
                         ]
                     },
                     {
@@ -14032,7 +14032,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 21/Cue Ball",
-                            "show_items, trainer_172000309, ^$uncleared|Kanto/Route 21/Cue Ball"
+                            "show_items, trainer_310, ^$uncleared|Kanto/Route 21/Cue Ball"
                         ]
                     },
                     {
@@ -14045,7 +14045,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 21/Fisherman 3",
-                            "show_items, trainer_172000311, ^$uncleared|Kanto/Route 21/Fisherman 3"
+                            "show_items, trainer_312, ^$uncleared|Kanto/Route 21/Fisherman 3"
                         ]
                     },
                     {
@@ -14058,7 +14058,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 21/Fisherman 4",
-                            "show_items, trainer_172000312, ^$uncleared|Kanto/Route 21/Fisherman 4"
+                            "show_items, trainer_313, ^$uncleared|Kanto/Route 21/Fisherman 4"
                         ]
                     },
                     {
@@ -14071,7 +14071,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 21/Swimmer 4",
-                            "show_items, trainer_172000315, ^$uncleared|Kanto/Route 21/Swimmer 4"
+                            "show_items, trainer_316, ^$uncleared|Kanto/Route 21/Swimmer 4"
                         ]
                     },
                     {
@@ -14084,7 +14084,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 21/Swimmer 2",
-                            "show_items, trainer_172000313, ^$uncleared|Kanto/Route 21/Swimmer 2"
+                            "show_items, trainer_314, ^$uncleared|Kanto/Route 21/Swimmer 2"
                         ]
                     },
                     {
@@ -14097,7 +14097,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 21/Swimmer 3",
-                            "show_items, trainer_172000314, ^$uncleared|Kanto/Route 21/Swimmer 3"
+                            "show_items, trainer_315, ^$uncleared|Kanto/Route 21/Swimmer 3"
                         ]
                     },
                     {
@@ -14186,7 +14186,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 20 West/Beauty 1",
-                            "show_items, trainer_172000316, ^$uncleared|Kanto/Route 20 West/Beauty 1"
+                            "show_items, trainer_317, ^$uncleared|Kanto/Route 20 West/Beauty 1"
                         ]
                     },
                     {
@@ -14199,7 +14199,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 20 West/Beauty 2",
-                            "show_items, trainer_172000318, ^$uncleared|Kanto/Route 20 West/Beauty 2"
+                            "show_items, trainer_319, ^$uncleared|Kanto/Route 20 West/Beauty 2"
                         ]
                     },
                     {
@@ -14212,7 +14212,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 20 West/Jr. Trainer F 1",
-                            "show_items, trainer_172000317, ^$uncleared|Kanto/Route 20 West/Jr. Trainer F 1"
+                            "show_items, trainer_318, ^$uncleared|Kanto/Route 20 West/Jr. Trainer F 1"
                         ]
                     },
                     {
@@ -14225,7 +14225,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 20 West/Bird Keeper",
-                            "show_items, trainer_172000319, ^$uncleared|Kanto/Route 20 West/Bird Keeper"
+                            "show_items, trainer_320, ^$uncleared|Kanto/Route 20 West/Bird Keeper"
                         ]
                     },
                     {
@@ -14238,7 +14238,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 20 West/Swimmer 1",
-                            "show_items, trainer_172000320, ^$uncleared|Kanto/Route 20 West/Swimmer 1"
+                            "show_items, trainer_321, ^$uncleared|Kanto/Route 20 West/Swimmer 1"
                         ]
                     },
                     {
@@ -14251,7 +14251,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 20 West/Jr. Trainer F 2",
-                            "show_items, trainer_172000321, ^$uncleared|Kanto/Route 20 West/Jr. Trainer F 2"
+                            "show_items, trainer_322, ^$uncleared|Kanto/Route 20 West/Jr. Trainer F 2"
                         ]
                     },
                     {
@@ -14314,7 +14314,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 20 East/Swimmer 3",
-                            "show_items, trainer_172000325, ^$uncleared|Kanto/Route 20 East/Swimmer 3"
+                            "show_items, trainer_326, ^$uncleared|Kanto/Route 20 East/Swimmer 3"
                         ]
                     },
                     {
@@ -14327,7 +14327,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 20 East/Swimmer 2",
-                            "show_items, trainer_172000324, ^$uncleared|Kanto/Route 20 East/Swimmer 2"
+                            "show_items, trainer_325, ^$uncleared|Kanto/Route 20 East/Swimmer 2"
                         ]
                     },
                     {
@@ -14340,7 +14340,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 20 East/Beauty 4",
-                            "show_items, trainer_172000323, ^$uncleared|Kanto/Route 20 East/Beauty 4"
+                            "show_items, trainer_324, ^$uncleared|Kanto/Route 20 East/Beauty 4"
                         ]
                     },
                     {
@@ -14353,7 +14353,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 20 East/Beauty 3",
-                            "show_items, trainer_172000322, ^$uncleared|Kanto/Route 20 East/Beauty 3"
+                            "show_items, trainer_323, ^$uncleared|Kanto/Route 20 East/Beauty 3"
                         ]
                     }
                 ],
@@ -14379,7 +14379,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 19/Swimmer 1",
-                            "show_items, trainer_172000326, ^$uncleared|Kanto/Route 19/Swimmer 1"
+                            "show_items, trainer_327, ^$uncleared|Kanto/Route 19/Swimmer 1"
                         ]
                     },
                     {
@@ -14392,7 +14392,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 19/Swimmer 2",
-                            "show_items, trainer_172000327, ^$uncleared|Kanto/Route 19/Swimmer 2"
+                            "show_items, trainer_328, ^$uncleared|Kanto/Route 19/Swimmer 2"
                         ]
                     },
                     {
@@ -14405,7 +14405,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 19/Swimmer 3",
-                            "show_items, trainer_172000328, ^$uncleared|Kanto/Route 19/Swimmer 3"
+                            "show_items, trainer_329, ^$uncleared|Kanto/Route 19/Swimmer 3"
                         ]
                     },
                     {
@@ -14418,7 +14418,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 19/Swimmer 5",
-                            "show_items, trainer_172000330, ^$uncleared|Kanto/Route 19/Swimmer 5"
+                            "show_items, trainer_331, ^$uncleared|Kanto/Route 19/Swimmer 5"
                         ]
                     },
                     {
@@ -14431,7 +14431,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 19/Swimmer 4",
-                            "show_items, trainer_172000329, ^$uncleared|Kanto/Route 19/Swimmer 4"
+                            "show_items, trainer_330, ^$uncleared|Kanto/Route 19/Swimmer 4"
                         ]
                     },
                     {
@@ -14444,7 +14444,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 19/Swimmer 6",
-                            "show_items, trainer_172000331, ^$uncleared|Kanto/Route 19/Swimmer 6"
+                            "show_items, trainer_332, ^$uncleared|Kanto/Route 19/Swimmer 6"
                         ]
                     },
                     {
@@ -14457,7 +14457,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 19/Swimmer 7",
-                            "show_items, trainer_172000332, ^$uncleared|Kanto/Route 19/Swimmer 7"
+                            "show_items, trainer_333, ^$uncleared|Kanto/Route 19/Swimmer 7"
                         ]
                     },
                     {
@@ -14470,7 +14470,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 19/Beauty 2",
-                            "show_items, trainer_172000334, ^$uncleared|Kanto/Route 19/Beauty 2"
+                            "show_items, trainer_335, ^$uncleared|Kanto/Route 19/Beauty 2"
                         ]
                     },
                     {
@@ -14483,7 +14483,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 19/Beauty 1",
-                            "show_items, trainer_172000333, ^$uncleared|Kanto/Route 19/Beauty 1"
+                            "show_items, trainer_334, ^$uncleared|Kanto/Route 19/Beauty 1"
                         ]
                     },
                     {
@@ -14496,7 +14496,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 19/Beauty 3",
-                            "show_items, trainer_172000335, ^$uncleared|Kanto/Route 19/Beauty 3"
+                            "show_items, trainer_336, ^$uncleared|Kanto/Route 19/Beauty 3"
                         ]
                     }
                 ],
@@ -14544,7 +14544,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 18/Bird Keeper 1",
-                            "show_items, trainer_172000336, ^$uncleared|Kanto/Route 18/Bird Keeper 1"
+                            "show_items, trainer_337, ^$uncleared|Kanto/Route 18/Bird Keeper 1"
                         ]
                     },
                     {
@@ -14557,7 +14557,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 18/Bird Keeper 2",
-                            "show_items, trainer_172000337, ^$uncleared|Kanto/Route 18/Bird Keeper 2"
+                            "show_items, trainer_338, ^$uncleared|Kanto/Route 18/Bird Keeper 2"
                         ]
                     },
                     {
@@ -14570,7 +14570,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 18/Bird Keeper 3",
-                            "show_items, trainer_172000338, ^$uncleared|Kanto/Route 18/Bird Keeper 3"
+                            "show_items, trainer_339, ^$uncleared|Kanto/Route 18/Bird Keeper 3"
                         ]
                     },
                     {
@@ -14677,7 +14677,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 14/Bird Keeper 1",
-                            "show_items, trainer_172000365, ^$uncleared|Kanto/Route 14/Bird Keeper 1"
+                            "show_items, trainer_366, ^$uncleared|Kanto/Route 14/Bird Keeper 1"
                         ]
                     },
                     {
@@ -14690,7 +14690,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 14/Bird Keeper 2",
-                            "show_items, trainer_172000366, ^$uncleared|Kanto/Route 14/Bird Keeper 2"
+                            "show_items, trainer_367, ^$uncleared|Kanto/Route 14/Bird Keeper 2"
                         ]
                     },
                     {
@@ -14703,7 +14703,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 14/Bird Keeper 3",
-                            "show_items, trainer_172000367, ^$uncleared|Kanto/Route 14/Bird Keeper 3"
+                            "show_items, trainer_368, ^$uncleared|Kanto/Route 14/Bird Keeper 3"
                         ]
                     },
                     {
@@ -14716,7 +14716,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 14/Bird Keeper 4",
-                            "show_items, trainer_172000368, ^$uncleared|Kanto/Route 14/Bird Keeper 4"
+                            "show_items, trainer_369, ^$uncleared|Kanto/Route 14/Bird Keeper 4"
                         ]
                     },
                     {
@@ -14729,7 +14729,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 14/Biker 1",
-                            "show_items, trainer_172000369, ^$uncleared|Kanto/Route 14/Biker 1"
+                            "show_items, trainer_370, ^$uncleared|Kanto/Route 14/Biker 1"
                         ]
                     },
                     {
@@ -14742,7 +14742,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 14/Bird Keeper 5",
-                            "show_items, trainer_172000370, ^$uncleared|Kanto/Route 14/Bird Keeper 5"
+                            "show_items, trainer_371, ^$uncleared|Kanto/Route 14/Bird Keeper 5"
                         ]
                     },
                     {
@@ -14755,7 +14755,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 14/Biker 2",
-                            "show_items, trainer_172000371, ^$uncleared|Kanto/Route 14/Biker 2"
+                            "show_items, trainer_372, ^$uncleared|Kanto/Route 14/Biker 2"
                         ]
                     },
                     {
@@ -14768,7 +14768,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 14/Biker 3",
-                            "show_items, trainer_172000372, ^$uncleared|Kanto/Route 14/Biker 3"
+                            "show_items, trainer_373, ^$uncleared|Kanto/Route 14/Biker 3"
                         ]
                     },
                     {
@@ -14781,7 +14781,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 14/Biker 4",
-                            "show_items, trainer_172000373, ^$uncleared|Kanto/Route 14/Biker 4"
+                            "show_items, trainer_374, ^$uncleared|Kanto/Route 14/Biker 4"
                         ]
                     },
                     {
@@ -14794,7 +14794,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 14/Bird Keeper 6",
-                            "show_items, trainer_172000374, ^$uncleared|Kanto/Route 14/Bird Keeper 6"
+                            "show_items, trainer_375, ^$uncleared|Kanto/Route 14/Bird Keeper 6"
                         ]
                     },
                     {
@@ -14892,7 +14892,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 8/Lass 1",
-                            "show_items, trainer_172000432, ^$uncleared|Kanto/Route 8/Lass 1"
+                            "show_items, trainer_433, ^$uncleared|Kanto/Route 8/Lass 1"
                         ]
                     },
                     {
@@ -14905,7 +14905,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 8/Gambler 1",
-                            "show_items, trainer_172000433, ^$uncleared|Kanto/Route 8/Gambler 1"
+                            "show_items, trainer_434, ^$uncleared|Kanto/Route 8/Gambler 1"
                         ]
                     },
                     {
@@ -14918,7 +14918,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 8/Super Nerd 1",
-                            "show_items, trainer_172000434, ^$uncleared|Kanto/Route 8/Super Nerd 1"
+                            "show_items, trainer_435, ^$uncleared|Kanto/Route 8/Super Nerd 1"
                         ]
                     },
                     {
@@ -14931,7 +14931,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 8/Lass 4",
-                            "show_items, trainer_172000438, ^$uncleared|Kanto/Route 8/Lass 4"
+                            "show_items, trainer_439, ^$uncleared|Kanto/Route 8/Lass 4"
                         ]
                     },
                     {
@@ -14944,7 +14944,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 8/Lass 3",
-                            "show_items, trainer_172000437, ^$uncleared|Kanto/Route 8/Lass 3"
+                            "show_items, trainer_438, ^$uncleared|Kanto/Route 8/Lass 3"
                         ]
                     },
                     {
@@ -14957,7 +14957,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 8/Super Nerd 2",
-                            "show_items, trainer_172000436, ^$uncleared|Kanto/Route 8/Super Nerd 2"
+                            "show_items, trainer_437, ^$uncleared|Kanto/Route 8/Super Nerd 2"
                         ]
                     },
                     {
@@ -14970,7 +14970,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 8/Lass 2",
-                            "show_items, trainer_172000435, ^$uncleared|Kanto/Route 8/Lass 2"
+                            "show_items, trainer_436, ^$uncleared|Kanto/Route 8/Lass 2"
                         ]
                     },
                     {
@@ -14983,7 +14983,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 8/Gambler 2",
-                            "show_items, trainer_172000439, ^$uncleared|Kanto/Route 8/Gambler 2"
+                            "show_items, trainer_440, ^$uncleared|Kanto/Route 8/Gambler 2"
                         ]
                     },
                     {
@@ -14996,7 +14996,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 8/Super Nerd 3",
-                            "show_items, trainer_172000440, ^$uncleared|Kanto/Route 8/Super Nerd 3"
+                            "show_items, trainer_441, ^$uncleared|Kanto/Route 8/Super Nerd 3"
                         ]
                     },
                     {
@@ -15092,7 +15092,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 6/Jr. Trainer F 1",
-                            "show_items, trainer_172000442, ^$uncleared|Kanto/Route 6/Jr. Trainer F 1"
+                            "show_items, trainer_443, ^$uncleared|Kanto/Route 6/Jr. Trainer F 1"
                         ]
                     },
                     {
@@ -15105,7 +15105,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 6/Jr. Trainer M 1",
-                            "show_items, trainer_172000443, ^$uncleared|Kanto/Route 6/Jr. Trainer M 1"
+                            "show_items, trainer_444, ^$uncleared|Kanto/Route 6/Jr. Trainer M 1"
                         ]
                     },
                     {
@@ -15118,7 +15118,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 6/Bug Catcher 2",
-                            "show_items, trainer_172000444, ^$uncleared|Kanto/Route 6/Bug Catcher 2"
+                            "show_items, trainer_445, ^$uncleared|Kanto/Route 6/Bug Catcher 2"
                         ]
                     },
                     {
@@ -15131,7 +15131,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 6/Bug Catcher 1",
-                            "show_items, trainer_172000441, ^$uncleared|Kanto/Route 6/Bug Catcher 1"
+                            "show_items, trainer_442, ^$uncleared|Kanto/Route 6/Bug Catcher 1"
                         ]
                     },
                     {
@@ -15144,7 +15144,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 6/Jr. Trainer F 2",
-                            "show_items, trainer_172000445, ^$uncleared|Kanto/Route 6/Jr. Trainer F 2"
+                            "show_items, trainer_446, ^$uncleared|Kanto/Route 6/Jr. Trainer F 2"
                         ]
                     },
                     {
@@ -15157,7 +15157,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 6/Jr. Trainer M 2",
-                            "show_items, trainer_172000446, ^$uncleared|Kanto/Route 6/Jr. Trainer M 2"
+                            "show_items, trainer_447, ^$uncleared|Kanto/Route 6/Jr. Trainer M 2"
                         ]
                     },
                     {
@@ -15231,7 +15231,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 3/Bug Catcher 1",
-                            "show_items, trainer_172000449, ^$uncleared|Kanto/Route 3/Bug Catcher 1"
+                            "show_items, trainer_450, ^$uncleared|Kanto/Route 3/Bug Catcher 1"
                         ]
                     },
                     {
@@ -15244,7 +15244,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 3/Lass 1",
-                            "show_items, trainer_172000448, ^$uncleared|Kanto/Route 3/Lass 1"
+                            "show_items, trainer_449, ^$uncleared|Kanto/Route 3/Lass 1"
                         ]
                     },
                     {
@@ -15257,7 +15257,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 3/Youngster 1",
-                            "show_items, trainer_172000450, ^$uncleared|Kanto/Route 3/Youngster 1"
+                            "show_items, trainer_451, ^$uncleared|Kanto/Route 3/Youngster 1"
                         ]
                     },
                     {
@@ -15270,7 +15270,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 3/Bug Catcher 2",
-                            "show_items, trainer_172000451, ^$uncleared|Kanto/Route 3/Bug Catcher 2"
+                            "show_items, trainer_452, ^$uncleared|Kanto/Route 3/Bug Catcher 2"
                         ]
                     },
                     {
@@ -15283,7 +15283,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 3/Lass 2",
-                            "show_items, trainer_172000452, ^$uncleared|Kanto/Route 3/Lass 2"
+                            "show_items, trainer_453, ^$uncleared|Kanto/Route 3/Lass 2"
                         ]
                     },
                     {
@@ -15296,7 +15296,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 3/Bug Catcher 3",
-                            "show_items, trainer_172000454, ^$uncleared|Kanto/Route 3/Bug Catcher 3"
+                            "show_items, trainer_455, ^$uncleared|Kanto/Route 3/Bug Catcher 3"
                         ]
                     },
                     {
@@ -15309,7 +15309,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 3/Youngster 2",
-                            "show_items, trainer_172000453, ^$uncleared|Kanto/Route 3/Youngster 2"
+                            "show_items, trainer_454, ^$uncleared|Kanto/Route 3/Youngster 2"
                         ]
                     },
                     {
@@ -15322,7 +15322,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 3/Lass 3",
-                            "show_items, trainer_172000455, ^$uncleared|Kanto/Route 3/Lass 3"
+                            "show_items, trainer_456, ^$uncleared|Kanto/Route 3/Lass 3"
                         ]
                     },
                     {
@@ -15440,7 +15440,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Indigo Plateau/Lorelei",
-                            "show_items, trainer_172000521, ^$uncleared|Kanto/Indigo Plateau/Lorelei"
+                            "show_items, trainer_522, ^$uncleared|Kanto/Indigo Plateau/Lorelei"
                         ]
                     },
                     {
@@ -15475,7 +15475,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Indigo Plateau/Bruno",
-                            "show_items, trainer_172000522, ^$uncleared|Kanto/Indigo Plateau/Bruno"
+                            "show_items, trainer_523, ^$uncleared|Kanto/Indigo Plateau/Bruno"
                         ]
                     },
                     {
@@ -15510,7 +15510,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Indigo Plateau/Agatha",
-                            "show_items, trainer_172000523, ^$uncleared|Kanto/Indigo Plateau/Agatha"
+                            "show_items, trainer_524, ^$uncleared|Kanto/Indigo Plateau/Agatha"
                         ]
                     },
                     {
@@ -15545,7 +15545,7 @@
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Indigo Plateau/Lance",
-                            "show_items, trainer_172000524, ^$uncleared|Kanto/Indigo Plateau/Lance"
+                            "show_items, trainer_525, ^$uncleared|Kanto/Indigo Plateau/Lance"
                         ]
                     },
                     {
