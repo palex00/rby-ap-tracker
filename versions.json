@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "package_version": "3.3.2",
+      "download_url": "https://github.com/palex00/rby-ap-tracker/archive/refs/tags/3.3.2.zip",
+      "sha256": "318b46ba186e819ee10ff405f333303e4c2b0f70e265ce0ca602378c2b8373d9",
+      "changelog": [
+        "Check release notes"
+      ]
+    },
+    {
       "package_version": "3.3.1",
       "download_url": "https://github.com/palex00/rby-ap-tracker/archive/refs/tags/3.3.1.zip",
       "sha256": "dddd2343afb203f0c84940192f18cfe978a1295738000cc1402d650fa7642ebb",
