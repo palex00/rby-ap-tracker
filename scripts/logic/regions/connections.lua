@@ -1865,7 +1865,7 @@ R["Cerulean Cave 1F-SE"]:connect_warp(R["Cerulean City-Cave"], "Cerulean Cave 1F
 R["Cerulean Cave 1F-SE"]:connect_warp(R["Cerulean Cave 2F-E"], "Cerulean Cave 1F-SE to Cerulean Cave 2F-E", ER_INTERIOR, RB)
 
 -- === Cerulean Cave 1F-NE ===
-R["Cerulean Cave 1F-NE"]:connect_one_way(R["Route 23/Cerulean Cave Fishing"], "Cerulean Cave 1F-NE to Route 23/Cerulean Cave Fishing", super_rod)
+R["Cerulean Cave 1F-NE"]:connect_one_way(R["Route 23/Cerulean Cave Fishing"], "Cerulean Cave 1F-NE to Route 23/Cerulean Cave Fishing", super_rod, RB)
 R["Cerulean Cave 1F-NE"]:connect_one_way(R["Cerulean Cave 1F-Wild"], "Cerulean Cave 1F-NE to Cerulean Cave 1F-Wild")
 R["Cerulean Cave 1F-NE"]:connect_one_way(R["Cerulean Cave 1F-Water"], "Cerulean Cave 1F-NE to Cerulean Cave 1F-Water", surf)
 R["Cerulean Cave 1F-NE"]:connect_warp(R["Cerulean Cave 2F-E"], "Cerulean Cave 1F-NE to Cerulean Cave 2F-E", ER_INTERIOR, RB)
@@ -1878,7 +1878,7 @@ R["Cerulean Cave 1F-N"]:connect_warp(R["Cerulean Cave 2F-N"], "Cerulean Cave 1F-
 R["Cerulean Cave 1F-N"]:connect_warp(R["Cerulean Cave 2F-E"], "Cerulean Cave 1F-N to Cerulean Cave 2F-E", ER_INTERIOR, YELLOW)
 
 -- === Cerulean Cave 1F-C (Yellow) ===
-R["Cerulean Cave 1F-C"]:connect_one_way(R["Route 23/Cerulean Cave Fishing"], "Cerulean Cave 1F-C to Route 23/Cerulean Cave Fishing", super_rod)
+R["Cerulean Cave 1F-C"]:connect_one_way(R["Route 23/Cerulean Cave Fishing"], "Cerulean Cave 1F-C to Route 23/Cerulean Cave Fishing", super_rod, YELLOW)
 R["Cerulean Cave 1F-C"]:connect_one_way(R["Cerulean Cave 1F-Wild"], "Cerulean Cave 1F-C to Cerulean Cave 1F-Wild")
 R["Cerulean Cave 1F-C"]:connect_warp(R["Cerulean Cave 2F-S"], "Cerulean Cave 1F-C to Cerulean Cave 2F-S", ER_INTERIOR, YELLOW)
 R["Cerulean Cave 1F-C"]:connect_warp(R["Cerulean Cave 2F-E"], "Cerulean Cave 1F-C to Cerulean Cave 2F-E", ER_INTERIOR, YELLOW)
