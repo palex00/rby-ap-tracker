@@ -121,12 +121,16 @@ function get_ap_locations()
 end
 
 function trainersanity_init(locations)
-    -- trainersanity checks have ids in the ranges 216-532 and 710-723
+    -- trainersanity checks have ids in the ranges 153-462 and 629-649
+    -- 649 is an item in Yellow
+    local yellow = has("game_yellow") > 0
+    local last = yellow and 648 or 649
+    local full = yellow and 330 or 331
     local total = 0
     
-    for _, range in ipairs({ { 216, 532 }, { 710, 723 } }) do
+    for _, range in ipairs({ { 153, 462 }, { 629, 649 } }) do
         for i = range[1], range[2] do
-            if locations[i] then
+            if locations[i] and i <= last then
                 Tracker:FindObjectForCode("trainer_" .. i).Active = true
                 total = total + 1
             else
@@ -137,7 +141,7 @@ function trainersanity_init(locations)
     
     if total == 0 then
         TRAINERS:setType("none")
-    elseif total == 331 then
+    elseif total == full then
         TRAINERS:setType("full")
     else
         TRAINERS:setType("partial")
@@ -150,7 +154,7 @@ function dexsanity_init(locations)
 	for i = 1, 151 do
     
         --check to see if the dexsanity location exists in the list of all checks
-		local dexID = i + 549
+		local dexID = i + 468
 		local check_exists = locations[dexID]
         local obj = Tracker:FindObjectForCode("dexsanity_".. i)
         

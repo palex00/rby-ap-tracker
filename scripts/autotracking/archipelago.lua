@@ -5,6 +5,7 @@ ScriptHost:LoadScript("scripts/autotracking/map_mapping.lua")
 
 CUR_INDEX = -1
 SLOT_DATA = nil
+CUR_MAPPING = LOCATION_MAPPING
 LOCAL_ITEMS = {}
 GLOBAL_ITEMS = {}
 STORE_STONES = { "leafstone", "thunderstone", "waterstone", "firestone" }
@@ -44,6 +45,7 @@ function onClear(slot_data)
     end
     load_layout("tracker_default", "layouts/tracker.json")
     Tracker:FindObjectForCode("opt_game").CurrentStage = GAME_STAGES[game]
+    CUR_MAPPING = game == "Pokemon Yellow" and LOCATION_MAPPING_YELLOW or LOCATION_MAPPING
 
     -- without stonesanity the store stones are marked by hand, so they are kept per slot
     local stones = {}
@@ -68,20 +70,22 @@ function onClear(slot_data)
     end
     
     -- reset locations
-    for _, v in pairs(LOCATION_MAPPING) do
-        if v[1] then
-            if AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
-                print(string.format("onClear: clearing location %s", v[1]))
-            end
-            local obj = Tracker:FindObjectForCode(v[1])
-            if obj then
-                if v[1]:sub(1, 1) == "@" then
-                    obj.AvailableChestCount = obj.ChestCount
-                else
-                    obj.Active = false
+    for _, mapping in ipairs({ LOCATION_MAPPING, LOCATION_MAPPING_YELLOW }) do
+        for _, v in pairs(mapping) do
+            if v[1] then
+                if AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
+                    print(string.format("onClear: clearing location %s", v[1]))
                 end
-            elseif AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
-                print(string.format("onClear: could not find object for code %s", v[1]))
+                local obj = Tracker:FindObjectForCode(v[1])
+                if obj then
+                    if v[1]:sub(1, 1) == "@" then
+                        obj.AvailableChestCount = obj.ChestCount
+                    else
+                        obj.Active = false
+                    end
+                elseif AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
+                    print(string.format("onClear: could not find object for code %s", v[1]))
+                end
             end
         end
     end
@@ -184,7 +188,7 @@ end
 
 -- called when a location gets cleared
 function onLocation(location_id, location_name)
-    local v = LOCATION_MAPPING[location_id]
+    local v = CUR_MAPPING[location_id]
     if not v then
         return
     end
