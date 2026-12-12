@@ -31,7 +31,7 @@ function onClear(slot_data)
         load_layout("tracker_default", "layouts/not_rb.json")
         return
     end
-    if apworld ~= "v6" then
+    if apworld ~= "v7" then
         load_layout("tracker_default", "layouts/versionmismatch.json")
         return
     end
