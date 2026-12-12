@@ -18,7 +18,7 @@ NAMED_NODES = {}
 ---@type string[]
 NAMED_NODES_KEYS = {}
 
--- door_shuffle: 0 off, 1 simple, 2 interiors, 3 full, 4 insanity, 5 decoupled
+-- door_shuffle: 0 off, 1 simple, 2 interiors, 3 full, 4 insanity, 5 decoupled, 6 mapped
 -- Rock Tunnel's ladders are shuffled from Full up, its rooms come from rock_tunnel.lua.
 ER_SETTINGS = { door_shuffle = 0, warp_tiles = false }
 
@@ -135,7 +135,8 @@ end
 --- door_shuffle() in regions.py (the order of the checks matters):
 ---   * warp tiles follow their own setting only
 ---   * fixed pairs (Player's House stairs, Elite Four, Safari Zone in Simple/Interiors, Fuchsia
----     <-> Safari Zone Gate in Simple) are always paired vanilla, so they are not shuffled here
+---     <-> Safari Zone Gate in Simple, Pokemon Mansion stairs and Route 20 <-> Seafoam 1F in
+---     Mapped) are always paired vanilla, so they are not shuffled here
 ---   * Simple has two quirks (Game Corner stairs on, Celadon <-> Game Corner off)
 ---   * otherwise exterior doors shuffle from Simple up, interior ones from Full up
 ---@param er table

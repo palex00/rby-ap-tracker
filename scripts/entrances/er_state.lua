@@ -258,8 +258,8 @@ function ErClearButton:onRightClick()
     self:disarm()
 end
 
--- er_doors stage -> door_shuffle, Full also covers Insanity
-local DOOR_SHUFFLE_BY_STAGE = { [0] = 0, 1, 2, 3, 5 }
+-- er_doors stage -> door_shuffle, Full also covers Insanity and Insanity Mapped
+local DOOR_SHUFFLE_BY_STAGE = { [0] = 0, 1, 2, 3, 5, 6 }
 
 function RefreshERSettings()
     ER_SETTINGS.door_shuffle = DOOR_SHUFFLE_BY_STAGE[Tracker:FindObjectForCode("er_doors").CurrentStage]

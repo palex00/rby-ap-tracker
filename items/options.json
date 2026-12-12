@@ -536,6 +536,27 @@
         ]
     },
     {
+        "name": "Officer Jenny",
+        "type": "progressive",
+        "loop": true,
+        "allow_disabled": false,
+        "initial_stage_idx": 1,
+        "stages": [
+            {
+                "name": "Officer Jenny (Yellow) - Get Thunder Badge",
+                "img": "images/options/jenny_badge.png",
+                "codes": "opt_jenny, opt_jenny_badge",
+                "inherit_codes": false
+            },
+            {
+                "name": "Officer Jenny (Yellow) - Defeat Lt. Surge",
+                "img": "images/options/jenny_surge.png",
+                "codes": "opt_jenny, opt_jenny_surge",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
         "name": "Prizesanity",
         "type": "progressive",
         "loop": true,
@@ -1422,7 +1443,7 @@
                 "inherit_codes": false
             },
             {
-                "name": "Door Shuffle: Full / Insanity",
+                "name": "Door Shuffle: Full / Insanity / Insanity Mapped",
                 "img": "images/entrances/entrance_unexplored.png",
                 "img_mods": "overlay|images/entrances/overlay_insanity.png",
                 "codes": "er_doors, er_doors_full",
@@ -1432,6 +1453,13 @@
                 "name": "Door Shuffle: Decoupled",
                 "img": "images/options/er_decoupled.png",
                 "codes": "er_doors, er_doors_decoupled",
+                "inherit_codes": false
+            },
+            {
+                "name": "Door Shuffle: Mapped",
+                "img": "images/entrances/entrance_unexplored.png",
+                "img_mods": "overlay|images/entrances/overlay_mapped.png",
+                "codes": "er_doors, er_doors_mapped",
                 "inherit_codes": false
             }
         ]

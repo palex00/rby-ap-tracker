@@ -30,8 +30,10 @@ local ER_INTERIOR = { interior = true } -- interior <-> interior: shuffled from 
 local ER_WARP_TILE = { warp_tile = true } -- Silph Co / Saffron Gym warp tiles: own setting
 local ER_SIMPLE_ON = { interior = true, simple = true } -- Game Corner stairs <-> Rocket Hideout B1F: interior, but Simple shuffles it
 local ER_SIMPLE_OFF = { simple = false } -- Celadon City <-> Game Corner, Indigo Plateau <-> Lobby: exterior, but Simple keeps them
-local ER_FIXED_FULL = { interior = true, fixed = { [3] = true, [4] = true, [5] = true } } -- Player's House stairs / Elite Four chain: always paired vanilla
+local ER_FIXED_FULL = { interior = true, fixed = { [3] = true, [4] = true, [5] = true, [6] = true } } -- Player's House stairs / Elite Four chain: always paired vanilla
 local ER_FIXED_SIMPLE = { fixed = { [1] = true } } -- Fuchsia <-> Safari Zone Gate: vanilla in Simple
+local ER_FIXED_MAPPED = { interior = true, fixed = { [6] = true } } -- Pokemon Mansion stairs: vanilla in Mapped
+local ER_FIXED_MAPPED_EXT = { fixed = { [6] = true } } -- Route 20 <-> Seafoam 1F: vanilla in Mapped
 local ER_FIXED_SAFARI = { fixed = { [1] = true, [2] = true } } -- Safari Zone's own doors: vanilla in Simple/Interiors, randomly forced (but shown) from Full up
 
 -- Walking-edge rules (apworld lambda -> pack logic).
@@ -461,40 +463,40 @@ R["Viridian Pokemon Center"]:connect_warp(R["Viridian City"], "Viridian Pokemon 
 
 -- === Pokemon Mansion 1F ===
 R["Pokemon Mansion 1F"]:connect_one_way(R["Pokemon Mansion 1F-Wild"], "Pokemon Mansion 1F to Pokemon Mansion 1F-Wild")
-R["Pokemon Mansion 1F"]:connect_warp(R["Pokemon Mansion 2F"], "Pokemon Mansion 1F to Pokemon Mansion 2F", ER_INTERIOR)
+R["Pokemon Mansion 1F"]:connect_warp(R["Pokemon Mansion 2F"], "Pokemon Mansion 1F to Pokemon Mansion 2F", ER_FIXED_MAPPED)
 R["Pokemon Mansion 1F"]:connect_warp(R["Cinnabar Island-M"], "Pokemon Mansion 1F to Cinnabar Island-M", ER_EXTERIOR)
 
 -- === Pokemon Mansion 1F-SE ===
 R["Pokemon Mansion 1F-SE"]:connect_one_way(R["Pokemon Mansion 1F-Wild"], "Pokemon Mansion 1F-SE to Pokemon Mansion 1F-Wild")
-R["Pokemon Mansion 1F-SE"]:connect_warp(R["Pokemon Mansion B1F"], "Pokemon Mansion 1F-SE to Pokemon Mansion B1F", ER_INTERIOR)
+R["Pokemon Mansion 1F-SE"]:connect_warp(R["Pokemon Mansion B1F"], "Pokemon Mansion 1F-SE to Pokemon Mansion B1F", ER_FIXED_MAPPED)
 R["Pokemon Mansion 1F-SE"]:connect_warp(R["Cinnabar Island-M"], "Pokemon Mansion 1F-SE to Cinnabar Island-M", ER_EXTERIOR)
 
 -- === Pokemon Mansion 2F ===
-R["Pokemon Mansion 2F"]:connect_warp(R["Pokemon Mansion 1F"], "Pokemon Mansion 2F to Pokemon Mansion 1F", ER_INTERIOR)
-R["Pokemon Mansion 2F"]:connect_warp(R["Pokemon Mansion 3F-SW"], "Pokemon Mansion 2F to Pokemon Mansion 3F-SW", ER_INTERIOR)
-R["Pokemon Mansion 2F"]:connect_warp(R["Pokemon Mansion 3F"], "Pokemon Mansion 2F to Pokemon Mansion 3F", ER_INTERIOR)
+R["Pokemon Mansion 2F"]:connect_warp(R["Pokemon Mansion 1F"], "Pokemon Mansion 2F to Pokemon Mansion 1F", ER_FIXED_MAPPED)
+R["Pokemon Mansion 2F"]:connect_warp(R["Pokemon Mansion 3F-SW"], "Pokemon Mansion 2F to Pokemon Mansion 3F-SW", ER_FIXED_MAPPED)
+R["Pokemon Mansion 2F"]:connect_warp(R["Pokemon Mansion 3F"], "Pokemon Mansion 2F to Pokemon Mansion 3F", ER_FIXED_MAPPED)
 
 -- === Pokemon Mansion 2F-E ===
 R["Pokemon Mansion 2F-E"]:connect_one_way(R["Pokemon Mansion 2F-Wild"], "Pokemon Mansion 2F-E to Pokemon Mansion 2F-Wild")
-R["Pokemon Mansion 2F-E"]:connect_warp(R["Pokemon Mansion 3F-SE"], "Pokemon Mansion 2F-E to Pokemon Mansion 3F-SE", ER_INTERIOR)
+R["Pokemon Mansion 2F-E"]:connect_warp(R["Pokemon Mansion 3F-SE"], "Pokemon Mansion 2F-E to Pokemon Mansion 3F-SE", ER_FIXED_MAPPED)
 
 -- === Pokemon Mansion 3F ===
 R["Pokemon Mansion 3F"]:connect_one_way(R["Pokemon Mansion 3F-Wild"], "Pokemon Mansion 3F to Pokemon Mansion 3F-Wild")
 R["Pokemon Mansion 3F"]:connect_one_way(R["Pokemon Mansion 3F-SE"], "Pokemon Mansion 3F to Pokemon Mansion 3F-SE")
-R["Pokemon Mansion 3F"]:connect_warp(R["Pokemon Mansion 2F"], "Pokemon Mansion 3F to Pokemon Mansion 2F", ER_INTERIOR)
+R["Pokemon Mansion 3F"]:connect_warp(R["Pokemon Mansion 2F"], "Pokemon Mansion 3F to Pokemon Mansion 2F", ER_FIXED_MAPPED)
 
 -- === Pokemon Mansion 3F-SE ===
 R["Pokemon Mansion 3F-SE"]:connect_one_way(R["Pokemon Mansion 3F-Wild"], "Pokemon Mansion 3F-SE to Pokemon Mansion 3F-Wild")
 R["Pokemon Mansion 3F-SE"]:connect_one_way(R["Pokemon Mansion 2F"], "Pokemon Mansion 3F-SE to Pokemon Mansion 2F")
 R["Pokemon Mansion 3F-SE"]:connect_one_way(R["Pokemon Mansion 1F-SE"], "Pokemon Mansion 3F-SE to Pokemon Mansion 1F-SE")
-R["Pokemon Mansion 3F-SE"]:connect_warp(R["Pokemon Mansion 2F-E"], "Pokemon Mansion 3F-SE to Pokemon Mansion 2F-E", ER_INTERIOR)
+R["Pokemon Mansion 3F-SE"]:connect_warp(R["Pokemon Mansion 2F-E"], "Pokemon Mansion 3F-SE to Pokemon Mansion 2F-E", ER_FIXED_MAPPED)
 
 -- === Pokemon Mansion 3F-SW ===
 R["Pokemon Mansion 3F-SW"]:connect_one_way(R["Pokemon Mansion 3F-Wild"], "Pokemon Mansion 3F-SW to Pokemon Mansion 3F-Wild")
-R["Pokemon Mansion 3F-SW"]:connect_warp(R["Pokemon Mansion 2F"], "Pokemon Mansion 3F-SW to Pokemon Mansion 2F", ER_INTERIOR)
+R["Pokemon Mansion 3F-SW"]:connect_warp(R["Pokemon Mansion 2F"], "Pokemon Mansion 3F-SW to Pokemon Mansion 2F", ER_FIXED_MAPPED)
 
 -- === Pokemon Mansion B1F ===
-R["Pokemon Mansion B1F"]:connect_warp(R["Pokemon Mansion 1F-SE"], "Pokemon Mansion B1F to Pokemon Mansion 1F-SE", ER_INTERIOR)
+R["Pokemon Mansion B1F"]:connect_warp(R["Pokemon Mansion 1F-SE"], "Pokemon Mansion B1F to Pokemon Mansion 1F-SE", ER_FIXED_MAPPED)
 
 -- === Rock Tunnel ladders and exits <-> rooms ===
 -- which room each one is in can be randomized, so every combination gets an edge and only the current one opens
@@ -558,7 +560,7 @@ R["Rock Tunnel B1F-W"]:connect_one_way(R["Rock Tunnel B1F-Wild"], "Rock Tunnel B
 R["Seafoam Islands 1F"]:connect_one_way(R["Seafoam Islands 1F-Wild"], "Seafoam Islands 1F to Seafoam Islands 1F-Wild")
 R["Seafoam Islands 1F"]:connect_one_way(R["Seafoam Islands B1F"], "Seafoam Islands 1F to Seafoam Islands B1F (Drop)")
 R["Seafoam Islands 1F"]:connect_one_way(R["Seafoam Islands B1F-NE"], "Seafoam Islands 1F to Seafoam Islands B1F-NE (Drop)")
-R["Seafoam Islands 1F"]:connect_warp(R["Route 20-IE"], "Seafoam Islands 1F to Route 20-IE", ER_EXTERIOR)
+R["Seafoam Islands 1F"]:connect_warp(R["Route 20-IE"], "Seafoam Islands 1F to Route 20-IE", ER_FIXED_MAPPED_EXT)
 R["Seafoam Islands 1F"]:connect_warp(R["Seafoam Islands B1F"], "Seafoam Islands 1F to Seafoam Islands B1F", ER_INTERIOR)
 R["Seafoam Islands 1F"]:connect_warp(R["Seafoam Islands B1F-NE"], "Seafoam Islands 1F to Seafoam Islands B1F-NE", ER_INTERIOR)
 
@@ -1071,7 +1073,7 @@ R["Route 20-IW"]:connect_warp(R["Seafoam Islands 1F-SE"], "Route 20-IW to Seafoa
 -- === Route 20-IE ===
 R["Route 20-IE"]:connect_one_way(R["Sea Routes/Cinnabar/Seafoam Fishing"], "Route 20-IE to Sea Routes/Cinnabar/Seafoam Fishing", super_rod)
 R["Route 20-IE"]:connect_one_way(R["Route 20-W"], "Route 20-IE to Route 20-W", surf)
-R["Route 20-IE"]:connect_warp(R["Seafoam Islands 1F"], "Route 20-IE to Seafoam Islands 1F", ER_EXTERIOR)
+R["Route 20-IE"]:connect_warp(R["Seafoam Islands 1F"], "Route 20-IE to Seafoam Islands 1F", ER_FIXED_MAPPED_EXT)
 
 -- === Route 20-E ===
 R["Route 20-E"]:connect_one_way(R["Route 20-IW"], "Route 20-E to Route 20-IW", surf)

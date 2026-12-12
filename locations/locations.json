@@ -12984,7 +12984,7 @@
                     {
                         "name": "Trade",
                         "access_rules": [
-                            "^$CanReach|Underground Path Route 5, ^$CanReach|Route 24"
+                            "^$CanReach|Underground Path Route 5, ^$CanReach|Safari Zone East"
                         ],
                         "visibility_rules": [
                             "show_encounters, ^$uncleared|Kanto/Underground Tunnel North-South/Trade"

@@ -47,8 +47,7 @@ In this mode, the entrances you need to traverse will also blink.
 Routing Mode considers Fly and Returning to Home if it is a faster alternative than normal walking.
 
 **Randomized Rock Tunnel**
-If you play with Randomize Rock Tunnel, turn on "Rock Tunnel: Randomized" in the pack settings, next to Door Shuffle. The apworld does not tell the pack about that option.
-The pack then works out which ladders and checks are connected in your seed. This only makes a difference from Full Door Shuffle upwards. The map images keep showing the vanilla layout.
+If you play with Randomize Rock Tunnel, the pack works out which ladders and checks are connected in your seed. This only makes a difference from Full Door Shuffle upwards. The map images keep showing the vanilla layout.
 
 **Tools-Section**
 These are various quick settings that help you configure the pack.

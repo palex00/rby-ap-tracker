@@ -6,6 +6,7 @@ STAGE_CODES = {
     extra_key_items = "opt_extra_key_items",
     tea = "opt_tea",
     robbed_house_officer = "opt_officer",
+    vermilion_city_jenny_requirement = "opt_jenny",
     elite_four_badges_condition = "e4b_digit",
     victory_road_condition = "vr_digit",
     route_22_gate_condition = "rt22_digit",
@@ -20,7 +21,7 @@ STAGE_CODES = {
     bicycle_gate_skips = "opt_bike_skips",
     stonesanity = "opt_stonesanity",
     dark_rock_tunnel_logic = "opt_dark_rock_tunnel",
-    randomize_rock_tunnel = "opt_rock_tunnel", -- not sent by V6 yet
+    randomize_rock_tunnel = "opt_rock_tunnel",
     require_pokedex = "opt_dex_required",
     area_1_to_1_mapping = "opt_encounter",
     split_card_key = "opt_cardkey",
@@ -52,6 +53,40 @@ IGNORED_CODES = {
     secondary_type_chance = "",
     gen_seed = "",
     region_seed = "",
+    accessibility = "",
+    trainer_name = "",
+    rival_name = "",
+    badgesanity = "",
+    fossil_check_item_types = "",
+    dexsanity = "",
+    tm_same_type_compatibility = "",
+    tm_normal_type_compatibility = "",
+    tm_other_type_compatibility = "",
+    move_balancing = "",
+    no_trapping_moves = "",
+    randomize_tm_moves = "",
+    randomize_pokemon_stats = "",
+    randomize_pokemon_catch_rates = "",
+    minimum_catch_rate = "",
+    randomize_pokemon_movesets = "",
+    confine_transform_to_ditto = "",
+    start_with_four_moves = "",
+    randomize_type_chart = "",
+    normal_matchups = "",
+    super_effective_matchups = "",
+    not_very_effective_matchups = "",
+    immunity_matchups = "",
+    type_chart_seed = "",
+    randomize_trainer_parties = "",
+    trainer_legendaries = "",
+    randomize_pokemon_palettes = "",
+    trap_percentage = "",
+    poison_trap_weight = "",
+    fire_trap_weight = "",
+    paralyze_trap_weight = "",
+    sleep_trap_weight = "",
+    ice_trap_weight = "",
+    progression_pokemon_locations = "",
     
     -- Special handling for these
     rock_tunnel_seed = "",
@@ -59,6 +94,7 @@ IGNORED_CODES = {
     warp_tile_shuffle = "",
     old_man = "",
     elite_four_pokedex_condition = "",
+    elite_four_pokedex_total = "",
     elite_four_key_items_condition = "",
     cerulean_cave_key_items_condition = "",
     extra_badges = "",
@@ -121,12 +157,11 @@ function get_slot_options(slot_data)
 		end
 	end
 
-    if slot_data["elite_four_pokedex_condition"] then
+    if slot_data["elite_four_pokedex_total"] then
 		local hunds = Tracker:FindObjectForCode("e4p_digit1")
 		local tens = Tracker:FindObjectForCode("e4p_digit2")
 		local ones = Tracker:FindObjectForCode("e4p_digit3")
-		-- percentage of the obtainable Pokemon, which slot_data doesn't have, so this is the highest it can be
-		local val = math.floor(151 / 100 * slot_data["elite_four_pokedex_condition"])
+		local val = slot_data["elite_four_pokedex_total"]
 		if hunds and tens and ones then
 			hunds.CurrentStage = val // 100
 			tens.CurrentStage = val % 100 // 10
@@ -195,9 +230,9 @@ function get_slot_options(slot_data)
 		Tracker:FindObjectForCode('automap').CurrentStage = 0
 	end
 
-	-- Full and Insanity shuffle the same doors
+	-- Full, Insanity and Insanity Mapped shuffle the same doors
 	if slot_data["door_shuffle"] then
-		local stages = { [0] = 0, 1, 2, 3, 3, 4 }
+		local stages = { [0] = 0, 1, 2, 3, 3, 4, 5, 3 }
 		Tracker:FindObjectForCode('er_doors').CurrentStage = stages[slot_data["door_shuffle"]]
 	end
 
