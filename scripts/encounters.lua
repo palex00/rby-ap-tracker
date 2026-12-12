@@ -150,6 +150,7 @@ ENCOUNTER_SECTIONS = {
     "@Kanto/Fishing Is Fun/Super Rod (Route 23 & Cerulean Cave)",
     "@Kanto/Fishing Is Fun/Super Rod (Fuchsia)",
     "@Kanto/Vermilion City/Trade",
+    "@Kanto/Vermilion City/Static Encounter: Squirtle",
     "@Kanto/Celadon City/Static Encounter: Eevee",
     "@Kanto/Route 2/Trade",
     "@Kanto/Cerulean City/Trade",

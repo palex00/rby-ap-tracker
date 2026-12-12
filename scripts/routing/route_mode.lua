@@ -69,7 +69,7 @@ local function findPath(start, finish, level)
                 target = WarpDetourTarget(exit[5])
                 rule = exit[6]
             end
-            if prev[target] == nil and usable(target:accessibility(), ACCESS_SEQUENCEBREAK) and usable(rule(), level) then
+            if prev[target] == nil and InGame(exit) and usable(target:accessibility(), ACCESS_SEQUENCEBREAK) and usable(rule(), level) then
                 if exit[3] then
                     steps[#steps + 1] = { node = target, label = ENTRANCE_REGISTRY[exit[5]].pretty, token = exit[5] }
                 else

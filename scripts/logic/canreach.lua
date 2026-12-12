@@ -90,7 +90,7 @@ end
 function Node.new(name)
     local self = setmetatable({}, Node)
     self.name = name
-    -- list of { target, rule, is_warp, er_kind, token, shuffled_rule }
+    -- list of { target, rule, is_warp, er_kind, token, shuffled_rule, game = only in this game }
     self.exits = {}
     NAMED_NODES[name] = self
     table.insert(NAMED_NODES_KEYS, name)
@@ -107,8 +107,9 @@ end
 ---@param exit table
 ---@param token string|nil  apworld entrance name; nil for structural edges that never route
 ---@param rule? function
-function Node:connect_one_way(exit, token, rule)
-    self.exits[#self.exits + 1] = { exit, rule or always, false, nil, token }
+---@param game? string  game_rb or game_yellow, nil = all games
+function Node:connect_one_way(exit, token, rule, game)
+    self.exits[#self.exits + 1] = { exit, rule or always, false, nil, token, game = game }
 end
 
 --- One directed WARP edge self -> exit (exit = warp_data's vanilla to.map).
@@ -118,7 +119,8 @@ end
 ---@param exit table
 ---@param token string  apworld entrance name
 ---@param er_kind table  one of the ER_* kinds in connections.lua
-function Node:connect_warp(exit, token, er_kind)
+---@param game? string  game_rb or game_yellow, nil = all games
+function Node:connect_warp(exit, token, er_kind, game)
     local shuffled_rule = always
     if string.find(self.name, "Elevator", 1, true) then
         if string.find(self.name, "Rocket Hideout", 1, true) then
@@ -128,7 +130,14 @@ function Node:connect_warp(exit, token, er_kind)
         end
     end
     WARP_SOURCE[token] = self.name
-    self.exits[#self.exits + 1] = { exit, always, true, er_kind, token, shuffled_rule }
+    self.exits[#self.exits + 1] = { exit, always, true, er_kind, token, shuffled_rule, game = game }
+end
+
+--- Whether an edge exists in the selected game.
+---@param exit table
+---@return boolean
+function InGame(exit)
+    return exit.game == nil or Tracker:ProviderCountForCode(exit.game) > 0
 end
 
 --- Whether a warp of this ER kind is shuffled under the current settings. Mirrors
@@ -200,7 +209,7 @@ function Node:discover(accessibility)
         end
 
         local oldAccess = target:accessibility()
-        if oldAccess < accessibility then
+        if oldAccess < accessibility and InGame(exit) then
             local access = rule()
             local parent_access = self:accessibility()
             if access == nil then

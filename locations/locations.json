@@ -274,6 +274,18 @@
                         "visibility_rules": [
                             "show_items, ^$uncleared|Kanto/Vermilion City/Badge and TM from Lt. Surge"
                         ]
+                    },
+                    {
+                        "name": "Static Encounter: Squirtle",
+                        "chest_unopened_img": "images/pokedex/squirtle.png",
+                        "chest_opened_img": "images/items/pokedex_done.png",
+                        "access_rules": [
+                            "^$CanReach|Vermilion City, opt_jenny_badge, thunder",
+                            "^$CanReach|Vermilion City, opt_jenny_surge, EVENT_BEAT_LT_SURGE"
+                        ],
+                        "visibility_rules": [
+                            "game_yellow, show_encounters, ^$uncleared|Kanto/Vermilion City/Static Encounter: Squirtle"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -4567,8 +4579,21 @@
                             "^$CanReach|Silph Co 11F-W"
                         ],
                         "visibility_rules": [
-                            "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/11F - Rocket 2",
-                            "show_items, trainer_643, ^$uncleared|Kanto/Silph Co 7F - 11F/11F - Rocket 2"
+                            "show_items, game_rb, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/11F - Rocket 2",
+                            "show_items, game_rb, trainer_643, ^$uncleared|Kanto/Silph Co 7F - 11F/11F - Rocket 2"
+                        ]
+                    },
+                    {
+                        "name": "11F - Jessie and James",
+                        "chest_unopened_img": "images/trainers/jessiejames.png",
+                        "chest_opened_img": "images/trainers/jessiejames_done.png",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Silph Co 11F-C"
+                        ],
+                        "visibility_rules": [
+                            "show_items, game_yellow, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/11F - Jessie and James",
+                            "show_items, game_yellow, trainer_643, ^$uncleared|Kanto/Silph Co 7F - 11F/11F - Jessie and James"
                         ]
                     },
                     {
@@ -7847,7 +7872,8 @@
                         "name": "1F - Northeast Item",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Cerulean Cave 1F-Water"
+                            "game_rb, ^$CanReach|Cerulean Cave 1F-Water",
+                            "game_yellow, ^$CanReach|Cerulean Cave 1F-N"
                         ],
                         "visibility_rules": [
                             "show_items, ^$uncleared|Kanto/Cerulean Cave/1F - Northeast Item"
@@ -7860,7 +7886,7 @@
                             "^$CanReach|Cerulean Cave 1F-N"
                         ],
                         "visibility_rules": [
-                            "show_items, ^$uncleared|Kanto/Cerulean Cave/1F - Northwest Item"
+                            "show_items, game_rb, ^$uncleared|Kanto/Cerulean Cave/1F - Northwest Item"
                         ]
                     },
                     {
@@ -7874,13 +7900,44 @@
                         ]
                     },
                     {
+                        "name": "2F - Center Item",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave 2F-S"
+                        ],
+                        "visibility_rules": [
+                            "show_items, game_yellow, ^$uncleared|Kanto/Cerulean Cave/2F - Center Item"
+                        ]
+                    },
+                    {
+                        "name": "1F - North Item",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave 1F-C"
+                        ],
+                        "visibility_rules": [
+                            "show_items, game_yellow, ^$uncleared|Kanto/Cerulean Cave/1F - North Item"
+                        ]
+                    },
+                    {
                         "name": "1F - Hidden Item Center Rocks",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Cerulean Cave 1F-SW, ^$hidden"
+                            "game_rb, ^$CanReach|Cerulean Cave 1F-SW, ^$hidden",
+                            "game_yellow, ^$CanReach|Cerulean Cave 1F-C, ^$hidden"
                         ],
                         "visibility_rules": [
                             "show_items, opt_hidden_items_on, ^$uncleared|Kanto/Cerulean Cave/1F - Hidden Item Center Rocks"
+                        ]
+                    },
+                    {
+                        "name": "1F - Southeast Item",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave 1F-C, ^$surf"
+                        ],
+                        "visibility_rules": [
+                            "show_items, game_yellow, ^$uncleared|Kanto/Cerulean Cave/1F - Southeast Item"
                         ]
                     },
                     {
@@ -7909,10 +7966,21 @@
                         "name": "2F - East Item",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Cerulean Cave 2F-E"
+                            "game_rb, ^$CanReach|Cerulean Cave 2F-E",
+                            "game_yellow, ^$CanReach|Cerulean Cave 2F-S"
                         ],
                         "visibility_rules": [
                             "show_items, ^$uncleared|Kanto/Cerulean Cave/2F - East Item"
+                        ]
+                    },
+                    {
+                        "name": "2F - Northeast Item",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave 2F-E"
+                        ],
+                        "visibility_rules": [
+                            "show_items, game_yellow, ^$uncleared|Kanto/Cerulean Cave/2F - Northeast Item"
                         ]
                     },
                     {
@@ -7944,7 +8012,7 @@
                             "^$CanReach|Cerulean Cave 2F-N"
                         ],
                         "visibility_rules": [
-                            "show_items, ^$uncleared|Kanto/Cerulean Cave/2F - North Item"
+                            "show_items, game_rb, ^$uncleared|Kanto/Cerulean Cave/2F - North Item"
                         ]
                     },
                     {
@@ -7976,7 +8044,27 @@
                             "^$CanReach|Cerulean Cave 2F-W"
                         ],
                         "visibility_rules": [
-                            "show_items, ^$uncleared|Kanto/Cerulean Cave/2F - Southwest Item"
+                            "show_items, game_rb, ^$uncleared|Kanto/Cerulean Cave/2F - Southwest Item"
+                        ]
+                    },
+                    {
+                        "name": "2F - West Item",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave 2F-N"
+                        ],
+                        "visibility_rules": [
+                            "show_items, game_yellow, ^$uncleared|Kanto/Cerulean Cave/2F - West Item"
+                        ]
+                    },
+                    {
+                        "name": "2F - Hidden Item Southeast Rocks",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave 2F-N, ^$hidden"
+                        ],
+                        "visibility_rules": [
+                            "show_items, game_yellow, opt_hidden_items_on, ^$uncleared|Kanto/Cerulean Cave/2F - Hidden Item Southeast Rocks"
                         ]
                     },
                     {
@@ -8081,17 +8169,48 @@
                             "^$CanReach|Cerulean Cave B1F"
                         ],
                         "visibility_rules": [
-                            "show_items, ^$uncleared|Kanto/Cerulean Cave/B1F - Center Item"
+                            "show_items, game_rb, ^$uncleared|Kanto/Cerulean Cave/B1F - Center Item"
                         ]
                     },
                     {
                         "name": "B1F - Hidden Item Northeast Rocks",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Cerulean Cave B1F-E, ^$hidden"
+                            "game_rb, ^$CanReach|Cerulean Cave B1F-E, ^$hidden",
+                            "game_yellow, ^$CanReach|Cerulean Cave B1F, ^$hidden"
                         ],
                         "visibility_rules": [
                             "show_items, opt_hidden_items_on, ^$uncleared|Kanto/Cerulean Cave/B1F - Hidden Item Northeast Rocks"
+                        ]
+                    },
+                    {
+                        "name": "B1F - West Item",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave B1F-E"
+                        ],
+                        "visibility_rules": [
+                            "show_items, game_yellow, ^$uncleared|Kanto/Cerulean Cave/B1F - West Item"
+                        ]
+                    },
+                    {
+                        "name": "B1F - Southwest Item",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave B1F-E"
+                        ],
+                        "visibility_rules": [
+                            "show_items, game_yellow, ^$uncleared|Kanto/Cerulean Cave/B1F - Southwest Item"
+                        ]
+                    },
+                    {
+                        "name": "B1F - Northeast Item",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave B1F-E"
+                        ],
+                        "visibility_rules": [
+                            "show_items, game_yellow, ^$uncleared|Kanto/Cerulean Cave/B1F - Northeast Item"
                         ]
                     },
                     {
@@ -8662,8 +8781,8 @@
                             "^$CanReach|Pokemon Tower 7F"
                         ],
                         "visibility_rules": [
-                            "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 1",
-                            "show_items, trainer_646, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 1"
+                            "show_items, game_rb, trainersanity, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 1",
+                            "show_items, game_rb, trainer_646, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 1"
                         ]
                     },
                     {
@@ -8675,8 +8794,8 @@
                             "^$CanReach|Pokemon Tower 7F"
                         ],
                         "visibility_rules": [
-                            "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 2",
-                            "show_items, trainer_648, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 2"
+                            "show_items, game_rb, trainersanity, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 2",
+                            "show_items, game_rb, trainer_648, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 2"
                         ]
                     },
                     {
@@ -8688,8 +8807,21 @@
                             "^$CanReach|Pokemon Tower 7F"
                         ],
                         "visibility_rules": [
-                            "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 3",
-                            "show_items, trainer_649, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 3"
+                            "show_items, game_rb, trainersanity, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 3",
+                            "show_items, game_rb, trainer_649, ^$uncleared|Kanto/Pokemon Tower/7F - Rocket 3"
+                        ]
+                    },
+                    {
+                        "name": "7F - Jessie and James",
+                        "chest_unopened_img": "images/trainers/jessiejames.png",
+                        "chest_opened_img": "images/trainers/jessiejames_done.png",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Pokemon Tower 7F"
+                        ],
+                        "visibility_rules": [
+                            "show_items, game_yellow, trainersanity, ^$uncleared|Kanto/Pokemon Tower/7F - Jessie and James",
+                            "show_items, game_yellow, trainer_646, ^$uncleared|Kanto/Pokemon Tower/7F - Jessie and James"
                         ]
                     },
                     {
@@ -10008,6 +10140,19 @@
                         ]
                     },
                     {
+                        "name": "Lass",
+                        "chest_unopened_img": "images/trainers/lass.png",
+                        "chest_opened_img": "images/trainers/lass_done.png",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Viridian Forest"
+                        ],
+                        "visibility_rules": [
+                            "show_items, game_yellow, trainersanity, ^$uncleared|Kanto/Viridian Forest/Lass",
+                            "show_items, game_yellow, trainer_647, ^$uncleared|Kanto/Viridian Forest/Lass"
+                        ]
+                    },
+                    {
                         "name": "Southwest Item",
                         "item_count": 1,
                         "access_rules": [
@@ -10038,6 +10183,19 @@
                         ],
                         "visibility_rules": [
                             "show_items, ^$uncleared|Kanto/Viridian Forest/East Item"
+                        ]
+                    },
+                    {
+                        "name": "Bug Catcher 4",
+                        "chest_unopened_img": "images/trainers/bugcatcher.png",
+                        "chest_opened_img": "images/trainers/bugcatcher_done.png",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Viridian Forest"
+                        ],
+                        "visibility_rules": [
+                            "show_items, game_yellow, trainersanity, ^$uncleared|Kanto/Viridian Forest/Bug Catcher 4",
+                            "show_items, game_yellow, trainer_648, ^$uncleared|Kanto/Viridian Forest/Bug Catcher 4"
                         ]
                     },
                     {
@@ -10543,8 +10701,8 @@
                             "^$CanReach|Mt Moon B2F"
                         ],
                         "visibility_rules": [
-                            "show_items, trainersanity, ^$uncleared|Kanto/Mt Moon/B2F - Rocket 4",
-                            "show_items, trainer_645, ^$uncleared|Kanto/Mt Moon/B2F - Rocket 4"
+                            "show_items, game_rb, trainersanity, ^$uncleared|Kanto/Mt Moon/B2F - Rocket 4",
+                            "show_items, game_rb, trainer_645, ^$uncleared|Kanto/Mt Moon/B2F - Rocket 4"
                         ]
                     },
                     {
@@ -10569,6 +10727,19 @@
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Mt Moon/B2F - Super Nerd",
                             "show_items, trainer_632, ^$uncleared|Kanto/Mt Moon/B2F - Super Nerd"
+                        ]
+                    },
+                    {
+                        "name": "B2F - Jessie and James",
+                        "chest_unopened_img": "images/trainers/jessiejames.png",
+                        "chest_opened_img": "images/trainers/jessiejames_done.png",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Mt Moon B2F"
+                        ],
+                        "visibility_rules": [
+                            "show_items, game_yellow, trainersanity, ^$uncleared|Kanto/Mt Moon/B2F - Jessie and James",
+                            "show_items, game_yellow, trainer_645, ^$uncleared|Kanto/Mt Moon/B2F - Jessie and James"
                         ]
                     },
                     {
@@ -11079,8 +11250,8 @@
                             "^$CanReach|Rocket Hideout B4F"
                         ],
                         "visibility_rules": [
-                            "show_items, trainersanity, ^$uncleared|Kanto/Rocket Hideout/B4F - Rocket 2",
-                            "show_items, trainer_644, ^$uncleared|Kanto/Rocket Hideout/B4F - Rocket 2"
+                            "show_items, game_rb, trainersanity, ^$uncleared|Kanto/Rocket Hideout/B4F - Rocket 2",
+                            "show_items, game_rb, trainer_644, ^$uncleared|Kanto/Rocket Hideout/B4F - Rocket 2"
                         ]
                     },
                     {
@@ -11092,8 +11263,21 @@
                             "^$CanReach|Rocket Hideout B4F"
                         ],
                         "visibility_rules": [
-                            "show_items, trainersanity, ^$uncleared|Kanto/Rocket Hideout/B4F - Rocket 3",
-                            "show_items, trainer_647, ^$uncleared|Kanto/Rocket Hideout/B4F - Rocket 3"
+                            "show_items, game_rb, trainersanity, ^$uncleared|Kanto/Rocket Hideout/B4F - Rocket 3",
+                            "show_items, game_rb, trainer_647, ^$uncleared|Kanto/Rocket Hideout/B4F - Rocket 3"
+                        ]
+                    },
+                    {
+                        "name": "B4F - Jessie and James",
+                        "chest_unopened_img": "images/trainers/jessiejames.png",
+                        "chest_opened_img": "images/trainers/jessiejames_done.png",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Rocket Hideout B4F"
+                        ],
+                        "visibility_rules": [
+                            "show_items, game_yellow, trainersanity, ^$uncleared|Kanto/Rocket Hideout/B4F - Jessie and James",
+                            "show_items, game_yellow, trainer_644, ^$uncleared|Kanto/Rocket Hideout/B4F - Jessie and James"
                         ]
                     },
                     {
