@@ -16278,8 +16278,8 @@
                     {
                         "name": "Super Rod (Pallet & Viridian)",
                         "item_count": 2,
-                        "chest_unopened_img": "images/items/goodrod.png",
-                        "chest_opened_img": "images/items/goodrod_done.png",
+                        "chest_unopened_img": "images/items/superrod.png",
+                        "chest_opened_img": "images/items/superrod_done.png",
                         "clear_as_group": false,
                         "visibility_rules": [
                             "opt_encounter_one, show_encounters, ^$uncleared|Kanto/Fishing Is Fun/Super Rod (Pallet & Viridian)",
@@ -16292,8 +16292,8 @@
                     {
                         "name": "Super Rod (Route 22)",
                         "item_count": 2,
-                        "chest_unopened_img": "images/items/goodrod.png",
-                        "chest_opened_img": "images/items/goodrod_done.png",
+                        "chest_unopened_img": "images/items/superrod.png",
+                        "chest_opened_img": "images/items/superrod_done.png",
                         "clear_as_group": false,
                         "visibility_rules": [
                             "opt_encounter_one, show_encounters, ^$uncleared|Kanto/Fishing Is Fun/Super Rod (Route 22)",
