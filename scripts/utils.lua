@@ -121,23 +121,23 @@ function get_ap_locations()
 end
 
 function trainersanity_init(locations)
-    -- trainersanity checks have ids in the range 216-532
-    local start_index = 216
-    local end_index = 532
+    -- trainersanity checks have ids in the ranges 216-532 and 710-723
     local total = 0
     
-    for i = start_index, end_index do
-        if locations[i] then
-            Tracker:FindObjectForCode("trainer_" .. i).Active = true
-            total = total + 1
-        else
-            Tracker:FindObjectForCode("trainer_" .. i).Active = false
+    for _, range in ipairs({ { 216, 532 }, { 710, 723 } }) do
+        for i = range[1], range[2] do
+            if locations[i] then
+                Tracker:FindObjectForCode("trainer_" .. i).Active = true
+                total = total + 1
+            else
+                Tracker:FindObjectForCode("trainer_" .. i).Active = false
+            end
         end
     end
     
     if total == 0 then
         TRAINERS:setType("none")
-    elseif total == 317 then
+    elseif total == 331 then
         TRAINERS:setType("full")
     else
         TRAINERS:setType("partial")

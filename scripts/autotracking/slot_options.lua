@@ -16,7 +16,6 @@ STAGE_CODES = {
     town_map_fly_map = "tm_free_fly",
     randomize_pokedex = "opt_dex",
     prizesanity = "opt_prizesanity",
-    key_items_only = "opt_keyonly",
     poke_doll_skip = "opt_pokedoll_skip",
     bicycle_gate_skips = "opt_bike_skips",
     stonesanity = "opt_stonesanity",
@@ -40,6 +39,19 @@ IGNORED_CODES = {
     type_chart = "",
     v5_update = "",
     death_link = "",
+    randomize_pokemon_locations = "",
+    randomize_legendary_pokemon = "",
+    catch_em_all = "",
+    hm_same_type_compatibility = "",
+    hm_normal_type_compatibility = "",
+    hm_other_type_compatibility = "",
+    inherit_tm_hm_compatibility = "",
+    randomize_move_types = "",
+    randomize_pokemon_types = "",
+    secondary_type_chance = "",
+    gen_seed = "",
+    region_seed = "",
+    rock_tunnel_seed = "",
     
     -- Special handling for these
     door_shuffle = "",
@@ -71,6 +83,21 @@ FLAG_EVENT_CODES = {
     "EVENT_BEAT_CHAMPION_RIVAL"
 }
 
+-- V6 sends the key item conditions as percentages of the key items in the pool
+function total_key_items(slot_data)
+    local total = 23 -- 19 that always exist + 4 stones
+    if slot_data["extra_key_items"] > 0 then
+        total = total + 4
+    end
+    if slot_data["tea"] > 0 then
+        total = total + 1
+    end
+    if slot_data["exp_all"] > 0 then
+        total = total + 1
+    end
+    return total + (slot_data["split_card_key"] > 0 and 10 or 1)
+end
+
 function get_slot_options(slot_data)  
 
     if slot_data["old_man"] then
@@ -86,7 +113,7 @@ function get_slot_options(slot_data)
     if slot_data["elite_four_key_items_condition"] then
 		local tens = Tracker:FindObjectForCode("e4k_digit1")
 		local ones = Tracker:FindObjectForCode("e4k_digit2")
-		local val = slot_data["elite_four_key_items_condition"]
+		local val = math.floor(total_key_items(slot_data) / 100 * slot_data["elite_four_key_items_condition"])
 		if tens and ones then
 			tens.CurrentStage = val // 10
 			ones.CurrentStage = val % 10
@@ -97,7 +124,8 @@ function get_slot_options(slot_data)
 		local hunds = Tracker:FindObjectForCode("e4p_digit1")
 		local tens = Tracker:FindObjectForCode("e4p_digit2")
 		local ones = Tracker:FindObjectForCode("e4p_digit3")
-		local val = slot_data["elite_four_pokedex_condition"]
+		-- percentage of the obtainable Pokemon, which slot_data doesn't have, so this is the highest it can be
+		local val = math.floor(151 / 100 * slot_data["elite_four_pokedex_condition"])
 		if hunds and tens and ones then
 			hunds.CurrentStage = val // 100
 			tens.CurrentStage = val % 100 // 10
@@ -108,7 +136,7 @@ function get_slot_options(slot_data)
     if slot_data["cerulean_cave_key_items_condition"] then
 		local tens = Tracker:FindObjectForCode("ccaveK_digit1")
 		local ones = Tracker:FindObjectForCode("ccaveK_digit2")
-		local val = slot_data["cerulean_cave_key_items_condition"]
+		local val = math.floor(total_key_items(slot_data) / 100 * slot_data["cerulean_cave_key_items_condition"])
 		if tens and ones then
 			tens.CurrentStage = val // 10
 			ones.CurrentStage = val % 10

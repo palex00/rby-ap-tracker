@@ -272,19 +272,7 @@
                             "^$CanReach|Vermilion Gym"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Vermilion City/Badge and TM from Lt. Surge"
-                        ]
-                    },
-                    {
-                        "name": "​Badge and TM from Lt. Surge",
-                        "chest_unopened_img": "images/trainers/ltsurge.png",
-                        "chest_opened_img": "images/trainers/ltsurge_done.png",
-                        "item_count": 1,
-                        "access_rules": [
-                            "^$CanReach|Vermilion Gym"
-                        ],
-                        "visibility_rules": [
-                            "show_items, opt_keyonly_on, ^$uncleared|Kanto/Vermilion City/​Badge and TM from Lt. Surge"
+                            "show_items, ^$uncleared|Kanto/Vermilion City/Badge and TM from Lt. Surge"
                         ]
                     }
                 ],
@@ -472,7 +460,7 @@
                             "^$CanReach|Fuchsia Warden's House, ^$strength"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Fuchsia City/Warden's House - Behind Boulder Item"
+                            "show_items, ^$uncleared|Kanto/Fuchsia City/Warden's House - Behind Boulder Item"
                         ]
                     },
                     {
@@ -605,19 +593,7 @@
                             "^$CanReach|Fuchsia Gym"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Fuchsia City/Badge and TM from Koga"
-                        ]
-                    },
-                    {
-                        "name": "​Badge and TM from Koga",
-                        "chest_unopened_img": "images/trainers/koga.png",
-                        "chest_opened_img": "images/trainers/koga_done.png",
-                        "item_count": 1,
-                        "access_rules": [
-                            "^$CanReach|Fuchsia Gym"
-                        ],
-                        "visibility_rules": [
-                            "show_items, opt_keyonly_on, ^$uncleared|Kanto/Fuchsia City/​Badge and TM from Koga"
+                            "show_items, ^$uncleared|Kanto/Fuchsia City/Badge and TM from Koga"
                         ]
                     },
                     {
@@ -690,7 +666,7 @@
                             "^$CanReach|Route 12-Grass"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Route 12 South/Item Behind Cuttable Tree"
+                            "show_items, ^$uncleared|Kanto/Route 12 South/Item Behind Cuttable Tree"
                         ]
                     },
                     {
@@ -832,6 +808,19 @@
                         ]
                     },
                     {
+                        "name": "Oak's Lab - Rival",
+                        "chest_unopened_img": "images/trainers/rival.png",
+                        "chest_opened_img": "images/trainers/rival_done.png",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Oak's Lab"
+                        ],
+                        "visibility_rules": [
+                            "show_items, trainersanity, ^$uncleared|Kanto/Pallet Town/Oak's Lab - Rival",
+                            "show_items, trainer_719, ^$uncleared|Kanto/Pallet Town/Oak's Lab - Rival"
+                        ]
+                    },
+                    {
                         "name": "Give Oak his Parcel (Event)",
                         "hosted_item": "EVENT_OAK_GOT_PARCEL_hosted",
                         "access_rules": [
@@ -848,7 +837,7 @@
                             "^$CanReach|Oak's Lab, parcel"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pallet Town/Oak's Parcel Reward"
+                            "show_items, ^$uncleared|Kanto/Pallet Town/Oak's Parcel Reward"
                         ]
                     },
                     {
@@ -858,7 +847,7 @@
                             "^$CanReach|Oak's Lab, EVENT_BEAT_ROUTE22_RIVAL_1ST_BATTLE"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pallet Town/Oak's Post-Route-22-Rival Gift"
+                            "show_items, ^$uncleared|Kanto/Pallet Town/Oak's Post-Route-22-Rival Gift"
                         ]
                     },
                     {
@@ -879,7 +868,7 @@
                             "^$CanReach|Player's House 2F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pallet Town/Player's PC"
+                            "show_items, ^$uncleared|Kanto/Pallet Town/Player's PC"
                         ]
                     },
                     {
@@ -1057,7 +1046,7 @@
                             "^$CanReach|Celadon City, ^$surf"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Celadon City/Stranded Man"
+                            "show_items, ^$uncleared|Kanto/Celadon City/Stranded Man"
                         ]
                     },
                     {
@@ -1089,7 +1078,7 @@
                             "^$CanReach|Celadon Prize Corner, coincase, ^$CanReach|Celadon Game Corner"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_prizesanity_on,opt_keyonly_off, ^$uncleared|Kanto/Celadon City/Prize Corner - Item Prize 1"
+                            "show_items, opt_prizesanity_on, ^$uncleared|Kanto/Celadon City/Prize Corner - Item Prize 1"
                         ]
                     },
                     {
@@ -1099,7 +1088,7 @@
                             "^$CanReach|Celadon Prize Corner, coincase, ^$CanReach|Celadon Game Corner"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_prizesanity_on,opt_keyonly_off, ^$uncleared|Kanto/Celadon City/Prize Corner - Item Prize 2"
+                            "show_items, opt_prizesanity_on, ^$uncleared|Kanto/Celadon City/Prize Corner - Item Prize 2"
                         ]
                     },
                     {
@@ -1109,7 +1098,7 @@
                             "^$CanReach|Celadon Prize Corner, coincase, ^$CanReach|Celadon Game Corner"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_prizesanity_on,opt_keyonly_off, ^$uncleared|Kanto/Celadon City/Prize Corner - Item Prize 3"
+                            "show_items, opt_prizesanity_on, ^$uncleared|Kanto/Celadon City/Prize Corner - Item Prize 3"
                         ]
                     },
                     {
@@ -1426,7 +1415,7 @@
                             "^$CanReach|Celadon Department Store 3F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Celadon City/Dept Store 3F - Counter Man"
+                            "show_items, ^$uncleared|Kanto/Celadon City/Dept Store 3F - Counter Man"
                         ]
                     },
                     {
@@ -1524,7 +1513,7 @@
                             "^$CanReach|Celadon Department Store Roof"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Celadon City/Roof - Thirsty Girl Gets Water"
+                            "show_items, ^$uncleared|Kanto/Celadon City/Roof - Thirsty Girl Gets Water"
                         ]
                     },
                     {
@@ -1534,7 +1523,7 @@
                             "^$CanReach|Celadon Department Store Roof"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Celadon City/Roof - Thirsty Girl Gets Soda Pop"
+                            "show_items, ^$uncleared|Kanto/Celadon City/Roof - Thirsty Girl Gets Soda Pop"
                         ]
                     },
                     {
@@ -1544,7 +1533,7 @@
                             "^$CanReach|Celadon Department Store Roof"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Celadon City/Roof - Thirsty Girl Gets Lemonade"
+                            "show_items, ^$uncleared|Kanto/Celadon City/Roof - Thirsty Girl Gets Lemonade"
                         ]
                     },
                     {
@@ -1738,19 +1727,7 @@
                             "^$CanReach|Celadon Gym-C"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Celadon City/Badge and TM from Erika"
-                        ]
-                    },
-                    {
-                        "name": "​Badge and TM from Erika",
-                        "chest_unopened_img": "images/trainers/erika.png",
-                        "chest_opened_img": "images/trainers/erika_done.png",
-                        "item_count": 1,
-                        "access_rules": [
-                            "^$CanReach|Celadon Gym-C"
-                        ],
-                        "visibility_rules": [
-                            "show_items, opt_keyonly_on, ^$uncleared|Kanto/Celadon City/​Badge and TM from Erika"
+                            "show_items, ^$uncleared|Kanto/Celadon City/Badge and TM from Erika"
                         ]
                     },
                     {
@@ -1801,7 +1778,7 @@
                             "^$CanReach|Route 1"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Route 1/Free Sample Man"
+                            "show_items, ^$uncleared|Kanto/Route 1/Free Sample Man"
                         ]
                     },
                     {
@@ -1906,7 +1883,7 @@
                             "^$CanReach|Viridian City, ^$surf"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Viridian City/Sleepy Guy"
+                            "show_items, ^$uncleared|Kanto/Viridian City/Sleepy Guy"
                         ]
                     },
                     {
@@ -1959,7 +1936,7 @@
                             "^$CanReach|Viridian Pokemart"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Viridian City/Item for Oak"
+                            "show_items, ^$uncleared|Kanto/Viridian City/Item for Oak"
                         ]
                     },
                     {
@@ -1991,7 +1968,7 @@
                             "^$CanReach|Viridian Gym"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Viridian City/Gym - Item"
+                            "show_items, ^$uncleared|Kanto/Viridian City/Gym - Item"
                         ]
                     },
                     {
@@ -2117,19 +2094,7 @@
                             "^$CanReach|Viridian Gym"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Viridian City/Badge and TM from Giovanni"
-                        ]
-                    },
-                    {
-                        "name": "​Badge and TM from Giovanni",
-                        "chest_unopened_img": "images/trainers/giovanni.png",
-                        "chest_opened_img": "images/trainers/giovanni_done.png",
-                        "item_count": 1,
-                        "access_rules": [
-                            "^$CanReach|Viridian Gym"
-                        ],
-                        "visibility_rules": [
-                            "show_items, opt_keyonly_on, ^$uncleared|Kanto/Viridian City/​Badge and TM from Giovanni"
+                            "show_items, ^$uncleared|Kanto/Viridian City/Badge and TM from Giovanni"
                         ]
                     }
                 ],
@@ -2230,7 +2195,7 @@
                             "^$CanReach|Route 2-SE"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Route 2/North Item"
+                            "show_items, ^$uncleared|Kanto/Route 2/North Item"
                         ]
                     },
                     {
@@ -2524,19 +2489,7 @@
                             "^$CanReach|Pewter Gym"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pewter City/Badge and TM from Brock"
-                        ]
-                    },
-                    {
-                        "name": "​Badge and TM from Brock",
-                        "chest_unopened_img": "images/trainers/brock.png",
-                        "chest_opened_img": "images/trainers/brock_done.png",
-                        "item_count": 1,
-                        "access_rules": [
-                            "^$CanReach|Pewter Gym"
-                        ],
-                        "visibility_rules": [
-                            "show_items, opt_keyonly_on, ^$uncleared|Kanto/Pewter City/​Badge and TM from Brock"
+                            "show_items, ^$uncleared|Kanto/Pewter City/Badge and TM from Brock"
                         ]
                     },
                     {
@@ -2686,13 +2639,39 @@
                         ]
                     },
                     {
-                        "name": "Rocket Thief",
+                        "name": "Rival",
+                        "chest_unopened_img": "images/trainers/rival.png",
+                        "chest_opened_img": "images/trainers/rival_done.png",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Cerulean City"
+                        ],
+                        "visibility_rules": [
+                            "show_items, trainersanity, ^$uncleared|Kanto/Cerulean City/Rival",
+                            "show_items, trainer_718, ^$uncleared|Kanto/Cerulean City/Rival"
+                        ]
+                    },
+                    {
+                        "name": "Rocket",
+                        "chest_unopened_img": "images/trainers/rocket.png",
+                        "chest_opened_img": "images/trainers/rocket_done.png",
                         "item_count": 1,
                         "access_rules": [
                             "^$CanReach|Cerulean City-Outskirts"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Cerulean City/Rocket Thief"
+                            "show_items, trainersanity, ^$uncleared|Kanto/Cerulean City/Rocket",
+                            "show_items, trainer_717, ^$uncleared|Kanto/Cerulean City/Rocket"
+                        ]
+                    },
+                    {
+                        "name": "Stolen Item",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Cerulean City-Outskirts"
+                        ],
+                        "visibility_rules": [
+                            "show_items, ^$uncleared|Kanto/Cerulean City/Stolen Item"
                         ]
                     },
                     {
@@ -2825,19 +2804,7 @@
                             "^$CanReach|Cerulean Gym"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Cerulean City/Badge and TM from Misty"
-                        ]
-                    },
-                    {
-                        "name": "​Badge and TM from Misty",
-                        "chest_unopened_img": "images/trainers/misty.png",
-                        "chest_opened_img": "images/trainers/misty_done.png",
-                        "item_count": 1,
-                        "access_rules": [
-                            "^$CanReach|Cerulean Gym"
-                        ],
-                        "visibility_rules": [
-                            "show_items, opt_keyonly_on, ^$uncleared|Kanto/Cerulean City/​Badge and TM from Misty"
+                            "show_items, ^$uncleared|Kanto/Cerulean City/Badge and TM from Misty"
                         ]
                     },
                     {
@@ -2973,7 +2940,20 @@
                             "^$CanReach|Route 24"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Route 24/Nugget Bridge"
+                            "show_items, ^$uncleared|Kanto/Route 24/Nugget Bridge"
+                        ]
+                    },
+                    {
+                        "name": "Rocket",
+                        "chest_unopened_img": "images/trainers/rocket.png",
+                        "chest_opened_img": "images/trainers/rocket_done.png",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Route 24"
+                        ],
+                        "visibility_rules": [
+                            "show_items, trainersanity, ^$uncleared|Kanto/Route 24/Rocket",
+                            "show_items, trainer_721, ^$uncleared|Kanto/Route 24/Rocket"
                         ]
                     },
                     {
@@ -2996,7 +2976,7 @@
                             "^$CanReach|Route 24"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Route 24/Item"
+                            "show_items, ^$uncleared|Kanto/Route 24/Item"
                         ]
                     },
                     {
@@ -3157,7 +3137,7 @@
                             "^$CanReach|Route 25, ^$rt25_item"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Route 25/Item"
+                            "show_items, ^$uncleared|Kanto/Route 25/Item"
                         ]
                     },
                     {
@@ -3453,7 +3433,7 @@
                             "^$CanReach|Route 12-N, ^$surf"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Route 12 North/Island Item"
+                            "show_items, ^$uncleared|Kanto/Route 12 North/Island Item"
                         ]
                     },
                     {
@@ -3546,7 +3526,7 @@
                             "^$CanReach|Route 12 Gate 2F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Route 12 North/Mourning Girl"
+                            "show_items, ^$uncleared|Kanto/Route 12 North/Mourning Girl"
                         ]
                     }
                 ],
@@ -3897,7 +3877,7 @@
                             "^$CanReach|Silph Co 2F-NW"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Silph Co 1F - 6F/2F - Woman"
+                            "show_items, ^$uncleared|Kanto/Silph Co 1F - 6F/2F - Woman"
                         ]
                     },
                     {
@@ -4043,7 +4023,7 @@
                             "^$CanReach|Silph Co 3F-W"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Silph Co 1F - 6F/3F - Item"
+                            "show_items, ^$uncleared|Kanto/Silph Co 1F - 6F/3F - Item"
                         ]
                     },
                     {
@@ -4169,7 +4149,7 @@
                             "^$CanReach|Silph Co 4F-W"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Silph Co 1F - 6F/4F - Right Item"
+                            "show_items, ^$uncleared|Kanto/Silph Co 1F - 6F/4F - Right Item"
                         ]
                     },
                     {
@@ -4179,7 +4159,7 @@
                             "^$CanReach|Silph Co 4F-W"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Silph Co 1F - 6F/4F - Left Item"
+                            "show_items, ^$uncleared|Kanto/Silph Co 1F - 6F/4F - Left Item"
                         ]
                     },
                     {
@@ -4189,7 +4169,7 @@
                             "^$CanReach|Silph Co 4F-W"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Silph Co 1F - 6F/4F - Middle Item"
+                            "show_items, ^$uncleared|Kanto/Silph Co 1F - 6F/4F - Middle Item"
                         ]
                     },
                     {
@@ -4310,7 +4290,7 @@
                             "^$CanReach|Silph Co 5F-NW"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Silph Co 1F - 6F/5F - Northwest Item"
+                            "show_items, ^$uncleared|Kanto/Silph Co 1F - 6F/5F - Northwest Item"
                         ]
                     },
                     {
@@ -4346,7 +4326,7 @@
                             "^$CanReach|Silph Co 5F-SW"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Silph Co 1F - 6F/5F - Southwest Item"
+                            "show_items, ^$uncleared|Kanto/Silph Co 1F - 6F/5F - Southwest Item"
                         ]
                     },
                     {
@@ -4495,7 +4475,7 @@
                             "^$CanReach|Silph Co 6F-SW"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Silph Co 1F - 6F/6F - Southwest Top Item"
+                            "show_items, ^$uncleared|Kanto/Silph Co 1F - 6F/6F - Southwest Top Item"
                         ]
                     },
                     {
@@ -4505,7 +4485,7 @@
                             "^$CanReach|Silph Co 6F-SW"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Silph Co 1F - 6F/6F - Southwest Bottom Item"
+                            "show_items, ^$uncleared|Kanto/Silph Co 1F - 6F/6F - Southwest Bottom Item"
                         ]
                     }
                 ],
@@ -4544,6 +4524,19 @@
                         ]
                     },
                     {
+                        "name": "7F - Rival",
+                        "chest_unopened_img": "images/trainers/rival.png",
+                        "chest_opened_img": "images/trainers/rival_done.png",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Silph Co 7F-NW"
+                        ],
+                        "visibility_rules": [
+                            "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/7F - Rival",
+                            "show_items, trainer_711, ^$uncleared|Kanto/Silph Co 7F - 11F/7F - Rival"
+                        ]
+                    },
+                    {
                         "name": "Static Encounter: Lapras",
                         "chest_unopened_img": "images/pokedex/lapras.png",
                         "access_rules": [
@@ -4579,6 +4572,19 @@
                         ]
                     },
                     {
+                        "name": "11F - Giovanni",
+                        "chest_unopened_img": "images/trainers/giovanni_ow.png",
+                        "chest_opened_img": "images/trainers/giovanni_ow_done.png",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Silph Co 11F-C"
+                        ],
+                        "visibility_rules": [
+                            "show_items, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/11F - Giovanni",
+                            "show_items, trainer_710, ^$uncleared|Kanto/Silph Co 7F - 11F/11F - Giovanni"
+                        ]
+                    },
+                    {
                         "name": "11F Liberate Silph Co (Event)",
                         "access_rules": [
                             "^$CanReach|Silph Co 11F-C"
@@ -4595,7 +4601,7 @@
                             "^$CanReach|Silph Co 11F-C, EVENT_BEAT_SILPH_CO_GIOVANNI"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Silph Co 7F - 11F/11F - Silph Co President"
+                            "show_items, ^$uncleared|Kanto/Silph Co 7F - 11F/11F - Silph Co President"
                         ]
                     },
                     {
@@ -4673,7 +4679,7 @@
                             "^$CanReach|Silph Co 7F-E"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Silph Co 7F - 11F/7F - East Item"
+                            "show_items, ^$uncleared|Kanto/Silph Co 7F - 11F/7F - East Item"
                         ]
                     },
                     {
@@ -4733,7 +4739,7 @@
                             "^$CanReach|Silph Co 7F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Silph Co 7F - 11F/7F - West Item"
+                            "show_items, ^$uncleared|Kanto/Silph Co 7F - 11F/7F - West Item"
                         ]
                     },
                     {
@@ -5088,7 +5094,7 @@
                             "^$CanReach|Silph Co 10F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Silph Co 7F - 11F/10F - Right Item"
+                            "show_items, ^$uncleared|Kanto/Silph Co 7F - 11F/10F - Right Item"
                         ]
                     },
                     {
@@ -5098,7 +5104,7 @@
                             "^$CanReach|Silph Co 10F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Silph Co 7F - 11F/10F - Left Item"
+                            "show_items, ^$uncleared|Kanto/Silph Co 7F - 11F/10F - Left Item"
                         ]
                     },
                     {
@@ -5108,7 +5114,7 @@
                             "^$CanReach|Silph Co 10F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Silph Co 7F - 11F/10F - Bottom Item"
+                            "show_items, ^$uncleared|Kanto/Silph Co 7F - 11F/10F - Bottom Item"
                         ]
                     },
                     {
@@ -5630,7 +5636,7 @@
                             "^$CanReach|Route 15-N"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Route 15/Item"
+                            "show_items, ^$uncleared|Kanto/Route 15/Item"
                         ]
                     },
                     {
@@ -5824,7 +5830,7 @@
                             "^$CanReach|Safari Zone Center-C"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Safari Zone/Center Zone - Island Item"
+                            "show_items, ^$uncleared|Kanto/Safari Zone/Center Zone - Island Item"
                         ]
                     },
                     {
@@ -5904,7 +5910,7 @@
                             "^$CanReach|Safari Zone East"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Safari Zone/East Zone - East Item"
+                            "show_items, ^$uncleared|Kanto/Safari Zone/East Zone - East Item"
                         ]
                     },
                     {
@@ -5914,7 +5920,7 @@
                             "^$CanReach|Safari Zone East"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Safari Zone/East Zone - Center Item"
+                            "show_items, ^$uncleared|Kanto/Safari Zone/East Zone - Center Item"
                         ]
                     },
                     {
@@ -5924,7 +5930,7 @@
                             "^$CanReach|Safari Zone East"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Safari Zone/East Zone - West Item"
+                            "show_items, ^$uncleared|Kanto/Safari Zone/East Zone - West Item"
                         ]
                     },
                     {
@@ -5934,7 +5940,7 @@
                             "^$CanReach|Safari Zone East"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Safari Zone/East Zone - Northeast Item"
+                            "show_items, ^$uncleared|Kanto/Safari Zone/East Zone - Northeast Item"
                         ]
                     },
                     {
@@ -6036,7 +6042,7 @@
                             "^$CanReach|Safari Zone North"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Safari Zone/North Zone - North Item"
+                            "show_items, ^$uncleared|Kanto/Safari Zone/North Zone - North Item"
                         ]
                     },
                     {
@@ -6046,7 +6052,7 @@
                             "^$CanReach|Safari Zone North"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Safari Zone/North Zone - Northeast Item"
+                            "show_items, ^$uncleared|Kanto/Safari Zone/North Zone - Northeast Item"
                         ]
                     },
                     {
@@ -6148,7 +6154,7 @@
                             "^$CanReach|Safari Zone West"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Safari Zone/West Zone - Southeast Item"
+                            "show_items, ^$uncleared|Kanto/Safari Zone/West Zone - Southeast Item"
                         ]
                     },
                     {
@@ -6158,7 +6164,7 @@
                             "^$CanReach|Safari Zone West"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Safari Zone/West Zone - Southwest Item"
+                            "show_items, ^$uncleared|Kanto/Safari Zone/West Zone - Southwest Item"
                         ]
                     },
                     {
@@ -6178,7 +6184,7 @@
                             "^$CanReach|Safari Zone West-NW"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Safari Zone/West Zone - Northwest Item"
+                            "show_items, ^$uncleared|Kanto/Safari Zone/West Zone - Northwest Item"
                         ]
                     },
                     {
@@ -6414,7 +6420,7 @@
                             "^$CanReach|Cinnabar Lab R&D Room"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Cinnabar Island/R&D Room - Lab Scientist"
+                            "show_items, ^$uncleared|Kanto/Cinnabar Island/R&D Room - Lab Scientist"
                         ]
                     },
                     {
@@ -6600,19 +6606,7 @@
                             "^$CanReach|Cinnabar Gym"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Cinnabar Island/Badge and TM from Blaine"
-                        ]
-                    },
-                    {
-                        "name": "​Badge and TM from Blaine",
-                        "chest_unopened_img": "images/trainers/blaine.png",
-                        "chest_opened_img": "images/trainers/blaine_done.png",
-                        "item_count": 1,
-                        "access_rules": [
-                            "^$CanReach|Cinnabar Gym"
-                        ],
-                        "visibility_rules": [
-                            "show_items, opt_keyonly_on, ^$uncleared|Kanto/Cinnabar Island/​Badge and TM from Blaine"
+                            "show_items, ^$uncleared|Kanto/Cinnabar Island/Badge and TM from Blaine"
                         ]
                     },
                     {
@@ -6824,7 +6818,7 @@
                             "^$CanReach|Saffron Copycat's House 2F, ^$CanReach|Celadon Department Store 4F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Saffron City/Copycat"
+                            "show_items, ^$uncleared|Kanto/Saffron City/Copycat"
                         ]
                     },
                     {
@@ -6923,10 +6917,23 @@
                         ]
                     },
                     {
+                        "name": "Fighting Dojo - Blackbelt 5",
+                        "chest_unopened_img": "images/trainers/blackbelt.png",
+                        "chest_opened_img": "images/trainers/blackbelt_done.png",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Saffron Fighting Dojo"
+                        ],
+                        "visibility_rules": [
+                            "show_items, trainersanity, ^$uncleared|Kanto/Saffron City/Fighting Dojo - Blackbelt 5",
+                            "show_items, trainer_723, ^$uncleared|Kanto/Saffron City/Fighting Dojo - Blackbelt 5"
+                        ]
+                    },
+                    {
                         "name": "Static Encounter: Hitmonlee",
                         "chest_unopened_img": "images/pokedex/hitmonlee.png",
                         "access_rules": [
-                            "^$CanReach|Saffron Fighting Dojo"
+                            "^$CanReach|Saffron Fighting Dojo, [EVENT_BEAT_SABRINA]"
                         ],
                         "visibility_rules": [
                             "show_encounters, ^$uncleared|Kanto/Saffron City/Static Encounter: Hitmonlee"
@@ -6937,7 +6944,7 @@
                         "name": "Static Encounter: Hitmonchan",
                         "chest_unopened_img": "images/pokedex/hitmonchan.png",
                         "access_rules": [
-                            "^$CanReach|Saffron Fighting Dojo"
+                            "^$CanReach|Saffron Fighting Dojo, [EVENT_BEAT_SABRINA]"
                         ],
                         "visibility_rules": [
                             "show_encounters, ^$uncleared|Kanto/Saffron City/Static Encounter: Hitmonchan"
@@ -6962,7 +6969,7 @@
                             "^$CanReach|Saffron Mr. Psychic's House"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Saffron City/Mr. Psychic"
+                            "show_items, ^$uncleared|Kanto/Saffron City/Mr. Psychic"
                         ]
                     },
                     {
@@ -7416,19 +7423,7 @@
                             "^$CanReach|Saffron Gym-C"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Saffron City/Badge and TM from Sabrina"
-                        ]
-                    },
-                    {
-                        "name": "​Badge and TM from Sabrina",
-                        "chest_unopened_img": "images/trainers/sabrina.png",
-                        "chest_opened_img": "images/trainers/sabrina_done.png",
-                        "item_count": 1,
-                        "access_rules": [
-                            "^$CanReach|Saffron Gym-C"
-                        ],
-                        "visibility_rules": [
-                            "show_items, opt_keyonly_on, ^$uncleared|Kanto/Saffron City/​Badge and TM from Sabrina"
+                            "show_items, ^$uncleared|Kanto/Saffron City/Badge and TM from Sabrina"
                         ]
                     },
                     {
@@ -7553,7 +7548,7 @@
                             "^$CanReach|Route 4-C"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Route 4/Item"
+                            "show_items, ^$uncleared|Kanto/Route 4/Item"
                         ]
                     },
                     {
@@ -7626,7 +7621,7 @@
                             "^$CanReach|Route 9"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Route 9/Item"
+                            "show_items, ^$uncleared|Kanto/Route 9/Item"
                         ]
                     },
                     {
@@ -7855,7 +7850,7 @@
                             "^$CanReach|Cerulean Cave 1F-Water"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Cerulean Cave/1F - Northeast Item"
+                            "show_items, ^$uncleared|Kanto/Cerulean Cave/1F - Northeast Item"
                         ]
                     },
                     {
@@ -7865,7 +7860,7 @@
                             "^$CanReach|Cerulean Cave 1F-N"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Cerulean Cave/1F - Northwest Item"
+                            "show_items, ^$uncleared|Kanto/Cerulean Cave/1F - Northwest Item"
                         ]
                     },
                     {
@@ -7875,7 +7870,7 @@
                             "^$CanReach|Cerulean Cave 1F-Water"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Cerulean Cave/1F - Southwest Item"
+                            "show_items, ^$uncleared|Kanto/Cerulean Cave/1F - Southwest Item"
                         ]
                     },
                     {
@@ -7917,7 +7912,7 @@
                             "^$CanReach|Cerulean Cave 2F-E"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Cerulean Cave/2F - East Item"
+                            "show_items, ^$uncleared|Kanto/Cerulean Cave/2F - East Item"
                         ]
                     },
                     {
@@ -7949,7 +7944,7 @@
                             "^$CanReach|Cerulean Cave 2F-N"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Cerulean Cave/2F - North Item"
+                            "show_items, ^$uncleared|Kanto/Cerulean Cave/2F - North Item"
                         ]
                     },
                     {
@@ -7981,7 +7976,7 @@
                             "^$CanReach|Cerulean Cave 2F-W"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Cerulean Cave/2F - Southwest Item"
+                            "show_items, ^$uncleared|Kanto/Cerulean Cave/2F - Southwest Item"
                         ]
                     },
                     {
@@ -8076,7 +8071,7 @@
                             "^$CanReach|Cerulean Cave B1F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Cerulean Cave/B1F - North Item"
+                            "show_items, ^$uncleared|Kanto/Cerulean Cave/B1F - North Item"
                         ]
                     },
                     {
@@ -8086,7 +8081,7 @@
                             "^$CanReach|Cerulean Cave B1F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Cerulean Cave/B1F - Center Item"
+                            "show_items, ^$uncleared|Kanto/Cerulean Cave/B1F - Center Item"
                         ]
                     },
                     {
@@ -8194,6 +8189,19 @@
                         ]
                     },
                     {
+                        "name": "2F - Rival",
+                        "chest_unopened_img": "images/trainers/rival.png",
+                        "chest_opened_img": "images/trainers/rival_done.png",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Pokemon Tower 2F"
+                        ],
+                        "visibility_rules": [
+                            "show_items, trainersanity, ^$uncleared|Kanto/Pokemon Tower/2F - Rival",
+                            "show_items, trainer_716, ^$uncleared|Kanto/Pokemon Tower/2F - Rival"
+                        ]
+                    },
+                    {
                         "name": "Pokemon Tower 3F West Stairs                                                                   ",
                         "hosted_item": "Pokemon Tower 3F to Pokemon Tower 2F",
                         "clear_as_group": false,
@@ -8261,7 +8269,7 @@
                             "^$CanReach|Pokemon Tower 3F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pokemon Tower/3F - North Item"
+                            "show_items, ^$uncleared|Kanto/Pokemon Tower/3F - North Item"
                         ]
                     },
                     {
@@ -8332,7 +8340,7 @@
                             "^$CanReach|Pokemon Tower 4F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pokemon Tower/4F - East Item"
+                            "show_items, ^$uncleared|Kanto/Pokemon Tower/4F - East Item"
                         ]
                     },
                     {
@@ -8355,7 +8363,7 @@
                             "^$CanReach|Pokemon Tower 4F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pokemon Tower/4F - West Item"
+                            "show_items, ^$uncleared|Kanto/Pokemon Tower/4F - West Item"
                         ]
                     },
                     {
@@ -8365,7 +8373,7 @@
                             "^$CanReach|Pokemon Tower 4F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pokemon Tower/4F - South Item"
+                            "show_items, ^$uncleared|Kanto/Pokemon Tower/4F - South Item"
                         ]
                     },
                     {
@@ -8498,7 +8506,7 @@
                             "^$CanReach|Pokemon Tower 5F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pokemon Tower/5F - Southwest Item"
+                            "show_items, ^$uncleared|Kanto/Pokemon Tower/5F - Southwest Item"
                         ]
                     },
                     {
@@ -8582,7 +8590,7 @@
                             "^$CanReach|Pokemon Tower 6F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pokemon Tower/6F - Southeast Item"
+                            "show_items, ^$uncleared|Kanto/Pokemon Tower/6F - Southeast Item"
                         ]
                     },
                     {
@@ -8605,7 +8613,7 @@
                             "^$CanReach|Pokemon Tower 6F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pokemon Tower/6F - West Item"
+                            "show_items, ^$uncleared|Kanto/Pokemon Tower/6F - West Item"
                         ]
                     },
                     {
@@ -8795,7 +8803,7 @@
                             "^$CanReach|Pokemon Mansion 1F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pokemon Mansion/1F - North Item"
+                            "show_items, ^$uncleared|Kanto/Pokemon Mansion/1F - North Item"
                         ]
                     },
                     {
@@ -8805,7 +8813,7 @@
                             "^$CanReach|Pokemon Mansion 1F-SE"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pokemon Mansion/1F - South Item"
+                            "show_items, ^$uncleared|Kanto/Pokemon Mansion/1F - South Item"
                         ]
                     },
                     {
@@ -8900,7 +8908,7 @@
                             "^$CanReach|Pokemon Mansion 2F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pokemon Mansion/2F - Northeast Item"
+                            "show_items, ^$uncleared|Kanto/Pokemon Mansion/2F - Northeast Item"
                         ]
                     },
                     {
@@ -8934,7 +8942,7 @@
                             "^$CanReach|Pokemon Mansion 3F-SW"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pokemon Mansion/3F - Southwest Item"
+                            "show_items, ^$uncleared|Kanto/Pokemon Mansion/3F - Southwest Item"
                         ]
                     },
                     {
@@ -8989,7 +8997,7 @@
                             "^$CanReach|Pokemon Mansion 3F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pokemon Mansion/3F - Northeast Item"
+                            "show_items, ^$uncleared|Kanto/Pokemon Mansion/3F - Northeast Item"
                         ]
                     },
                     {
@@ -9099,7 +9107,7 @@
                             "^$CanReach|Pokemon Mansion B1F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pokemon Mansion/B1F - South Item"
+                            "show_items, ^$uncleared|Kanto/Pokemon Mansion/B1F - South Item"
                         ]
                     },
                     {
@@ -9109,7 +9117,7 @@
                             "^$CanReach|Pokemon Mansion B1F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pokemon Mansion/B1F - Southwest Item"
+                            "show_items, ^$uncleared|Kanto/Pokemon Mansion/B1F - Southwest Item"
                         ]
                     },
                     {
@@ -9119,7 +9127,7 @@
                             "^$CanReach|Pokemon Mansion B1F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pokemon Mansion/B1F - North Item"
+                            "show_items, ^$uncleared|Kanto/Pokemon Mansion/B1F - North Item"
                         ]
                     },
                     {
@@ -9129,7 +9137,7 @@
                             "^$CanReach|Pokemon Mansion B1F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Pokemon Mansion/B1F - Northwest Item"
+                            "show_items, ^$uncleared|Kanto/Pokemon Mansion/B1F - Northwest Item"
                         ]
                     },
                     {
@@ -9233,7 +9241,7 @@
                             "^$CanReach|Power Plant"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Power Plant/Southwest Item"
+                            "show_items, ^$uncleared|Kanto/Power Plant/Southwest Item"
                         ]
                     },
                     {
@@ -9291,7 +9299,7 @@
                             "^$CanReach|Power Plant"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Power Plant/South Item"
+                            "show_items, ^$uncleared|Kanto/Power Plant/South Item"
                         ]
                     },
                     {
@@ -9335,7 +9343,7 @@
                             "^$CanReach|Power Plant"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Power Plant/Southeast Item"
+                            "show_items, ^$uncleared|Kanto/Power Plant/Southeast Item"
                         ]
                     },
                     {
@@ -9357,7 +9365,7 @@
                             "^$CanReach|Power Plant"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Power Plant/North Item"
+                            "show_items, ^$uncleared|Kanto/Power Plant/North Item"
                         ]
                     },
                     {
@@ -9367,7 +9375,7 @@
                             "^$CanReach|Power Plant"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Power Plant/Northeast Item"
+                            "show_items, ^$uncleared|Kanto/Power Plant/Northeast Item"
                         ]
                     },
                     {
@@ -9497,7 +9505,7 @@
                             "^$CanReach|Victory Road 1F, ^$strength"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Victory Road/1F - Top Item"
+                            "show_items, ^$uncleared|Kanto/Victory Road/1F - Top Item"
                         ]
                     },
                     {
@@ -9507,7 +9515,7 @@
                             "^$CanReach|Victory Road 1F, ^$strength"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Victory Road/1F - Left Item"
+                            "show_items, ^$uncleared|Kanto/Victory Road/1F - Left Item"
                         ]
                     },
                     {
@@ -9599,7 +9607,7 @@
                             "^$CanReach|Victory Road 2F-NW"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Victory Road/2F - North Item Near Moltres"
+                            "show_items, ^$uncleared|Kanto/Victory Road/2F - North Item Near Moltres"
                         ]
                     },
                     {
@@ -9653,7 +9661,7 @@
                             "^$CanReach|Victory Road 3F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Victory Road/3F - Northwest Item"
+                            "show_items, ^$uncleared|Kanto/Victory Road/3F - Northwest Item"
                         ]
                     },
                     {
@@ -9676,7 +9684,7 @@
                             "^$CanReach|Victory Road 3F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Victory Road/3F - Northeast Item"
+                            "show_items, ^$uncleared|Kanto/Victory Road/3F - Northeast Item"
                         ]
                     },
                     {
@@ -9775,7 +9783,7 @@
                             "^$CanReach|Victory Road 2F-C"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Victory Road/2F - East Item"
+                            "show_items, ^$uncleared|Kanto/Victory Road/2F - East Item"
                         ]
                     },
                     {
@@ -9798,7 +9806,7 @@
                             "^$CanReach|Victory Road 2F-C"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Victory Road/2F - Northeast Item"
+                            "show_items, ^$uncleared|Kanto/Victory Road/2F - Northeast Item"
                         ]
                     },
                     {
@@ -9834,7 +9842,7 @@
                             "^$CanReach|Victory Road 2F-C"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Victory Road/2F - West Item"
+                            "show_items, ^$uncleared|Kanto/Victory Road/2F - West Item"
                         ]
                     },
                     {
@@ -9993,7 +10001,7 @@
                             "^$CanReach|Viridian Forest"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Viridian Forest/Southwest Item"
+                            "show_items, ^$uncleared|Kanto/Viridian Forest/Southwest Item"
                         ]
                     },
                     {
@@ -10016,7 +10024,7 @@
                             "^$CanReach|Viridian Forest"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Viridian Forest/East Item"
+                            "show_items, ^$uncleared|Kanto/Viridian Forest/East Item"
                         ]
                     },
                     {
@@ -10039,7 +10047,7 @@
                             "^$CanReach|Viridian Forest"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Viridian Forest/Northwest Item"
+                            "show_items, ^$uncleared|Kanto/Viridian Forest/Northwest Item"
                         ]
                     },
                     {
@@ -10177,7 +10185,7 @@
                             "^$CanReach|Mt Moon 1F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Mt Moon/1F - Southwest Item"
+                            "show_items, ^$uncleared|Kanto/Mt Moon/1F - Southwest Item"
                         ]
                     },
                     {
@@ -10200,7 +10208,7 @@
                             "^$CanReach|Mt Moon 1F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Mt Moon/1F - West Item"
+                            "show_items, ^$uncleared|Kanto/Mt Moon/1F - West Item"
                         ]
                     },
                     {
@@ -10249,7 +10257,7 @@
                             "^$CanReach|Mt Moon 1F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Mt Moon/1F - South Item"
+                            "show_items, ^$uncleared|Kanto/Mt Moon/1F - South Item"
                         ]
                     },
                     {
@@ -10259,7 +10267,7 @@
                             "^$CanReach|Mt Moon 1F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Mt Moon/1F - Southeast Item"
+                            "show_items, ^$uncleared|Kanto/Mt Moon/1F - Southeast Item"
                         ]
                     },
                     {
@@ -10269,7 +10277,7 @@
                             "^$CanReach|Mt Moon 1F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Mt Moon/1F - East Item"
+                            "show_items, ^$uncleared|Kanto/Mt Moon/1F - East Item"
                         ]
                     },
                     {
@@ -10387,7 +10395,7 @@
                             "^$CanReach|Mt Moon B2F-C"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Mt Moon/B2F - South Item"
+                            "show_items, ^$uncleared|Kanto/Mt Moon/B2F - South Item"
                         ]
                     },
                     {
@@ -10443,7 +10451,7 @@
                             "^$CanReach|Mt Moon B2F-NE"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Mt Moon/B2F - North Item"
+                            "show_items, ^$uncleared|Kanto/Mt Moon/B2F - North Item"
                         ]
                     },
                     {
@@ -10535,6 +10543,19 @@
                         "visibility_rules": [
                             "show_items, opt_hidden_items_on, ^$uncleared|Kanto/Mt Moon/B2F - Hidden Item Dead End Before Fossils",
                             "show_items, opt_stonesanity_on, ^$uncleared|Kanto/Mt Moon/B2F - Hidden Item Dead End Before Fossils"
+                        ]
+                    },
+                    {
+                        "name": "B2F - Super Nerd",
+                        "chest_unopened_img": "images/trainers/supernerd.png",
+                        "chest_opened_img": "images/trainers/supernerd_done.png",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Mt Moon B2F"
+                        ],
+                        "visibility_rules": [
+                            "show_items, trainersanity, ^$uncleared|Kanto/Mt Moon/B2F - Super Nerd",
+                            "show_items, trainer_713, ^$uncleared|Kanto/Mt Moon/B2F - Super Nerd"
                         ]
                     },
                     {
@@ -10700,7 +10721,7 @@
                             "^$CanReach|Rocket Hideout B1F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Rocket Hideout/B1F - West Item"
+                            "show_items, ^$uncleared|Kanto/Rocket Hideout/B1F - West Item"
                         ]
                     },
                     {
@@ -10780,7 +10801,7 @@
                             "^$CanReach|Rocket Hideout B2F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Rocket Hideout/B2F - Northeast Item"
+                            "show_items, ^$uncleared|Kanto/Rocket Hideout/B2F - Northeast Item"
                         ]
                     },
                     {
@@ -10790,7 +10811,7 @@
                             "^$CanReach|Rocket Hideout B2F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Rocket Hideout/B2F - Northwest Right Item"
+                            "show_items, ^$uncleared|Kanto/Rocket Hideout/B2F - Northwest Right Item"
                         ]
                     },
                     {
@@ -10800,7 +10821,7 @@
                             "^$CanReach|Rocket Hideout B2F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Rocket Hideout/B2F - Southwest Item"
+                            "show_items, ^$uncleared|Kanto/Rocket Hideout/B2F - Southwest Item"
                         ]
                     },
                     {
@@ -10810,8 +10831,7 @@
                             "^$CanReach|Rocket Hideout B2F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_on,opt_stonesanity_on, ^$uncleared|Kanto/Rocket Hideout/B2F - Northwest Left Item",
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Rocket Hideout/B2F - Northwest Left Item"
+                            "show_items, ^$uncleared|Kanto/Rocket Hideout/B2F - Northwest Left Item"
                         ]
                     },
                     {
@@ -10856,7 +10876,7 @@
                             "^$CanReach|Rocket Hideout B3F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Rocket Hideout/B3F - East Item"
+                            "show_items, ^$uncleared|Kanto/Rocket Hideout/B3F - East Item"
                         ]
                     },
                     {
@@ -10876,7 +10896,7 @@
                             "^$CanReach|Rocket Hideout B3F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Rocket Hideout/B3F - Center Item"
+                            "show_items, ^$uncleared|Kanto/Rocket Hideout/B3F - Center Item"
                         ]
                     },
                     {
@@ -10910,7 +10930,7 @@
                             "^$CanReach|Rocket Hideout B4F-NW"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Rocket Hideout/B4F - West Item"
+                            "show_items, ^$uncleared|Kanto/Rocket Hideout/B4F - West Item"
                         ]
                     },
                     {
@@ -10943,7 +10963,7 @@
                             "^$CanReach|Rocket Hideout B4F-NW"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Rocket Hideout/B4F - Northwest Item"
+                            "show_items, ^$uncleared|Kanto/Rocket Hideout/B4F - Northwest Item"
                         ]
                     },
                     {
@@ -10990,7 +11010,7 @@
                             "^$CanReach|Rocket Hideout B1F-S"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Rocket Hideout/B1F - Southwest Item"
+                            "show_items, ^$uncleared|Kanto/Rocket Hideout/B1F - Southwest Item"
                         ]
                     },
                     {
@@ -11064,13 +11084,26 @@
                         ]
                     },
                     {
-                        "name": "B4F - Giovanni Item",
+                        "name": "B4F - Giovanni",
+                        "chest_unopened_img": "images/trainers/giovanni_ow.png",
+                        "chest_opened_img": "images/trainers/giovanni_ow_done.png",
                         "item_count": 1,
                         "access_rules": [
                             "^$CanReach|Rocket Hideout B4F"
                         ],
                         "visibility_rules": [
-                            "show_items, ^$uncleared|Kanto/Rocket Hideout/B4F - Giovanni Item"
+                            "show_items, trainersanity, ^$uncleared|Kanto/Rocket Hideout/B4F - Giovanni",
+                            "show_items, trainer_712, ^$uncleared|Kanto/Rocket Hideout/B4F - Giovanni"
+                        ]
+                    },
+                    {
+                        "name": "B4F - Giovanni Dropped Item",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Rocket Hideout B4F"
+                        ],
+                        "visibility_rules": [
+                            "show_items, ^$uncleared|Kanto/Rocket Hideout/B4F - Giovanni Dropped Item"
                         ]
                     },
                     {
@@ -11090,7 +11123,7 @@
                             "^$CanReach|Rocket Hideout B4F"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Rocket Hideout/B4F - Southwest Item"
+                            "show_items, ^$uncleared|Kanto/Rocket Hideout/B4F - Southwest Item"
                         ]
                     }
                 ],
@@ -13379,7 +13412,7 @@
                             "^$CanReach|S.S. Anne 1F Rooms-Youngster and Lass Room"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/S.S. Anne/1F - Item"
+                            "show_items, ^$uncleared|Kanto/S.S. Anne/1F - Item"
                         ]
                     },
                     {
@@ -13466,7 +13499,7 @@
                             "^$CanReach|S.S. Anne B1F Rooms-Machoke Room"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/S.S. Anne/B1F - Machoke Room Item"
+                            "show_items, ^$uncleared|Kanto/S.S. Anne/B1F - Machoke Room Item"
                         ]
                     },
                     {
@@ -13537,7 +13570,7 @@
                             "^$CanReach|S.S. Anne B1F Rooms-East Single Sailor Room"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/S.S. Anne/B1F - East Single Sailor Room Item"
+                            "show_items, ^$uncleared|Kanto/S.S. Anne/B1F - East Single Sailor Room Item"
                         ]
                     },
                     {
@@ -13571,7 +13604,7 @@
                             "^$CanReach|S.S. Anne B1F Rooms-West Single Sailor Room"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/S.S. Anne/B1F - West Single Sailor Room Item"
+                            "show_items, ^$uncleared|Kanto/S.S. Anne/B1F - West Single Sailor Room Item"
                         ]
                     },
                     {
@@ -13732,6 +13765,19 @@
                         ]
                     },
                     {
+                        "name": "2F - Rival",
+                        "chest_unopened_img": "images/trainers/rival.png",
+                        "chest_opened_img": "images/trainers/rival_done.png",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|S.S. Anne 2F"
+                        ],
+                        "visibility_rules": [
+                            "show_items, trainersanity, ^$uncleared|Kanto/S.S. Anne/2F - Rival",
+                            "show_items, trainer_722, ^$uncleared|Kanto/S.S. Anne/2F - Rival"
+                        ]
+                    },
+                    {
                         "name": "S.S. Anne 3F Stairs                                                                                        ",
                         "hosted_item": "S.S. Anne 3F to S.S. Anne 2F",
                         "clear_as_group": false,
@@ -13832,7 +13878,7 @@
                             "^$CanReach|S.S. Anne 2F Rooms-Fisherman and Gentleman Room"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/S.S. Anne/2F - Fisherman and Gentleman Room Item"
+                            "show_items, ^$uncleared|Kanto/S.S. Anne/2F - Fisherman and Gentleman Room Item"
                         ]
                     },
                     {
@@ -13903,7 +13949,7 @@
                             "^$CanReach|S.S. Anne 2F Rooms-Gentleman and Lass Room"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/S.S. Anne/2F - Gentleman and Lass Room Item"
+                            "show_items, ^$uncleared|Kanto/S.S. Anne/2F - Gentleman and Lass Room Item"
                         ]
                     },
                     {
@@ -15645,7 +15691,7 @@
                             "^$CanReach|Celadon Game Corner, coincase"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Celadon Game Corner/East Gambler's Gift"
+                            "show_items, ^$uncleared|Kanto/Celadon Game Corner/East Gambler's Gift"
                         ]
                     },
                     {
@@ -15665,7 +15711,7 @@
                             "^$CanReach|Celadon Game Corner, coincase"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Celadon Game Corner/Center Gambler's Gift"
+                            "show_items, ^$uncleared|Kanto/Celadon Game Corner/Center Gambler's Gift"
                         ]
                     },
                     {
@@ -15735,7 +15781,7 @@
                             "^$CanReach|Celadon Game Corner, coincase"
                         ],
                         "visibility_rules": [
-                            "show_items, opt_keyonly_off, ^$uncleared|Kanto/Celadon Game Corner/West Gambler's Gift"
+                            "show_items, ^$uncleared|Kanto/Celadon Game Corner/West Gambler's Gift"
                         ]
                     },
                     {
@@ -15756,6 +15802,19 @@
                         ],
                         "visibility_rules": [
                             "show_items, opt_hidden_items_on, ^$uncleared|Kanto/Celadon Game Corner/Hidden Item Near Rumor Man"
+                        ]
+                    },
+                    {
+                        "name": "Rocket",
+                        "chest_unopened_img": "images/trainers/rocket.png",
+                        "chest_opened_img": "images/trainers/rocket_done.png",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Celadon Game Corner"
+                        ],
+                        "visibility_rules": [
+                            "show_items, trainersanity, ^$uncleared|Kanto/Celadon Game Corner/Rocket",
+                            "show_items, trainer_720, ^$uncleared|Kanto/Celadon Game Corner/Rocket"
                         ]
                     },
                     {
@@ -15878,6 +15937,32 @@
                         "hosted_item": "EVENT_BEAT_ROUTE22_RIVAL_1ST_BATTLE_hosted",
                         "visibility_rules": [
                             "show_items, ^$uncleared|Kanto/Route 22/First Rival Fight (Event)|EVENT_BEAT_ROUTE22_RIVAL_1ST_BATTLE_hosted"
+                        ]
+                    },
+                    {
+                        "name": "Rival 1",
+                        "chest_unopened_img": "images/trainers/rival.png",
+                        "chest_opened_img": "images/trainers/rival_done.png",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Route 22, parcel"
+                        ],
+                        "visibility_rules": [
+                            "show_items, trainersanity, ^$uncleared|Kanto/Route 22/Rival 1",
+                            "show_items, trainer_714, ^$uncleared|Kanto/Route 22/Rival 1"
+                        ]
+                    },
+                    {
+                        "name": "Rival 2",
+                        "chest_unopened_img": "images/trainers/rival.png",
+                        "chest_opened_img": "images/trainers/rival_done.png",
+                        "item_count": 1,
+                        "access_rules": [
+                            "^$CanReach|Route 22-F"
+                        ],
+                        "visibility_rules": [
+                            "show_items, trainersanity, ^$uncleared|Kanto/Route 22/Rival 2",
+                            "show_items, trainer_715, ^$uncleared|Kanto/Route 22/Rival 2"
                         ]
                     },
                     {
