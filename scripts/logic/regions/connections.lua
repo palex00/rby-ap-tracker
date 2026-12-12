@@ -29,7 +29,7 @@ local ER_EXTERIOR = {} -- exterior <-> interior: shuffled from Simple up
 local ER_INTERIOR = { interior = true } -- interior <-> interior: shuffled from Full up
 local ER_WARP_TILE = { warp_tile = true } -- Silph Co / Saffron Gym warp tiles: own setting
 local ER_SIMPLE_ON = { interior = true, simple = true } -- Game Corner stairs <-> Rocket Hideout B1F: interior, but Simple shuffles it
-local ER_SIMPLE_OFF = { simple = false } -- Celadon City <-> Game Corner: exterior, but Simple keeps it
+local ER_SIMPLE_OFF = { simple = false } -- Celadon City <-> Game Corner, Indigo Plateau <-> Lobby: exterior, but Simple keeps them
 local ER_FIXED_FULL = { interior = true, fixed = { [3] = true, [4] = true, [5] = true } } -- Player's House stairs / Elite Four chain: always paired vanilla
 local ER_FIXED_SIMPLE = { fixed = { [1] = true } } -- Fuchsia <-> Safari Zone Gate: vanilla in Simple
 local ER_FIXED_SAFARI = { fixed = { [1] = true, [2] = true } } -- Safari Zone's own doors: vanilla in Simple/Interiors, randomly forced (but shown) from Full up
@@ -248,7 +248,7 @@ R["Vermilion Trade House"]:connect_warp(R["Vermilion City"], "Vermilion Trade Ho
 
 -- === Indigo Plateau Lobby ===
 R["Indigo Plateau Lobby"]:connect_one_way(R["Indigo Plateau Lobby-N"], "Indigo Plateau Lobby to Indigo Plateau Lobby-N", elite4)
-R["Indigo Plateau Lobby"]:connect_warp(R["Indigo Plateau"], "Indigo Plateau Lobby to Indigo Plateau", ER_EXTERIOR)
+R["Indigo Plateau Lobby"]:connect_warp(R["Indigo Plateau"], "Indigo Plateau Lobby to Indigo Plateau", ER_SIMPLE_OFF)
 
 -- === Indigo Plateau Lobby-N ===
 R["Indigo Plateau Lobby-N"]:connect_one_way(R["Indigo Plateau Lobby"], "Indigo Plateau Lobby-N to Indigo Plateau Lobby", elite4)
@@ -1114,7 +1114,7 @@ R["Route 25"]:connect_warp(R["Bill's House"], "Route 25 to Bill's House", ER_EXT
 
 -- === Indigo Plateau ===
 R["Indigo Plateau"]:connect_one_way(R["Route 23-N"], "Indigo Plateau to Route 23-N")
-R["Indigo Plateau"]:connect_warp(R["Indigo Plateau Lobby"], "Indigo Plateau to Indigo Plateau Lobby", ER_EXTERIOR)
+R["Indigo Plateau"]:connect_warp(R["Indigo Plateau Lobby"], "Indigo Plateau to Indigo Plateau Lobby", ER_SIMPLE_OFF)
 
 -- === Saffron City ===
 R["Saffron City"]:connect_one_way(R["Route 5-S"], "Saffron City to Route 5-S")
