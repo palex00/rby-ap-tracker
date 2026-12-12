@@ -225,7 +225,7 @@ function elite4()
     local enough_dex
     
     if pokedex_required > 0 then
-        enough_dex = ((pokedex_count() >= pokedex_required) and Tracker:FindObjectForCode("pokedex").Active == true)
+        enough_dex = pokedex_count() >= pokedex_required and max(has('pokedex'), has('opt_dex_required_off')) > 0
     else
         enough_dex = true
     end
