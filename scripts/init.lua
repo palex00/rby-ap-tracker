@@ -2,7 +2,7 @@ ENABLE_DEBUG_LOG = false
 -- get current variant
 local variant = Tracker.ActiveVariantUID
 
-print("-- Pokemon Red/Blue Archipelago Tracker --")
+print("-- Pokemon Red/Blue/Yellow Archipelago Tracker --")
 print("Loaded variant: ", variant)
 if ENABLE_DEBUG_LOG then
     print("Debug logging is enabled!")

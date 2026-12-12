@@ -12,7 +12,7 @@
                         "type": "tabbed",
                         "tabs": [
                             {
-                                "title": "This tracker is for Pokemon Red/Blue",
+                                "title": "This tracker is for Pokemon Red/Blue/Yellow",
                                 "content": {
                                     "type": "map",
                                     "maps": [

@@ -9005,7 +9005,7 @@
                         "item_count": 7,
                         "clear_as_group": false,
                         "visibility_rules": [
-                            "opt_encounter_one, opt_game_version_blue, show_encounters, ^$uncleared|Kanto/Pokemon Mansion/3F Pokémon 1:1 (Blue)"
+                            "opt_encounter_one, game_blue, show_encounters, ^$uncleared|Kanto/Pokemon Mansion/3F Pokémon 1:1 (Blue)"
                         ],
                         "access_rules": [
                             "^$CanReach|Pokemon Mansion 3F-Wild"
@@ -9018,7 +9018,7 @@
                         "item_count": 6,
                         "clear_as_group": false,
                         "visibility_rules": [
-                            "opt_encounter_one, opt_game_version_red, show_encounters, ^$uncleared|Kanto/Pokemon Mansion/3F Pokémon 1:1 (Red)"
+                            "opt_encounter_one, game_red, show_encounters, ^$uncleared|Kanto/Pokemon Mansion/3F Pokémon 1:1 (Red)"
                         ],
                         "access_rules": [
                             "^$CanReach|Pokemon Mansion 3F-Wild"
@@ -9178,7 +9178,7 @@
                         "item_count": 7,
                         "clear_as_group": false,
                         "visibility_rules": [
-                            "opt_encounter_one, opt_game_version_blue, show_encounters, ^$uncleared|Kanto/Pokemon Mansion/B1F Pokémon 1:1 (Blue)"
+                            "opt_encounter_one, game_blue, show_encounters, ^$uncleared|Kanto/Pokemon Mansion/B1F Pokémon 1:1 (Blue)"
                         ],
                         "access_rules": [
                             "^$CanReach|Pokemon Mansion B1F"
@@ -9191,7 +9191,7 @@
                         "item_count": 6,
                         "clear_as_group": false,
                         "visibility_rules": [
-                            "opt_encounter_one, opt_game_version_red, show_encounters, ^$uncleared|Kanto/Pokemon Mansion/B1F Pokémon 1:1 (Red)"
+                            "opt_encounter_one, game_red, show_encounters, ^$uncleared|Kanto/Pokemon Mansion/B1F Pokémon 1:1 (Red)"
                         ],
                         "access_rules": [
                             "^$CanReach|Pokemon Mansion B1F"

@@ -8,6 +8,14 @@
             "content": [
                 {
                     "type": "group",
+                    "header": "Logic",
+                    "content": {
+                        "type": "layout",
+                        "key": "logic_grid"
+                    }
+                },
+                {
+                    "type": "group",
                     "header": "Pokédex Related",
                     "content": {
                         "type": "layout",
@@ -28,14 +36,6 @@
                     "content": {
                         "type": "layout",
                         "key": "sanity_grid"
-                    }
-                },
-                {
-                    "type": "group",
-                    "header": "Logic",
-                    "content": {
-                        "type": "layout",
-                        "key": "logic_grid"
                     }
                 },
                 {
@@ -126,6 +126,7 @@
         "h_alignment": "left",
         "rows": [
             [
+                        "opt_game",
                         "opt_itemfinder",
                         "opt_bike_skips",
                         "opt_pokedoll_skip",

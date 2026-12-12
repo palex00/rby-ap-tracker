@@ -9,6 +9,13 @@ LOCAL_ITEMS = {}
 GLOBAL_ITEMS = {}
 STORE_STONES = { "leafstone", "thunderstone", "waterstone", "firestone" }
 
+-- stages of opt_game
+GAME_STAGES = {
+    ["Pokemon Red"] = 0,
+    ["Pokemon Blue"] = 1,
+    ["Pokemon Yellow"] = 2
+}
+
 function onClear(slot_data)
 
     print("Contents of slot_data:")
@@ -22,7 +29,7 @@ function onClear(slot_data)
     -- V7 has a game per version, Core has no gen_seed
     local game = Archipelago:GetPlayerGame(PLAYER_ID)
     local apworld = nil
-    if game == "Pokemon Red" or game == "Pokemon Blue" or game == "Pokemon Yellow" then
+    if GAME_STAGES[game] then
         apworld = "v7"
     elseif game == "Pokemon Red and Blue" then
         apworld = slot_data["gen_seed"] == nil and "core" or "v6"
@@ -36,6 +43,7 @@ function onClear(slot_data)
         return
     end
     load_layout("tracker_default", "layouts/tracker.json")
+    Tracker:FindObjectForCode("opt_game").CurrentStage = GAME_STAGES[game]
 
     -- without stonesanity the store stones are marked by hand, so they are kept per slot
     local stones = {}
@@ -111,12 +119,6 @@ function onClear(slot_data)
         elseif AMOUNT_CODES[k] then
             --print("Setting "..k.." to "..v)
             Tracker:FindObjectForCode(AMOUNT_CODES[k]).AcquiredCount = v
-        elseif k == "game_version" then
-            if v == 0 then
-                Tracker:FindObjectForCode("opt_game_version").CurrentStage = 1
-            elseif v == 1 then
-                Tracker:FindObjectForCode("opt_game_version").CurrentStage = 2
-            end
         elseif IGNORED_CODES[k] then
             --print("Ignored slot_data: "..k)
         else
