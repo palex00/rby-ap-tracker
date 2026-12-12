@@ -9,7 +9,8 @@ end
 
 -- returns int of # of key items
 function key_items_count()
-    return Tracker:ProviderCountForCode('keyitem')
+    -- the progressive card key's stages don't provide keyitem
+    return Tracker:ProviderCountForCode('keyitem') + Tracker:FindObjectForCode("cardkey_progressive").CurrentStage
 end
 
 -- returns int of # of pokemon caught
