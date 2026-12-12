@@ -53,6 +53,8 @@ Tracker:AddItems("items/route.json")
 Tracker:AddMaps("maps/maps.json")
 Tracker:AddMaps("maps/maps_boulder_vanilla.json")
 Tracker:AddMaps("maps/maps_extrakey_vanilla.json")
+Tracker:AddMaps("maps/not_rb.json")
+Tracker:AddMaps("maps/versionmismatch.json")
 
 -- Locations
 Tracker:AddLocations("locations/locations.json")
