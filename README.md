@@ -4,9 +4,16 @@
 
 This is a tracker package for Poptracker. It features auto-tracking with Archipelago.
 
+## Compatibility Chart
+apworld | pack version
+:-------------------------:|:-------------------------:
+V7 (RBY)   | 5.X.X
+V6   | 4.X.X
+Core (included in Archipelago)   | 3.X.X
+
 ## Installation
 
-Just download the latest release and put it in your packs folder.
+Download the latest release that matches your apworld (see the chart above) and put it in your packs folder.
 This will auto-update with every new release I put out!
 
 ## Explanations
