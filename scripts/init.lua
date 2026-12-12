@@ -74,6 +74,7 @@ Tracker:AddLayouts("layouts/eventgrid.json")
 Tracker:AddLayouts("layouts/tracker.json")
 Tracker:AddLayouts("layouts/settings.json")
 Tracker:AddLayouts("layouts/settings_quick.json")
+Tracker:AddLayouts("layouts/submaps_rb.json")
 Tracker:AddLayouts("layouts/submaps.json")
 Tracker:AddLayouts("layouts/routing.json")
 Tracker:AddLayouts("layouts/tabs_meta.json")
@@ -91,6 +92,7 @@ ScriptHost:AddWatchForCode("opt_extra_key_items", "opt_extra_key_items", toggle_
 ScriptHost:AddWatchForCode("opt_tea", "opt_tea", toggle_maingrid)
 
 -- Adds Watches for Option Toggles
+ScriptHost:AddWatchForCode("opt_game_maps", "opt_game", toggle_game_maps)
 ScriptHost:AddWatchForCode("colormap", "colormap", toggle_grayscale)
 ScriptHost:AddWatchForCode("colormap2", "colormap", toggle_boulders)
 ScriptHost:AddWatchForCode("splitmap", "splitmap", toggle_splitmap)

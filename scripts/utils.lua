@@ -233,6 +233,7 @@ LOADED_LAYOUTS = {
     tabbed_maps = "layouts/tabs_single.json",
     tabs_meta = "layouts/tabs_meta.json",
     tabs_submaps = "layouts/tabs_submaps.json",
+    submaps_game = "layouts/submaps_rb.json",
 }
 function load_layout(key, path)
     if LOADED_LAYOUTS[key] ~= path then
@@ -317,13 +318,33 @@ function toggle_maingrid()
     end
 end
 
+-- Yellow has its own map images, same file names
+function map_path(file)
+    local folder = Tracker:ProviderCountForCode("game_yellow") > 0 and "maps/yellow/" or "maps/"
+    return folder .. file .. ".json"
+end
+
+LOADED_YELLOW = false
+function toggle_game_maps()
+    local yellow = Tracker:ProviderCountForCode("game_yellow") > 0
+    if yellow == LOADED_YELLOW then
+        return
+    end
+    LOADED_YELLOW = yellow
+    -- maps first, the layout needs Yellow's extra ones
+    toggle_grayscale()
+    toggle_boulders()
+    toggle_extra_key_items()
+    load_layout("submaps_game", yellow and "layouts/submaps_yellow.json" or "layouts/submaps_rb.json")
+end
+
 function toggle_grayscale()
     local bw = Tracker:FindObjectForCode("colormap").CurrentStage == 1
 
     if not bw then
-        Tracker:AddMaps("maps/maps.json")
+        Tracker:AddMaps(map_path("maps"))
     elseif bw then
-        Tracker:AddMaps("maps/maps_bw.json")
+        Tracker:AddMaps(map_path("maps_bw"))
     else
         print("Oh Oh.")
     end
@@ -334,7 +355,7 @@ end
 function toggle_encounter_map()
     local bw = Tracker:FindObjectForCode("colormap").CurrentStage == 1
     local shown = Tracker:ProviderCountForCode("show_encounters") > 0
-    Tracker:AddMaps("maps/overworld" .. (bw and "_bw" or "") .. (shown and "_encounters" or "") .. ".json")
+    Tracker:AddMaps(map_path("overworld" .. (bw and "_bw" or "") .. (shown and "_encounters" or "")))
 end
 
 function toggle_boulders()
@@ -342,13 +363,13 @@ function toggle_boulders()
     local bw = Tracker:FindObjectForCode("colormap").CurrentStage == 1
 
     if not bw and not boulders then
-        Tracker:AddMaps("maps/maps_boulder_vanilla.json")
+        Tracker:AddMaps(map_path("maps_boulder_vanilla"))
     elseif bw and not boulders then
-        Tracker:AddMaps("maps/maps_bw_boulder_vanilla.json")
+        Tracker:AddMaps(map_path("maps_bw_boulder_vanilla"))
     elseif not bw and boulders then
-        Tracker:AddMaps("maps/maps_boulder.json")
+        Tracker:AddMaps(map_path("maps_boulder"))
     elseif bw and boulders then
-        Tracker:AddMaps("maps/maps_bw_boulder.json")
+        Tracker:AddMaps(map_path("maps_bw_boulder"))
     else
         print("Oh Oh.")
     end
@@ -359,13 +380,13 @@ function toggle_extra_key_items()
     local bw = Tracker:FindObjectForCode("colormap").CurrentStage == 1
 
     if not bw and not extra_key then
-        Tracker:AddMaps("maps/maps_extrakey_vanilla.json")
+        Tracker:AddMaps(map_path("maps_extrakey_vanilla"))
     elseif bw and not extra_key then
-        Tracker:AddMaps("maps/maps_bw_extrakey_vanilla.json")
+        Tracker:AddMaps(map_path("maps_bw_extrakey_vanilla"))
     elseif not bw and extra_key then
-        Tracker:AddMaps("maps/maps_extrakey.json")
+        Tracker:AddMaps(map_path("maps_extrakey"))
     elseif bw and extra_key then
-        Tracker:AddMaps("maps/maps_bw_extrakey.json")
+        Tracker:AddMaps(map_path("maps_bw_extrakey"))
     else
         print("Oh Oh.")
     end
