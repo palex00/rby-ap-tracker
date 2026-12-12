@@ -708,7 +708,7 @@
                     },
                     {
                         "name": "Pokémon 1:1",
-                        "item_count": 3,
+                        "item_count": 4,
                         "access_rules": [
                             "^$CanReach|Route 12-Grass"
                         ],
@@ -8993,11 +8993,24 @@
                         ]
                     },
                     {
-                        "name": "3F Pokémon 1:1",
+                        "name": "3F Pokémon 1:1 (Blue)",
+                        "item_count": 7,
+                        "clear_as_group": false,
+                        "visibility_rules": [
+                            "opt_encounter_one, opt_game_version_blue, show_encounters, ^$uncleared|Kanto/Pokemon Mansion/3F Pokémon 1:1 (Blue)"
+                        ],
+                        "access_rules": [
+                            "^$CanReach|Pokemon Mansion 3F-Wild"
+                        ],
+                        "chest_unopened_img": "images/items/pokedex.png",
+                        "chest_opened_img": "images/items/pokedex_done.png"
+                    },
+                    {
+                        "name": "3F Pokémon 1:1 (Red)",
                         "item_count": 6,
                         "clear_as_group": false,
                         "visibility_rules": [
-                            "opt_encounter_one, show_encounters, ^$uncleared|Kanto/Pokemon Mansion/3F Pokémon 1:1"
+                            "opt_encounter_one, opt_game_version_red, show_encounters, ^$uncleared|Kanto/Pokemon Mansion/3F Pokémon 1:1 (Red)"
                         ],
                         "access_rules": [
                             "^$CanReach|Pokemon Mansion 3F-Wild"
