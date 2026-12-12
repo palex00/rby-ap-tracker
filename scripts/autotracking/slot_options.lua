@@ -20,6 +20,7 @@ STAGE_CODES = {
     bicycle_gate_skips = "opt_bike_skips",
     stonesanity = "opt_stonesanity",
     dark_rock_tunnel_logic = "opt_dark_rock_tunnel",
+    randomize_rock_tunnel = "opt_rock_tunnel", -- not sent by V6 yet
     require_pokedex = "opt_dex_required",
     area_1_to_1_mapping = "opt_encounter",
     split_card_key = "opt_cardkey",
@@ -51,9 +52,9 @@ IGNORED_CODES = {
     secondary_type_chance = "",
     gen_seed = "",
     region_seed = "",
-    rock_tunnel_seed = "",
     
     -- Special handling for these
+    rock_tunnel_seed = "",
     door_shuffle = "",
     warp_tile_shuffle = "",
     old_man = "",

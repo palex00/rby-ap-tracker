@@ -28,6 +28,7 @@ ScriptHost:LoadScript("scripts/custom_items.lua")
 --   * Location-specific rules (hidden items, Coin Case, ...) are ANDed in the location JSON.
 ScriptHost:LoadScript("scripts/logic/logic_helpers.lua")
 ScriptHost:LoadScript("scripts/logic/canreach.lua")
+ScriptHost:LoadScript("scripts/logic/rock_tunnel.lua")
 ScriptHost:LoadScript("scripts/logic/regions/region_definitions.lua")
 ScriptHost:LoadScript("scripts/logic/regions/connections.lua")
 
@@ -105,6 +106,7 @@ ScriptHost:AddWatchForCode("er_doors_tabs", "er_doors", toggle_splitmap)
 ScriptHost:AddWatchForCode("er_warp_tiles_tabs", "er_warp_tiles", toggle_splitmap)
 ScriptHost:AddWatchForCode("er_warp_tiles_layout", "er_warp_tiles", toggle_quick_settings)
 ScriptHost:AddWatchForCode("routing_tab", "routing_tab", toggle_splitmap)
+ScriptHost:AddWatchForCode("opt_rock_tunnel", "opt_rock_tunnel", RefreshRockTunnel)
 RefreshERSettings()
 
 initialize_watch_items()

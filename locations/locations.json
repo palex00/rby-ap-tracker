@@ -11167,7 +11167,7 @@
                         "chest_opened_img": "images/trainers/pokemaniac_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel 1F-NE"
+                            "^$RockTunnelCheck|Rock Tunnel 1F - PokeManiac"
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/1F - PokeManiac",
@@ -11202,7 +11202,7 @@
                         "chest_opened_img": "images/trainers/pokemaniac_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel B1F-E"
+                            "^$RockTunnelCheck|Rock Tunnel B1F - PokeManiac 1"
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/B1F - PokeManiac 1",
@@ -11215,7 +11215,7 @@
                         "chest_opened_img": "images/trainers/jrtrainerf_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel B1F-E"
+                            "^$RockTunnelCheck|Rock Tunnel B1F - Jr. Trainer F 1"
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/B1F - Jr. Trainer F 1",
@@ -11228,7 +11228,7 @@
                         "chest_opened_img": "images/trainers/pokemaniac_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel B1F-E"
+                            "^$RockTunnelCheck|Rock Tunnel B1F - PokeManiac 2"
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/B1F - PokeManiac 2",
@@ -11239,7 +11239,7 @@
                         "name": "B1F - Southwest Item",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel B1F-E"
+                            "^$RockTunnelCheck|Rock Tunnel B1F - Southwest Item"
                         ],
                         "visibility_rules": [
                             "show_items, opt_extra_key_items_on, ^$uncleared|Kanto/Rock Tunnel/B1F - Southwest Item"
@@ -11251,7 +11251,7 @@
                         "chest_opened_img": "images/trainers/hiker_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel B1F-E"
+                            "^$RockTunnelCheck|Rock Tunnel B1F - Hiker 2"
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/B1F - Hiker 2",
@@ -11264,7 +11264,7 @@
                         "chest_opened_img": "images/trainers/hiker_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel B1F-E"
+                            "^$RockTunnelCheck|Rock Tunnel B1F - Hiker 1"
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/B1F - Hiker 1",
@@ -11299,7 +11299,7 @@
                         "chest_opened_img": "images/trainers/hiker_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel 1F-NW"
+                            "^$RockTunnelCheck|Rock Tunnel 1F - Hiker 1"
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/1F - Hiker 1",
@@ -11312,7 +11312,7 @@
                         "chest_opened_img": "images/trainers/hiker_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel 1F-NW"
+                            "^$RockTunnelCheck|Rock Tunnel 1F - Hiker 2"
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/1F - Hiker 2",
@@ -11325,7 +11325,7 @@
                         "chest_opened_img": "images/trainers/hiker_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel 1F-NW"
+                            "^$RockTunnelCheck|Rock Tunnel 1F - Hiker 3"
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/1F - Hiker 3",
@@ -11360,7 +11360,7 @@
                         "chest_opened_img": "images/trainers/jrtrainerf_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel B1F-W"
+                            "^$RockTunnelCheck|Rock Tunnel B1F - Jr. Trainer F 2"
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/B1F - Jr. Trainer F 2",
@@ -11371,7 +11371,7 @@
                         "name": "B1F - North Item",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel B1F-W"
+                            "^$RockTunnelCheck|Rock Tunnel B1F - North Item"
                         ],
                         "visibility_rules": [
                             "show_items, opt_extra_key_items_on, ^$uncleared|Kanto/Rock Tunnel/B1F - North Item"
@@ -11383,7 +11383,7 @@
                         "chest_opened_img": "images/trainers/hiker_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel B1F-W"
+                            "^$RockTunnelCheck|Rock Tunnel B1F - Hiker 3"
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/B1F - Hiker 3",
@@ -11396,7 +11396,7 @@
                         "chest_opened_img": "images/trainers/pokemaniac_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel B1F-W"
+                            "^$RockTunnelCheck|Rock Tunnel B1F - PokeManiac 3"
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/B1F - PokeManiac 3",
@@ -11407,7 +11407,7 @@
                         "name": "B1F - Northwest Item",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel B1F-W"
+                            "^$RockTunnelCheck|Rock Tunnel B1F - Northwest Item"
                         ],
                         "visibility_rules": [
                             "show_items, opt_extra_key_items_on, ^$uncleared|Kanto/Rock Tunnel/B1F - Northwest Item"
@@ -11417,7 +11417,7 @@
                         "name": "B1F - West Item",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel B1F-W"
+                            "^$RockTunnelCheck|Rock Tunnel B1F - West Item"
                         ],
                         "visibility_rules": [
                             "show_items, opt_extra_key_items_on, ^$uncleared|Kanto/Rock Tunnel/B1F - West Item"
@@ -11477,7 +11477,7 @@
                         "chest_opened_img": "images/trainers/jrtrainerf_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel 1F-S"
+                            "^$RockTunnelCheck|Rock Tunnel 1F - Jr. Trainer F 1"
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/1F - Jr. Trainer F 1",
@@ -11490,7 +11490,7 @@
                         "chest_opened_img": "images/trainers/jrtrainerf_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel 1F-S"
+                            "^$RockTunnelCheck|Rock Tunnel 1F - Jr. Trainer F 2"
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/1F - Jr. Trainer F 2",
@@ -11503,7 +11503,7 @@
                         "chest_opened_img": "images/trainers/jrtrainerf_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Rock Tunnel 1F-S"
+                            "^$RockTunnelCheck|Rock Tunnel 1F - Jr. Trainer F 3"
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Rock Tunnel/1F - Jr. Trainer F 3",

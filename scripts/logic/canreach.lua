@@ -19,7 +19,7 @@ NAMED_NODES = {}
 NAMED_NODES_KEYS = {}
 
 -- door_shuffle: 0 off, 1 simple, 2 interiors, 3 full, 4 insanity, 5 decoupled
--- Randomize Rock Tunnel isn't in slot_data, its ladders just count as shuffled from Full up.
+-- Rock Tunnel's ladders are shuffled from Full up, its rooms come from rock_tunnel.lua.
 ER_SETTINGS = { door_shuffle = 0, warp_tiles = false }
 
 -- warp token -> token of the door you came out of, owned by er_state.lua

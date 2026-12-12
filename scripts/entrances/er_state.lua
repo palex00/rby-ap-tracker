@@ -73,6 +73,7 @@ function ErState:init()
     self.ItemInstance.Icon = ImageReference:FromPackRelativePath("images/options/er.png")
     self.stamp = nil
     self.pending = nil
+    self.rock_tunnel_seed = nil
     -- earlier slots by stamp, oldest first in slotOrder; the current slot lives in the tracker itself
     self.slots = {}
     self.slotOrder = {}
@@ -157,8 +158,14 @@ function ErState:adoptSeed(stamp, extra)
     return "switched", stored and stored.extra
 end
 
+function ErState:setRockTunnelSeed(seed)
+    self.rock_tunnel_seed = seed
+    RefreshRockTunnel()
+    self:touch()
+end
+
 function ErState:save()
-    return { stamp = self.stamp, links = ER_LINKS, slots = self.slots, slotOrder = self.slotOrder }
+    return { stamp = self.stamp, rock_tunnel_seed = self.rock_tunnel_seed, links = ER_LINKS, slots = self.slots, slotOrder = self.slotOrder }
 end
 
 function ErState:load(data)
@@ -166,6 +173,7 @@ function ErState:load(data)
     self.stamp = data.stamp
     self.slots = data.slots or {}
     self.slotOrder = data.slotOrder or {}
+    self:setRockTunnelSeed(data.rock_tunnel_seed)
     setLinks(data.links)
     -- section highlights get restored after the items, clear any left from a pending link
     ScriptHost:AddOnFrameHandler("er stale glow", function()
@@ -258,6 +266,12 @@ function RefreshERSettings()
     ER_SETTINGS.warp_tiles = Tracker:ProviderCountForCode("er_warp_tiles_on") > 0
     CreateShuffledEntrances()
     UpdateEntranceBadges()
+    InvalidateCanReach()
+end
+
+function RefreshRockTunnel()
+    local random = Tracker:ProviderCountForCode("opt_rock_tunnel_random") > 0
+    SetRockTunnelRooms(random and ER_STATE.rock_tunnel_seed or nil)
     InvalidateCanReach()
 end
 

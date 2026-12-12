@@ -46,6 +46,7 @@ function onClear(slot_data)
     end
     local status, stored = ER_STATE:adoptSeed(Archipelago.Seed .. "_" .. TEAM_NUMBER .. "_" .. PLAYER_ID,
         { stones = stones, encounters = GetEncounterMarks() })
+    ER_STATE:setRockTunnelSeed(slot_data["rock_tunnel_seed"])
     if status == "switched" then
         SetEncounterMarks(stored and stored.encounters)
     end

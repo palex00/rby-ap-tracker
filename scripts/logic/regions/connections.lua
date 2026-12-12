@@ -496,53 +496,62 @@ R["Pokemon Mansion 3F-SW"]:connect_warp(R["Pokemon Mansion 2F"], "Pokemon Mansio
 -- === Pokemon Mansion B1F ===
 R["Pokemon Mansion B1F"]:connect_warp(R["Pokemon Mansion 1F-SE"], "Pokemon Mansion B1F to Pokemon Mansion 1F-SE", ER_INTERIOR)
 
+-- === Rock Tunnel ladders and exits <-> rooms ===
+-- which room each one is in can be randomized, so every combination gets an edge and only the current one opens
+for floor, places in pairs({
+    ["1F"] = {
+        rooms = { "NE", "NW", "S" },
+        warps = { "NE 1", "NE 2", "NW 1", "NW 2", "S 1", "S 2" },
+    },
+    B1F = {
+        rooms = { "E", "W" },
+        warps = { "E 1", "E 2", "W 1", "W 2" },
+    },
+}) do
+    for _, warp in ipairs(places.warps) do
+        for _, room in ipairs(places.rooms) do
+            local warp_name = "Rock Tunnel " .. floor .. "-" .. warp
+            local room_name = "Rock Tunnel " .. floor .. "-" .. room
+            local function same_room()
+                return ROCK_TUNNEL_ROOMS[warp_name] == room_name and rock_tunnel() or ACCESS_NONE
+            end
+            R[warp_name]:connect_one_way(R[room_name], warp_name .. " to " .. room_name, same_room)
+            R[room_name]:connect_one_way(R[warp_name], room_name .. " to " .. warp_name, same_room)
+        end
+    end
+end
+
 -- === Rock Tunnel 1F-NE 1 ===
-R["Rock Tunnel 1F-NE 1"]:connect_one_way(R["Rock Tunnel 1F-NE"], "Rock Tunnel 1F-NE 1 to Rock Tunnel 1F-NE", rock_tunnel)
 R["Rock Tunnel 1F-NE 1"]:connect_warp(R["Route 10-N"], "Rock Tunnel 1F-NE 1 to Route 10-N", ER_EXTERIOR)
 
 -- === Rock Tunnel 1F-NE 2 ===
-R["Rock Tunnel 1F-NE 2"]:connect_one_way(R["Rock Tunnel 1F-NE"], "Rock Tunnel 1F-NE 2 to Rock Tunnel 1F-NE", rock_tunnel)
 R["Rock Tunnel 1F-NE 2"]:connect_warp(R["Rock Tunnel B1F-E 1"], "Rock Tunnel 1F-NE 2 to Rock Tunnel B1F-E 1", ER_INTERIOR)
 
 -- === Rock Tunnel 1F-NW 1 ===
-R["Rock Tunnel 1F-NW 1"]:connect_one_way(R["Rock Tunnel 1F-NW"], "Rock Tunnel 1F-NW 1 to Rock Tunnel 1F-NW", rock_tunnel)
 R["Rock Tunnel 1F-NW 1"]:connect_warp(R["Rock Tunnel B1F-E 2"], "Rock Tunnel 1F-NW 1 to Rock Tunnel B1F-E 2", ER_INTERIOR)
 
 -- === Rock Tunnel 1F-NW 2 ===
-R["Rock Tunnel 1F-NW 2"]:connect_one_way(R["Rock Tunnel 1F-NW"], "Rock Tunnel 1F-NW 2 to Rock Tunnel 1F-NW", rock_tunnel)
 R["Rock Tunnel 1F-NW 2"]:connect_warp(R["Rock Tunnel B1F-W 1"], "Rock Tunnel 1F-NW 2 to Rock Tunnel B1F-W 1", ER_INTERIOR)
 
 -- === Rock Tunnel 1F-S 1 ===
-R["Rock Tunnel 1F-S 1"]:connect_one_way(R["Rock Tunnel 1F-S"], "Rock Tunnel 1F-S 1 to Rock Tunnel 1F-S", rock_tunnel)
 R["Rock Tunnel 1F-S 1"]:connect_warp(R["Route 10-S"], "Rock Tunnel 1F-S 1 to Route 10-S", ER_EXTERIOR)
 
 -- === Rock Tunnel 1F-S 2 ===
-R["Rock Tunnel 1F-S 2"]:connect_one_way(R["Rock Tunnel 1F-S"], "Rock Tunnel 1F-S 2 to Rock Tunnel 1F-S", rock_tunnel)
 R["Rock Tunnel 1F-S 2"]:connect_warp(R["Rock Tunnel B1F-W 2"], "Rock Tunnel 1F-S 2 to Rock Tunnel B1F-W 2", ER_INTERIOR)
 
 -- === Rock Tunnel 1F-NE ===
-R["Rock Tunnel 1F-NE"]:connect_one_way(R["Rock Tunnel 1F-NE 1"], "Rock Tunnel 1F-NE to Rock Tunnel 1F-NE 1", rock_tunnel)
-R["Rock Tunnel 1F-NE"]:connect_one_way(R["Rock Tunnel 1F-NE 2"], "Rock Tunnel 1F-NE to Rock Tunnel 1F-NE 2", rock_tunnel)
 R["Rock Tunnel 1F-NE"]:connect_one_way(R["Rock Tunnel 1F-Wild"], "Rock Tunnel 1F-NE to Rock Tunnel 1F-Wild", rock_tunnel)
 
 -- === Rock Tunnel 1F-NW ===
-R["Rock Tunnel 1F-NW"]:connect_one_way(R["Rock Tunnel 1F-NW 1"], "Rock Tunnel 1F-NW to Rock Tunnel 1F-NW 1", rock_tunnel)
-R["Rock Tunnel 1F-NW"]:connect_one_way(R["Rock Tunnel 1F-NW 2"], "Rock Tunnel 1F-NW to Rock Tunnel 1F-NW 2", rock_tunnel)
 R["Rock Tunnel 1F-NW"]:connect_one_way(R["Rock Tunnel 1F-Wild"], "Rock Tunnel 1F-NW to Rock Tunnel 1F-Wild", rock_tunnel)
 
 -- === Rock Tunnel 1F-S ===
-R["Rock Tunnel 1F-S"]:connect_one_way(R["Rock Tunnel 1F-S 1"], "Rock Tunnel 1F-S to Rock Tunnel 1F-S 1", rock_tunnel)
-R["Rock Tunnel 1F-S"]:connect_one_way(R["Rock Tunnel 1F-S 2"], "Rock Tunnel 1F-S to Rock Tunnel 1F-S 2", rock_tunnel)
 R["Rock Tunnel 1F-S"]:connect_one_way(R["Rock Tunnel 1F-Wild"], "Rock Tunnel 1F-S to Rock Tunnel 1F-Wild", rock_tunnel)
 
 -- === Rock Tunnel B1F-E ===
-R["Rock Tunnel B1F-E"]:connect_one_way(R["Rock Tunnel B1F-E 1"], "Rock Tunnel B1F-E to Rock Tunnel B1F-E 1", rock_tunnel)
-R["Rock Tunnel B1F-E"]:connect_one_way(R["Rock Tunnel B1F-E 2"], "Rock Tunnel B1F-E to Rock Tunnel B1F-E 2", rock_tunnel)
 R["Rock Tunnel B1F-E"]:connect_one_way(R["Rock Tunnel B1F-Wild"], "Rock Tunnel B1F-E to Rock Tunnel B1F-Wild", rock_tunnel)
 
 -- === Rock Tunnel B1F-W ===
-R["Rock Tunnel B1F-W"]:connect_one_way(R["Rock Tunnel B1F-W 1"], "Rock Tunnel B1F-W to Rock Tunnel B1F-W 1", rock_tunnel)
-R["Rock Tunnel B1F-W"]:connect_one_way(R["Rock Tunnel B1F-W 2"], "Rock Tunnel B1F-W to Rock Tunnel B1F-W 2", rock_tunnel)
 R["Rock Tunnel B1F-W"]:connect_one_way(R["Rock Tunnel B1F-Wild"], "Rock Tunnel B1F-W to Rock Tunnel B1F-Wild", rock_tunnel)
 
 -- === Seafoam Islands 1F ===
@@ -759,19 +768,15 @@ R["Cerulean Cave B1F"]:connect_one_way(R["Route 23/Cerulean Cave Fishing"], "Cer
 R["Cerulean Cave B1F"]:connect_warp(R["Cerulean Cave 1F-NW"], "Cerulean Cave B1F to Cerulean Cave 1F-NW", ER_INTERIOR)
 
 -- === Rock Tunnel B1F-E 1 ===
-R["Rock Tunnel B1F-E 1"]:connect_one_way(R["Rock Tunnel B1F-E"], "Rock Tunnel B1F-E 1 to Rock Tunnel B1F-E", rock_tunnel)
 R["Rock Tunnel B1F-E 1"]:connect_warp(R["Rock Tunnel 1F-NE 2"], "Rock Tunnel B1F-E 1 to Rock Tunnel 1F-NE 2", ER_INTERIOR)
 
 -- === Rock Tunnel B1F-E 2 ===
-R["Rock Tunnel B1F-E 2"]:connect_one_way(R["Rock Tunnel B1F-E"], "Rock Tunnel B1F-E 2 to Rock Tunnel B1F-E", rock_tunnel)
 R["Rock Tunnel B1F-E 2"]:connect_warp(R["Rock Tunnel 1F-NW 1"], "Rock Tunnel B1F-E 2 to Rock Tunnel 1F-NW 1", ER_INTERIOR)
 
 -- === Rock Tunnel B1F-W 1 ===
-R["Rock Tunnel B1F-W 1"]:connect_one_way(R["Rock Tunnel B1F-W"], "Rock Tunnel B1F-W 1 to Rock Tunnel B1F-W", rock_tunnel)
 R["Rock Tunnel B1F-W 1"]:connect_warp(R["Rock Tunnel 1F-NW 2"], "Rock Tunnel B1F-W 1 to Rock Tunnel 1F-NW 2", ER_INTERIOR)
 
 -- === Rock Tunnel B1F-W 2 ===
-R["Rock Tunnel B1F-W 2"]:connect_one_way(R["Rock Tunnel B1F-W"], "Rock Tunnel B1F-W 2 to Rock Tunnel B1F-W", rock_tunnel)
 R["Rock Tunnel B1F-W 2"]:connect_warp(R["Rock Tunnel 1F-S 2"], "Rock Tunnel B1F-W 2 to Rock Tunnel 1F-S 2", ER_INTERIOR)
 
 -- === Seafoam Islands B1F ===
