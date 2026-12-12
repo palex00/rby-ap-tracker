@@ -187,7 +187,7 @@ function gyms()
     Tracker:ProviderCountForCode("EVENT_BEAT_MISTY") +
     Tracker:ProviderCountForCode("EVENT_BEAT_LT_SURGE") +
     Tracker:ProviderCountForCode("EVENT_BEAT_ERIKA") +
-    Tracker:ProviderCountForCode("EVENT_BEAT_JANINE") +
+    Tracker:ProviderCountForCode("EVENT_BEAT_KOGA") +
     Tracker:ProviderCountForCode("EVENT_BEAT_SABRINA") +
     Tracker:ProviderCountForCode("EVENT_BEAT_BLAINE") +
     Tracker:ProviderCountForCode("EVENT_BEAT_VIRIDIAN_GYM_GIOVANNI")
