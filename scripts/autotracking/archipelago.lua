@@ -18,6 +18,25 @@ function onClear(slot_data)
     CUR_INDEX = -1
     PLAYER_ID = Archipelago.PlayerNumber or -1
     TEAM_NUMBER = Archipelago.TeamNumber or 0
+
+    -- V7 has a game per version, Core has no gen_seed
+    local game = Archipelago:GetPlayerGame(PLAYER_ID)
+    local apworld = nil
+    if game == "Pokemon Red" or game == "Pokemon Blue" or game == "Pokemon Yellow" then
+        apworld = "v7"
+    elseif game == "Pokemon Red and Blue" then
+        apworld = slot_data["gen_seed"] == nil and "core" or "v6"
+    end
+    if not apworld then
+        load_layout("tracker_default", "layouts/not_rb.json")
+        return
+    end
+    if apworld ~= "core" then
+        load_layout("tracker_default", "layouts/versionmismatch.json")
+        return
+    end
+    load_layout("tracker_default", "layouts/tracker.json")
+
     -- without stonesanity the store stones are marked by hand, so they are kept per slot
     local stones = {}
     for _, code in ipairs(STORE_STONES) do
@@ -163,6 +182,9 @@ end
 -- called when a location gets cleared
 function onLocation(location_id, location_name)
     local v = LOCATION_MAPPING[location_id]
+    if not v then
+        return
+    end
 
 	for _, w in ipairs(v) do
 		local obj = Tracker:FindObjectForCode(w)

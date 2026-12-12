@@ -224,12 +224,13 @@ end
 
 -- AddLayouts rebuilds the whole view, so only load on change
 LOADED_LAYOUTS = {
+    tracker_default = "layouts/tracker.json",
     quick_settings = "layouts/settings_quick.json",
     tabbed_maps = "layouts/tabs_single.json",
     tabs_meta = "layouts/tabs_meta.json",
     tabs_submaps = "layouts/tabs_submaps.json",
 }
-local function load_layout(key, path)
+function load_layout(key, path)
     if LOADED_LAYOUTS[key] ~= path then
         LOADED_LAYOUTS[key] = path
         Tracker:AddLayouts(path)
