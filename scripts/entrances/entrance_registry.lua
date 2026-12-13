@@ -142,6 +142,11 @@ ENTRANCE_REGISTRY = {
         tab = {"Cities", "Cerulean City", "City"},
         section = "@Kanto/Cerulean City/Cerulean Trade House Entrance                                                                   ",
     },
+    ["Cerulean City to Cerulean Melanie's House"] = {
+        pretty = "Melanie's House Entrance",
+        tab = {"Cities", "Cerulean City", "City"},
+        section = "@Kanto/Cerulean City/Melanie's House Entrance                                                                            ",
+    },
     ["Cerulean City to Cerulean Pokemon Center"] = {
         pretty = "Cerulean Pokecenter Entrance",
         tab = {"Cities", "Cerulean City", "City"},
@@ -451,6 +456,11 @@ ENTRANCE_REGISTRY = {
         pretty = "Cerulean Trade House Exit",
         tab = {"Cities", "Cerulean City", "Trade House"},
         section = "@Kanto/Cerulean City/Cerulean Trade House Exit                                                                           ",
+    },
+    ["Cerulean Melanie's House to Cerulean City"] = {
+        pretty = "Melanie's House Exit",
+        tab = {"Cities", "Cerulean City", "Melanie's House"},
+        section = "@Kanto/Cerulean City/Melanie's House Exit                                                                                    ",
     },
     ["Cerulean Bicycle Shop to Cerulean City"] = {
         pretty = "Cerulean Bicycle Shop Exit",
@@ -1012,25 +1022,50 @@ ENTRANCE_REGISTRY = {
         tab = {"Cities", "Cerulean City", "Cave", "2F"},
         section = "@Kanto/Cerulean Cave/Cerulean Cave 2F Northeast Ladder                                                            ",
     },
+    ["Cerulean Cave 2F-E to Cerulean Cave 1F-N"] = {
+        pretty = "Cerulean Cave 2F Northeast Ladder",
+        tab = {"Cities", "Cerulean City", "Cave", "2F"},
+        section = "@Kanto/Cerulean Cave/Cerulean Cave 2F Northeast Ladder (Yellow)                                             ",
+    },
     ["Cerulean Cave 2F-E to Cerulean Cave 1F-SE"] = {
         pretty = "Cerulean Cave 2F East Ladder",
         tab = {"Cities", "Cerulean City", "Cave", "2F"},
         section = "@Kanto/Cerulean Cave/Cerulean Cave 2F East Ladder                                                                     ",
+    },
+    ["Cerulean Cave 2F-S to Cerulean Cave 1F-C"] = {
+        pretty = "Cerulean Cave 2F East Ladder",
+        tab = {"Cities", "Cerulean City", "Cave", "2F"},
+        section = "@Kanto/Cerulean Cave/Cerulean Cave 2F East Ladder (Yellow)                                                      ",
     },
     ["Cerulean Cave 2F-W to Cerulean Cave 1F-NW"] = {
         pretty = "Cerulean Cave 2F Northwest Left Ladder",
         tab = {"Cities", "Cerulean City", "Cave", "2F"},
         section = "@Kanto/Cerulean Cave/Cerulean Cave 2F Northwest Left Ladder                                                   ",
     },
+    ["Cerulean Cave 2F-N to Cerulean Cave 1F-NW"] = {
+        pretty = "Cerulean Cave 2F Northwest Left Ladder",
+        tab = {"Cities", "Cerulean City", "Cave", "2F"},
+        section = "@Kanto/Cerulean Cave/Cerulean Cave 2F Northwest Left Ladder (Yellow)                                     ",
+    },
     ["Cerulean Cave 2F-W to Cerulean Cave 1F-SW"] = {
         pretty = "Cerulean Cave 2F West Ladder",
         tab = {"Cities", "Cerulean City", "Cave", "2F"},
         section = "@Kanto/Cerulean Cave/Cerulean Cave 2F West Ladder                                                                    ",
     },
+    ["Cerulean Cave 2F-S to Cerulean Cave 1F-SW"] = {
+        pretty = "Cerulean Cave 2F West Ladder",
+        tab = {"Cities", "Cerulean City", "Cave", "2F"},
+        section = "@Kanto/Cerulean Cave/Cerulean Cave 2F West Ladder (Yellow)                                                     ",
+    },
     ["Cerulean Cave 2F-N to Cerulean Cave 1F-SW"] = {
         pretty = "Cerulean Cave 2F Center Ladder",
         tab = {"Cities", "Cerulean City", "Cave", "2F"},
         section = "@Kanto/Cerulean Cave/Cerulean Cave 2F Center Ladder                                                                 ",
+    },
+    ["Cerulean Cave 2F-E to Cerulean Cave 1F-C"] = {
+        pretty = "Cerulean Cave 2F Center Ladder",
+        tab = {"Cities", "Cerulean City", "Cave", "2F"},
+        section = "@Kanto/Cerulean Cave/Cerulean Cave 2F Center Ladder (Yellow)                                                  ",
     },
     ["Cerulean Cave 2F-N to Cerulean Cave 1F-N"] = {
         pretty = "Cerulean Cave 2F Northwest Right Ladder",
@@ -1501,6 +1536,11 @@ ENTRANCE_REGISTRY = {
         pretty = "Route 18 Gate 2F Stairs",
         tab = {"Routes", "Route 18", "Gate", "2F"},
         section = "@Kanto/Route 18/Route 18 Gate 2F Stairs                                                                                ",
+    },
+    ["Summer Beach House to Route 19-N"] = {
+        pretty = "Summer Beach House Exit",
+        tab = {"Routes", "Route 19", "Summer Beach House"},
+        section = "@Kanto/Route 19/Summer Beach House Exit                                                                           ",
     },
     ["Mt Moon 1F to Route 4-W"] = {
         pretty = "Mt Moon 1F Main Exit",
@@ -2016,6 +2056,11 @@ ENTRANCE_REGISTRY = {
         pretty = "Route 18 Gate East Entrance",
         tab = {"Routes", "Route 18", "Route"},
         section = "@Kanto/Route 18/Route 18 Gate East Entrance                                                                        ",
+    },
+    ["Route 19-N to Summer Beach House"] = {
+        pretty = "Summer Beach House Entrance",
+        tab = {"Routes", "Route 19", "Route"},
+        section = "@Kanto/Route 19/Summer Beach House Entrance                                                                   ",
     },
     ["Vermilion Pokemon Fan Club to Vermilion City"] = {
         pretty = "Vermilion Pokemon Fan Club Exit",
@@ -2897,10 +2942,20 @@ ENTRANCE_REGISTRY = {
         tab = {"Cities", "Cerulean City", "Cave", "1F"},
         section = "@Kanto/Cerulean Cave/Cerulean Cave 1F East Ladder                                                                     ",
     },
+    ["Cerulean Cave 1F-C to Cerulean Cave 2F-S"] = {
+        pretty = "Cerulean Cave 1F East Ladder",
+        tab = {"Cities", "Cerulean City", "Cave", "1F"},
+        section = "@Kanto/Cerulean Cave/Cerulean Cave 1F East Ladder (Yellow)                                                      ",
+    },
     ["Cerulean Cave 1F-NE to Cerulean Cave 2F-E"] = {
         pretty = "Cerulean Cave 1F Northeast Ladder",
         tab = {"Cities", "Cerulean City", "Cave", "1F"},
         section = "@Kanto/Cerulean Cave/Cerulean Cave 1F Northeast Ladder                                                            ",
+    },
+    ["Cerulean Cave 1F-N to Cerulean Cave 2F-E"] = {
+        pretty = "Cerulean Cave 1F Northeast Ladder",
+        tab = {"Cities", "Cerulean City", "Cave", "1F"},
+        section = "@Kanto/Cerulean Cave/Cerulean Cave 1F Northeast Ladder (Yellow)                                             ",
     },
     ["Cerulean Cave 1F-N to Cerulean Cave 2F-N"] = {
         pretty = "Cerulean Cave 1F Northwest Right Ladder",
@@ -2912,15 +2967,30 @@ ENTRANCE_REGISTRY = {
         tab = {"Cities", "Cerulean City", "Cave", "1F"},
         section = "@Kanto/Cerulean Cave/Cerulean Cave 1F Center Ladder                                                                 ",
     },
+    ["Cerulean Cave 1F-C to Cerulean Cave 2F-E"] = {
+        pretty = "Cerulean Cave 1F Center Ladder",
+        tab = {"Cities", "Cerulean City", "Cave", "1F"},
+        section = "@Kanto/Cerulean Cave/Cerulean Cave 1F Center Ladder (Yellow)                                                  ",
+    },
     ["Cerulean Cave 1F-SW to Cerulean Cave 2F-W"] = {
         pretty = "Cerulean Cave 1F West Lower Ladder",
         tab = {"Cities", "Cerulean City", "Cave", "1F"},
         section = "@Kanto/Cerulean Cave/Cerulean Cave 1F West Lower Ladder                                                         ",
     },
+    ["Cerulean Cave 1F-SW to Cerulean Cave 2F-S"] = {
+        pretty = "Cerulean Cave 1F West Lower Ladder",
+        tab = {"Cities", "Cerulean City", "Cave", "1F"},
+        section = "@Kanto/Cerulean Cave/Cerulean Cave 1F West Lower Ladder (Yellow)                                          ",
+    },
     ["Cerulean Cave 1F-NW to Cerulean Cave 2F-W"] = {
         pretty = "Cerulean Cave 1F Northwest Left Ladder",
         tab = {"Cities", "Cerulean City", "Cave", "1F"},
         section = "@Kanto/Cerulean Cave/Cerulean Cave 1F Northwest Left Ladder                                                   ",
+    },
+    ["Cerulean Cave 1F-NW to Cerulean Cave 2F-N"] = {
+        pretty = "Cerulean Cave 1F Northwest Left Ladder",
+        tab = {"Cities", "Cerulean City", "Cave", "1F"},
+        section = "@Kanto/Cerulean Cave/Cerulean Cave 1F Northwest Left Ladder (Yellow)                                     ",
     },
     ["Cerulean Cave 1F-NW to Cerulean Cave B1F"] = {
         pretty = "Cerulean Cave 1F West Upper Ladder",

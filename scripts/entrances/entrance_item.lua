@@ -187,18 +187,20 @@ function EntranceItem:onMiddleClick()
 end
 
 ENTRANCE_KIND = {}
+local ENTRANCE_EXIT = {}
 function BuildEntranceKinds()
     for _, name in ipairs(NAMED_NODES_KEYS) do
         for _, exit in ipairs(NAMED_NODES[name].exits) do
             if exit[3] then
                 ENTRANCE_KIND[exit[5]] = exit[4]
+                ENTRANCE_EXIT[exit[5]] = exit
             end
         end
     end
 end
 
 function er_shown(token)
-    return WarpShuffled(ENTRANCE_KIND[token])
+    return WarpShuffled(ENTRANCE_KIND[token]) and InGame(ENTRANCE_EXIT[token])
 end
 
 -- PopTracker can't remove items, so this only adds

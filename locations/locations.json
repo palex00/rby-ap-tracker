@@ -2767,6 +2767,17 @@
                         ]
                     },
                     {
+                        "name": "Melanie's House Entrance                                                                            ",
+                        "hosted_item": "Cerulean City to Cerulean Melanie's House",
+                        "clear_as_group": false,
+                        "access_rules": [
+                            "^$CanReach|Cerulean City"
+                        ],
+                        "visibility_rules": [
+                            "show_entrances, $er_shown|Cerulean City to Cerulean Melanie's House"
+                        ]
+                    },
+                    {
                         "name": "Cerulean Badge House Front Entrance                                                        ",
                         "hosted_item": "Cerulean City to Cerulean Badge House",
                         "clear_as_group": false,
@@ -2920,6 +2931,17 @@
                         ],
                         "visibility_rules": [
                             "show_entrances, $er_shown|Cerulean Trade House to Cerulean City"
+                        ]
+                    },
+                    {
+                        "name": "Melanie's House Exit                                                                                    ",
+                        "hosted_item": "Cerulean Melanie's House to Cerulean City",
+                        "clear_as_group": false,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Melanie's House"
+                        ],
+                        "visibility_rules": [
+                            "show_entrances, $er_shown|Cerulean Melanie's House to Cerulean City"
                         ]
                     },
                     {
@@ -8347,6 +8369,17 @@
                         ]
                     },
                     {
+                        "name": "Cerulean Cave 1F East Ladder (Yellow)                                                      ",
+                        "hosted_item": "Cerulean Cave 1F-C to Cerulean Cave 2F-S",
+                        "clear_as_group": false,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave 1F-C"
+                        ],
+                        "visibility_rules": [
+                            "show_entrances, $er_shown|Cerulean Cave 1F-C to Cerulean Cave 2F-S"
+                        ]
+                    },
+                    {
                         "name": "Cerulean Cave 1F Northeast Ladder                                                            ",
                         "hosted_item": "Cerulean Cave 1F-NE to Cerulean Cave 2F-E",
                         "clear_as_group": false,
@@ -8355,6 +8388,17 @@
                         ],
                         "visibility_rules": [
                             "show_entrances, $er_shown|Cerulean Cave 1F-NE to Cerulean Cave 2F-E"
+                        ]
+                    },
+                    {
+                        "name": "Cerulean Cave 1F Northeast Ladder (Yellow)                                             ",
+                        "hosted_item": "Cerulean Cave 1F-N to Cerulean Cave 2F-E",
+                        "clear_as_group": false,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave 1F-N"
+                        ],
+                        "visibility_rules": [
+                            "show_entrances, $er_shown|Cerulean Cave 1F-N to Cerulean Cave 2F-E"
                         ]
                     },
                     {
@@ -8380,6 +8424,17 @@
                         ]
                     },
                     {
+                        "name": "Cerulean Cave 1F Center Ladder (Yellow)                                                  ",
+                        "hosted_item": "Cerulean Cave 1F-C to Cerulean Cave 2F-E",
+                        "clear_as_group": false,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave 1F-C"
+                        ],
+                        "visibility_rules": [
+                            "show_entrances, $er_shown|Cerulean Cave 1F-C to Cerulean Cave 2F-E"
+                        ]
+                    },
+                    {
                         "name": "Cerulean Cave 1F West Lower Ladder                                                         ",
                         "hosted_item": "Cerulean Cave 1F-SW to Cerulean Cave 2F-W",
                         "clear_as_group": false,
@@ -8388,6 +8443,17 @@
                         ],
                         "visibility_rules": [
                             "show_entrances, $er_shown|Cerulean Cave 1F-SW to Cerulean Cave 2F-W"
+                        ]
+                    },
+                    {
+                        "name": "Cerulean Cave 1F West Lower Ladder (Yellow)                                          ",
+                        "hosted_item": "Cerulean Cave 1F-SW to Cerulean Cave 2F-S",
+                        "clear_as_group": false,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave 1F-SW"
+                        ],
+                        "visibility_rules": [
+                            "show_entrances, $er_shown|Cerulean Cave 1F-SW to Cerulean Cave 2F-S"
                         ]
                     },
                     {
@@ -8474,6 +8540,17 @@
                         ]
                     },
                     {
+                        "name": "Cerulean Cave 2F East Ladder (Yellow)                                                      ",
+                        "hosted_item": "Cerulean Cave 2F-S to Cerulean Cave 1F-C",
+                        "clear_as_group": false,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave 2F-S"
+                        ],
+                        "visibility_rules": [
+                            "show_entrances, $er_shown|Cerulean Cave 2F-S to Cerulean Cave 1F-C"
+                        ]
+                    },
+                    {
                         "name": "Cerulean Cave 2F Northeast Ladder                                                            ",
                         "hosted_item": "Cerulean Cave 2F-E to Cerulean Cave 1F-NE",
                         "clear_as_group": false,
@@ -8482,6 +8559,17 @@
                         ],
                         "visibility_rules": [
                             "show_entrances, $er_shown|Cerulean Cave 2F-E to Cerulean Cave 1F-NE"
+                        ]
+                    },
+                    {
+                        "name": "Cerulean Cave 2F Northeast Ladder (Yellow)                                             ",
+                        "hosted_item": "Cerulean Cave 2F-E to Cerulean Cave 1F-N",
+                        "clear_as_group": false,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave 2F-E"
+                        ],
+                        "visibility_rules": [
+                            "show_entrances, $er_shown|Cerulean Cave 2F-E to Cerulean Cave 1F-N"
                         ]
                     },
                     {
@@ -8528,6 +8616,17 @@
                         ]
                     },
                     {
+                        "name": "Cerulean Cave 2F Center Ladder (Yellow)                                                  ",
+                        "hosted_item": "Cerulean Cave 2F-E to Cerulean Cave 1F-C",
+                        "clear_as_group": false,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave 2F-E"
+                        ],
+                        "visibility_rules": [
+                            "show_entrances, $er_shown|Cerulean Cave 2F-E to Cerulean Cave 1F-C"
+                        ]
+                    },
+                    {
                         "name": "2F - North Item",
                         "item_count": 1,
                         "access_rules": [
@@ -8549,6 +8648,17 @@
                         ]
                     },
                     {
+                        "name": "Cerulean Cave 2F West Ladder (Yellow)                                                     ",
+                        "hosted_item": "Cerulean Cave 2F-S to Cerulean Cave 1F-SW",
+                        "clear_as_group": false,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave 2F-S"
+                        ],
+                        "visibility_rules": [
+                            "show_entrances, $er_shown|Cerulean Cave 2F-S to Cerulean Cave 1F-SW"
+                        ]
+                    },
+                    {
                         "name": "Cerulean Cave 2F Northwest Left Ladder                                                   ",
                         "hosted_item": "Cerulean Cave 2F-W to Cerulean Cave 1F-NW",
                         "clear_as_group": false,
@@ -8557,6 +8667,17 @@
                         ],
                         "visibility_rules": [
                             "show_entrances, $er_shown|Cerulean Cave 2F-W to Cerulean Cave 1F-NW"
+                        ]
+                    },
+                    {
+                        "name": "Cerulean Cave 2F Northwest Left Ladder (Yellow)                                     ",
+                        "hosted_item": "Cerulean Cave 2F-N to Cerulean Cave 1F-NW",
+                        "clear_as_group": false,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave 2F-N"
+                        ],
+                        "visibility_rules": [
+                            "show_entrances, $er_shown|Cerulean Cave 2F-N to Cerulean Cave 1F-NW"
                         ]
                     },
                     {
@@ -8637,6 +8758,17 @@
                         ],
                         "visibility_rules": [
                             "show_entrances, $er_shown|Cerulean Cave 1F-NW to Cerulean Cave 2F-W"
+                        ]
+                    },
+                    {
+                        "name": "Cerulean Cave 1F Northwest Left Ladder (Yellow)                                     ",
+                        "hosted_item": "Cerulean Cave 1F-NW to Cerulean Cave 2F-N",
+                        "clear_as_group": false,
+                        "access_rules": [
+                            "^$CanReach|Cerulean Cave 1F-NW"
+                        ],
+                        "visibility_rules": [
+                            "show_entrances, $er_shown|Cerulean Cave 1F-NW to Cerulean Cave 2F-N"
                         ]
                     },
                     {
@@ -15825,6 +15957,28 @@
                 "name": "Route 19",
                 "access_rules": [],
                 "sections": [
+                    {
+                        "name": "Summer Beach House Entrance                                                                   ",
+                        "hosted_item": "Route 19-N to Summer Beach House",
+                        "clear_as_group": false,
+                        "access_rules": [
+                            "^$CanReach|Route 19-N"
+                        ],
+                        "visibility_rules": [
+                            "show_entrances, $er_shown|Route 19-N to Summer Beach House"
+                        ]
+                    },
+                    {
+                        "name": "Summer Beach House Exit                                                                           ",
+                        "hosted_item": "Summer Beach House to Route 19-N",
+                        "clear_as_group": false,
+                        "access_rules": [
+                            "^$CanReach|Summer Beach House"
+                        ],
+                        "visibility_rules": [
+                            "show_entrances, $er_shown|Summer Beach House to Route 19-N"
+                        ]
+                    },
                     {
                         "name": "Swimmer 1",
                         "chest_unopened_img": "images/trainers/swimmer.png",

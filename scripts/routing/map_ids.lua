@@ -64,6 +64,7 @@ MAP_IDS = {
     ["Mt Moon B2F"] = 61,
     ["Cerulean Trashed House"] = 62,
     ["Cerulean Trade House"] = 63,
+    ["Cerulean Melanie's House"] = 63,
     ["Cerulean Pokemon Center"] = 64,
     ["Cerulean Gym"] = 65,
     ["Cerulean Bicycle Shop"] = 66,
@@ -223,4 +224,5 @@ MAP_IDS = {
     ["Indigo Plateau Lorelei's Room"] = 245,
     ["Indigo Plateau Bruno's Room"] = 246,
     ["Indigo Plateau Agatha's Room"] = 247,
+    ["Summer Beach House"] = 248,
 }
