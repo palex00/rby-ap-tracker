@@ -108,7 +108,7 @@ local function findPath(start, finish, level)
     return hops, path
 end
 
-local function mapOf(node)
+function mapOf(node)
     return MAP_IDS[node.name:match("^[^-]*")]
 end
 

@@ -210,6 +210,7 @@ function onMap(value)
         return
     end
     RouteMapEntered(value["data"]["currentMap"])
+    ErMapEntered(value["data"]["currentMap"])
     local stage = Tracker:FindObjectForCode("automap").CurrentStage
     local mapping = ({MAP_MAPPING_ALL, MAP_MAPPING_MOST, MAP_MAPPING_MINIMUM})[stage + 1]
     if mapping then
