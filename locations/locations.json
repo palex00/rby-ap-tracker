@@ -819,6 +819,7 @@
                         "name": "Super Rod Encounters 1:1",
                         "item_count": 2,
                         "access_rules": [
+                            "^$CanReach|Route 12-L, superrod",
                             "^$CanReach|Route 12-N, superrod",
                             "^$CanReach|Route 12-S, superrod"
                         ],
@@ -833,6 +834,7 @@
                         "name": "Super Rod Encounters",
                         "item_count": 4,
                         "access_rules": [
+                            "^$CanReach|Route 12-L, superrod",
                             "^$CanReach|Route 12-N, superrod",
                             "^$CanReach|Route 12-S, superrod"
                         ],
@@ -4942,7 +4944,7 @@
                         "chest_opened_img": "images/trainers/jessiejames_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Silph Co 11F-C"
+                            "^$CanReach|Silph Co 11F-W"
                         ],
                         "visibility_rules": [
                             "show_items, game_yellow, trainersanity, ^$uncleared|Kanto/Silph Co 7F - 11F/11F - Jessie and James",
@@ -10678,7 +10680,7 @@
                         "chest_opened_img": "images/trainers/cooltrainerf_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Victory Road 3F-S"
+                            "^$CanReach|Victory Road 3F"
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Victory Road/3F - Cooltrainer F 1",
@@ -10704,7 +10706,7 @@
                         "chest_opened_img": "images/trainers/cooltrainerf_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Victory Road 3F"
+                            "^$CanReach|Victory Road 3F-S"
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Victory Road/3F - Cooltrainer F 2",

@@ -96,7 +96,9 @@ IGNORED_CODES = {
     elite_four_pokedex_condition = "",
     elite_four_pokedex_total = "",
     elite_four_key_items_condition = "",
+    elite_four_key_items_total = "",
     cerulean_cave_key_items_condition = "",
+    cerulean_cave_key_items_total = "",
     extra_badges = "",
     blind_trainers = "",
     trainersanity = ""
@@ -120,21 +122,6 @@ FLAG_EVENT_CODES = {
     "EVENT_BEAT_CHAMPION_RIVAL"
 }
 
--- V6 sends the key item conditions as percentages of the key items in the pool
-function total_key_items(slot_data)
-    local total = 23 -- 19 that always exist + 4 stones
-    if slot_data["extra_key_items"] > 0 then
-        total = total + 4
-    end
-    if slot_data["tea"] > 0 then
-        total = total + 1
-    end
-    if slot_data["exp_all"] > 0 then
-        total = total + 1
-    end
-    return total + (slot_data["split_card_key"] > 0 and 10 or 1)
-end
-
 function get_slot_options(slot_data)  
 
     if slot_data["old_man"] then
@@ -147,10 +134,10 @@ function get_slot_options(slot_data)
 		end
 	end
 
-    if slot_data["elite_four_key_items_condition"] then
+    if slot_data["elite_four_key_items_total"] then
 		local tens = Tracker:FindObjectForCode("e4k_digit1")
 		local ones = Tracker:FindObjectForCode("e4k_digit2")
-		local val = math.floor(total_key_items(slot_data) / 100 * slot_data["elite_four_key_items_condition"])
+		local val = slot_data["elite_four_key_items_total"]
 		if tens and ones then
 			tens.CurrentStage = val // 10
 			ones.CurrentStage = val % 10
@@ -169,10 +156,10 @@ function get_slot_options(slot_data)
 		end
 	end
 
-    if slot_data["cerulean_cave_key_items_condition"] then
+    if slot_data["cerulean_cave_key_items_total"] then
 		local tens = Tracker:FindObjectForCode("ccaveK_digit1")
 		local ones = Tracker:FindObjectForCode("ccaveK_digit2")
-		local val = math.floor(total_key_items(slot_data) / 100 * slot_data["cerulean_cave_key_items_condition"])
+		local val = slot_data["cerulean_cave_key_items_total"]
 		if tens and ones then
 			tens.CurrentStage = val // 10
 			ones.CurrentStage = val % 10
