@@ -3,7 +3,7 @@
 ENTRANCE_CLOSED_ICON = "images/entrances/entrance_unexplored.png"
 ENTRANCE_OPEN_ICON = "images/entrances/entrance_explored.png"
 
--- PopTracker right-aligns the lines of a multi-line overlay, so both lines get padded to the same
+-- PopTracker right-aligns the lines of a multi-line overlay, so all lines get padded to the same
 -- pixel width. Widths are DejaVuSans-Bold at size 10.
 local BADGE_PAD_3 = " "
 local BADGE_PAD_2 = "\226\128\137" -- thin space
@@ -35,9 +35,7 @@ local function badgeWidth(name)
     return total
 end
 
-local function padBadgePair(a, b)
-    local diff = badgeWidth(a) - badgeWidth(b)
-    local n = diff < 0 and -diff or diff
+local function badgePad(n)
     local pad = string.rep(BADGE_PAD_3, math.floor(n / 3))
     local rest = n % 3
     if rest == 2 then
@@ -45,10 +43,7 @@ local function padBadgePair(a, b)
     elseif rest == 1 then
         pad = pad .. BADGE_PAD_1
     end
-    if diff < 0 then
-        return a .. pad, b
-    end
-    return a, b .. pad
+    return pad
 end
 
 EntranceItem = CustomItem:extend()
@@ -64,26 +59,32 @@ end
 function EntranceItem:updateBadge()
     local inst = self.ItemInstance
     local forward = ER_LINKS[self.token]
-    local reverse = ER_REVERSE[self.token]
-    local fwd = forward and ENTRANCE_REGISTRY[forward]
-    local rev = reverse and ENTRANCE_REGISTRY[reverse]
     local ARROW_FWD = "\226\134\146"
     local ARROW_REV = "\226\134\144"
     local ARROW_BOTH = "\226\134\148"
-    local text = ""
-    if fwd and rev then
-        if forward == reverse then
-            text = BADGE_INDENT .. ARROW_BOTH .. fwd.pretty
-        else
-            local f, r = padBadgePair(fwd.pretty, rev.pretty)
-            text = BADGE_INDENT .. ARROW_FWD .. f .. "\n" .. BADGE_INDENT .. ARROW_REV .. r
+    local lines = {}
+    local widest = 0
+    local function add(arrow, token)
+        local row = ENTRANCE_REGISTRY[token]
+        if row then
+            table.insert(lines, { arrow = arrow, name = row.pretty })
+            widest = math.max(widest, badgeWidth(row.pretty))
         end
-    elseif fwd then
-        text = BADGE_INDENT .. ARROW_FWD .. fwd.pretty
-    elseif rev then
-        text = BADGE_INDENT .. ARROW_REV .. rev.pretty
     end
-    inst.BadgeText = text
+    local sources = ErSources(self.token)
+    if forward and sources[1] == forward then
+        add(ARROW_BOTH, forward)
+        table.remove(sources, 1)
+    elseif forward then
+        add(ARROW_FWD, forward)
+    end
+    for _, from in ipairs(sources) do
+        add(ARROW_REV, from)
+    end
+    for i, line in ipairs(lines) do
+        lines[i] = BADGE_INDENT .. line.arrow .. line.name .. badgePad(widest - badgeWidth(line.name))
+    end
+    inst.BadgeText = table.concat(lines, "\n")
     inst.BadgeTextColor = "#abcdef"
     inst:SetOverlayBackground("") -- would cover the icon
     inst:SetOverlayFontSize(10)
@@ -95,7 +96,7 @@ function EntranceItem:updateBadge()
     end
 end
 
--- only the forward side counts, in decoupled the reverse says nothing about this door
+-- only the forward side counts, the doors that lead here say nothing about this one
 function EntranceItem:isLinked()
     return ER_LINKS[self.token] ~= nil
 end
@@ -150,6 +151,8 @@ end
 
 local NAV_TIME = 0
 local NAV_SECONDS = 5
+local NAV_FROM = nil
+local NAV_INDEX = 1
 
 function RemoveEntranceHighlight()
     if os.time() - NAV_TIME < NAV_SECONDS then
@@ -163,16 +166,20 @@ function RemoveEntranceHighlight()
     end
 end
 
+-- clicking the same entrance again goes to the next door that leads here
 function EntranceItem:onMiddleClick()
-    local reverse = ER_REVERSE[self.token]
-    if not reverse then
+    local targets = ErNavTargets(self.token)
+    if #targets == 0 then
         return
     end
-    for _, tab in ipairs(ENTRANCE_REGISTRY[reverse].tab) do
+    NAV_INDEX = NAV_FROM == self and NAV_INDEX % #targets + 1 or 1
+    NAV_FROM = self
+    local token = targets[NAV_INDEX]
+    for _, tab in ipairs(ENTRANCE_REGISTRY[token].tab) do
         Tracker:UiHint("ActivateTab", tab)
     end
     -- link left over from other settings
-    local target = ENTRANCE_ITEMS[reverse]
+    local target = ENTRANCE_ITEMS[token]
     if not target then
         return
     end

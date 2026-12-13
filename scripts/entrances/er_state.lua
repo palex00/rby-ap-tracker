@@ -1,33 +1,86 @@
 -- ER_LINKS[a] = b: going through a, you come out at door b.
 -- Saved in a single LuaItem made at load, since PopTracker only restores into items that already exist.
 
+-- ER_REVERSE[b]: the doors that lead to b, oldest first.
+-- ER_ASSUMED[a]: a's link is only the assumed way back of another link.
 ER_REVERSE = {}
+ER_ASSUMED = {}
+
+-- two exits can share a door, the seeds never have more than that
+local MAX_SOURCES = 2
 
 local function coupled()
     return ER_SETTINGS.door_shuffle ~= 5
 end
 
-local function rebuildReverse()
-    ER_REVERSE = {}
-    for from, to in pairs(ER_LINKS) do
-        ER_REVERSE[to] = from
-    end
+local function setLink(from, to, assumed)
+    ER_LINKS[from] = to
+    ER_ASSUMED[from] = assumed
+    ER_REVERSE[to] = ER_REVERSE[to] or {}
+    table.insert(ER_REVERSE[to], from)
 end
 
-local function unlinkForward(token)
+local function unlink(token)
     local to = ER_LINKS[token]
-    if to then
-        ER_LINKS[token] = nil
-        ER_REVERSE[to] = nil
+    if not to then
+        return
+    end
+    ER_LINKS[token] = nil
+    ER_ASSUMED[token] = nil
+    for i, from in ipairs(ER_REVERSE[to]) do
+        if from == token then
+            table.remove(ER_REVERSE[to], i)
+            break
+        end
     end
 end
 
-local function unlinkReverse(token)
-    local from = ER_REVERSE[token]
-    if from then
-        ER_LINKS[from] = nil
-        ER_REVERSE[token] = nil
+-- doors that lead here, two-way partner first
+function ErSources(token)
+    local sources = {}
+    for _, from in ipairs(ER_REVERSE[token] or {}) do
+        if from == ER_LINKS[token] then
+            table.insert(sources, 1, from)
+        else
+            table.insert(sources, from)
+        end
     end
+    return sources
+end
+
+function ErNavTargets(token)
+    local targets = ErSources(token)
+    if #targets == 0 and coupled() then
+        targets[1] = ER_LINKS[token]
+    end
+    return targets
+end
+
+local function assumeWayBack(token, to)
+    if not ER_LINKS[token] and #ErSources(to) < MAX_SOURCES then
+        setLink(token, to, true)
+    end
+end
+
+-- the door lost its way back, but another one may still lead here
+local function refillWayBack(token)
+    local sources = ErSources(token)
+    if #sources == 1 then
+        assumeWayBack(token, sources[1])
+    end
+end
+
+local function makeRoom(token)
+    local sources = ErSources(token)
+    if #sources < MAX_SOURCES then
+        return
+    end
+    local dropped = sources[1]
+    if dropped == ER_LINKS[token] then
+        dropped = sources[2]
+    end
+    unlink(dropped)
+    refillWayBack(dropped)
 end
 
 local function linksChanged()
@@ -35,27 +88,44 @@ local function linksChanged()
     ER_STATE:touch()
 end
 
+local function linkCoupled(a, b)
+    local old = ER_LINKS[a]
+    if old == b then
+        ER_ASSUMED[a] = nil
+    else
+        unlink(a)
+        if old and ER_LINKS[old] == a and ER_ASSUMED[old] then
+            unlink(old)
+            refillWayBack(old)
+        end
+        makeRoom(b)
+        setLink(a, b)
+    end
+    assumeWayBack(b, a)
+end
+
 function ErLink(a, b)
     if coupled() then
-        unlinkForward(a)
-        unlinkReverse(a)
-        unlinkForward(b)
-        unlinkReverse(b)
-        ER_LINKS[b] = a
-        ER_REVERSE[a] = b
+        linkCoupled(a, b)
     else
-        unlinkForward(a)
-        unlinkReverse(b)
+        unlink(a)
+        for _, from in ipairs(ErSources(b)) do
+            unlink(from)
+        end
+        setLink(a, b)
     end
-    ER_LINKS[a] = b
-    ER_REVERSE[b] = a
     linksChanged()
 end
 
 function ErUnlink(token)
-    unlinkForward(token)
-    if coupled() then
-        unlinkReverse(token)
+    local to = ER_LINKS[token]
+    unlink(token)
+    if to and coupled() then
+        if ER_LINKS[to] == token then
+            unlink(to)
+        end
+        refillWayBack(to)
+        refillWayBack(token)
     end
     linksChanged()
 end
@@ -63,6 +133,7 @@ end
 function ErClearAll()
     ER_LINKS = {}
     ER_REVERSE = {}
+    ER_ASSUMED = {}
     linksChanged()
 end
 
@@ -131,12 +202,27 @@ function ErState:rememberSlot(stamp, data)
     end
 end
 
-local function setLinks(links)
+-- saves from before ER_ASSUMED: both sides of a pair count as assumed
+local function setLinks(links, assumed)
+    links = links or {}
     ER_LINKS = {}
-    for from, to in pairs(links or {}) do
-        ER_LINKS[from] = to
+    ER_REVERSE = {}
+    ER_ASSUMED = {}
+    local tokens = {}
+    for from in pairs(links) do
+        table.insert(tokens, from)
     end
-    rebuildReverse()
+    table.sort(tokens)
+    for _, from in ipairs(tokens) do
+        local to = links[from]
+        local guess
+        if assumed then
+            guess = assumed[from]
+        else
+            guess = links[to] == from or nil
+        end
+        setLink(from, to, guess)
+    end
     linksChanged()
 end
 
@@ -151,10 +237,10 @@ function ErState:adoptSeed(stamp, extra)
         return "same"
     end
     self:setPending(nil)
-    self:rememberSlot(old, { links = ER_LINKS, extra = extra })
+    self:rememberSlot(old, { links = ER_LINKS, assumed = ER_ASSUMED, extra = extra })
     local stored = self.slots[stamp]
     self:forgetSlot(stamp)
-    setLinks(stored and stored.links)
+    setLinks(stored and stored.links, stored and stored.assumed)
     return "switched", stored and stored.extra
 end
 
@@ -165,7 +251,7 @@ function ErState:setRockTunnelSeed(seed)
 end
 
 function ErState:save()
-    return { stamp = self.stamp, rock_tunnel_seed = self.rock_tunnel_seed, links = ER_LINKS, slots = self.slots, slotOrder = self.slotOrder }
+    return { stamp = self.stamp, rock_tunnel_seed = self.rock_tunnel_seed, links = ER_LINKS, assumed = ER_ASSUMED, slots = self.slots, slotOrder = self.slotOrder }
 end
 
 function ErState:load(data)
@@ -174,7 +260,7 @@ function ErState:load(data)
     self.slots = data.slots or {}
     self.slotOrder = data.slotOrder or {}
     self:setRockTunnelSeed(data.rock_tunnel_seed)
-    setLinks(data.links)
+    setLinks(data.links, data.assumed)
     -- section highlights get restored after the items, clear any left from a pending link
     ScriptHost:AddOnFrameHandler("er stale glow", function()
         ScriptHost:RemoveOnFrameHandler("er stale glow")
