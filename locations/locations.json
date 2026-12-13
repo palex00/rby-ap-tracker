@@ -17705,7 +17705,7 @@
                         "chest_opened_img": "images/trainers/rival_done.png",
                         "item_count": 1,
                         "access_rules": [
-                            "^$CanReach|Route 22, parcel"
+                            "^$CanReach|Route 22, EVENT_OAK_GOT_PARCEL"
                         ],
                         "visibility_rules": [
                             "show_items, trainersanity, ^$uncleared|Kanto/Route 22/Rival 1",
