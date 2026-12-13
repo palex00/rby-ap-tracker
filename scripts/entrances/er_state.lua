@@ -276,6 +276,28 @@ function ErClickEntrance(item)
     end
 end
 
+local function onlyEntrance(map)
+    local only = nil
+    for token, item in pairs(ENTRANCE_ITEMS) do
+        if mapOf(NAMED_NODES[item.node]) == map and er_shown(token) then
+            if only then
+                return nil
+            end
+            only = item
+        end
+    end
+    return only
+end
+
+-- going through the pending door finishes the link if the new map has a single entrance
+function ErMapEntered(map)
+    local pending = ER_STATE.pending
+    local item = pending and onlyEntrance(map)
+    if item and item ~= pending then
+        ErClickEntrance(item)
+    end
+end
+
 ErAction = CustomItem:extend()
 
 function ErAction:init(name, code, icon, action)
