@@ -15666,7 +15666,8 @@
                         "name": "Super Rod Encounters 1:1",
                         "item_count": 3,
                         "access_rules": [
-                            "^$CanReach|Route 21, superrod"
+                            "^$CanReach|Route 21, superrod",
+                            "^$CanReach|Cinnabar Island, superrod"
                         ],
                         "clear_as_group": false,
                         "visibility_rules": [
@@ -15679,7 +15680,8 @@
                         "name": "Super Rod Encounters",
                         "item_count": 4,
                         "access_rules": [
-                            "^$CanReach|Route 21, superrod"
+                            "^$CanReach|Route 21, superrod",
+                            "^$CanReach|Cinnabar Island, superrod"
                         ],
                         "clear_as_group": false,
                         "visibility_rules": [
