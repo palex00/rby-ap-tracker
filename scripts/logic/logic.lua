@@ -98,6 +98,10 @@ function aide(route)
 
 end
 
+function aide_scoutable()
+    return access(max(has('pokedex'), has('opt_dex_required_off')), scoutable())
+end
+
 function rt25_item()
     local blind = AccessibilityLevel.SequenceBreak
     if has('opt_blind_trainers_on') == AccessibilityLevel.Normal then
