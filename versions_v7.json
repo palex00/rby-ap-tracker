@@ -1,0 +1,12 @@
+{
+  "versions": [
+    {
+      "package_version": "5.0.0",
+      "download_url": "https://github.com/palex00/rby-ap-tracker/archive/refs/tags/5.0.0.zip",
+      "sha256": "bcedf97cdc20bd17ef39d50a001fd6dc5946fb9ce5f6bdfd44ed6b1de601b335",
+      "changelog": [
+        "Check release notes"
+      ]
+    }
+  ]
+}
