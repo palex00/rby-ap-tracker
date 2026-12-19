@@ -155,7 +155,7 @@ RouteAbortItem = CustomItem:extend()
 
 function RouteAbortItem:init()
     self:createItem("", {"route_abort"})
-    self.ItemInstance.Icon = ImageReference:FromPackRelativePath("images/other/blank.png")
+    self.ItemInstance.Icon = ImageReference:FromPackRelativePath("images/other/blank_wide.png")
     self:show(false)
 end
 
@@ -261,7 +261,7 @@ local function startRouteBlink(hops)
     ScriptHost:AddOnFrameHandler(ROUTE_BLINK_HANDLER, routeBlinkFrame)
 end
 
--- start_tab: tab chain of where the route starts, shown once the route is written
+-- start_tab: tab chain of where the route starts
 function GetRoute(start, finish, start_tab)
     if start == nil or finish == nil then
         return
@@ -297,8 +297,9 @@ function GetRoute(start, finish, start_tab)
         end
         startRouteBlink(hops)
     end
-    Tracker:UiHint("ActivateTab", "Routing")
     for _, tab in ipairs(start_tab or {}) do
         Tracker:UiHint("ActivateTab", tab)
     end
+    -- last, it can share a widget with the maps
+    Tracker:UiHint("ActivateTab", "Routing")
 end

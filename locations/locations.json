@@ -2286,7 +2286,7 @@
                         "item_count": 1,
                         "access_rules": [
                             "^$CanReach|Route 2 Gate, ^$aide|2",
-                            "^$CanReach|Route 2 Gate, {^$scoutable}"
+                            "^$CanReach|Route 2 Gate, {^$aide_scoutable}"
                         ],
                         "visibility_rules": [
                             "show_items, ^$uncleared|Kanto/Route 2/Oak's Aide"
@@ -3621,7 +3621,7 @@
                         "item_count": 1,
                         "access_rules": [
                             "^$CanReach|Route 11 Gate 2F, ^$aide|11",
-                            "^$CanReach|Route 11 Gate 2F, {^$scoutable}"
+                            "^$CanReach|Route 11 Gate 2F, {^$aide_scoutable}"
                         ],
                         "visibility_rules": [
                             "show_items, ^$uncleared|Kanto/Route 11-12 Gatehouse/Oak's Aide"
@@ -5721,7 +5721,7 @@
                         "item_count": 1,
                         "access_rules": [
                             "^$CanReach|Route 15 Gate 2F, ^$aide|15",
-                            "^$CanReach|Route 15 Gate 2F, {^$scoutable}"
+                            "^$CanReach|Route 15 Gate 2F, {^$aide_scoutable}"
                         ],
                         "visibility_rules": [
                             "show_items, ^$uncleared|Kanto/Route 15/Oak's Aide"
@@ -16304,28 +16304,28 @@
                         ]
                     },
                     {
-                        "name": "Super Rod (Route 24/25/Cerulean/Cerulean Gym)",
+                        "name": "Super Rod (Route 24, 25, Cerulean, Cerulean Gym)",
                         "item_count": 3,
                         "chest_unopened_img": "images/items/superrod.png",
                         "chest_opened_img": "images/items/superrod_done.png",
                         "clear_as_group": false,
                         "visibility_rules": [
-                            "opt_encounter_one, show_encounters, ^$uncleared|Kanto/Fishing Is Fun/Super Rod (Route 24/25/Cerulean/Cerulean Gym)",
-                            "opt_encounter_ten, show_encounters, ^$uncleared|Kanto/Fishing Is Fun/Super Rod (Route 24/25/Cerulean/Cerulean Gym)"
+                            "opt_encounter_one, show_encounters, ^$uncleared|Kanto/Fishing Is Fun/Super Rod (Route 24; 25; Cerulean; Cerulean Gym)",
+                            "opt_encounter_ten, show_encounters, ^$uncleared|Kanto/Fishing Is Fun/Super Rod (Route 24; 25; Cerulean; Cerulean Gym)"
                         ],
                         "access_rules": [
                             "^$CanReach|Route 24/25/Cerulean/Cerulean Gym Fishing"
                         ]
                     },
                     {
-                        "name": "Super Rod (Route 6/11/Vermillion/Dock)",
+                        "name": "Super Rod (Route 6, 11, Vermilion, Dock)",
                         "item_count": 2,
                         "chest_unopened_img": "images/items/superrod.png",
                         "chest_opened_img": "images/items/superrod_done.png",
                         "clear_as_group": false,
                         "visibility_rules": [
-                            "opt_encounter_one, show_encounters, ^$uncleared|Kanto/Fishing Is Fun/Super Rod (Route 6/11/Vermillion/Dock)",
-                            "opt_encounter_ten, show_encounters, ^$uncleared|Kanto/Fishing Is Fun/Super Rod (Route 6/11/Vermillion/Dock)"
+                            "opt_encounter_one, show_encounters, ^$uncleared|Kanto/Fishing Is Fun/Super Rod (Route 6; 11; Vermilion; Dock)",
+                            "opt_encounter_ten, show_encounters, ^$uncleared|Kanto/Fishing Is Fun/Super Rod (Route 6; 11; Vermilion; Dock)"
                         ],
                         "access_rules": [
                             "^$CanReach|Route 6/11/Vermilion/Dock Fishing"
@@ -16360,28 +16360,28 @@
                         ]
                     },
                     {
-                        "name": "Super Rod (Route 12/13/17/18)",
+                        "name": "Super Rod (Route 12, 13, 17, 18)",
                         "item_count": 4,
                         "chest_unopened_img": "images/items/superrod.png",
                         "chest_opened_img": "images/items/superrod_done.png",
                         "clear_as_group": false,
                         "visibility_rules": [
-                            "opt_encounter_one, show_encounters, ^$uncleared|Kanto/Fishing Is Fun/Super Rod (Route 12/13/17/18)",
-                            "opt_encounter_ten, show_encounters, ^$uncleared|Kanto/Fishing Is Fun/Super Rod (Route 12/13/17/18)"
+                            "opt_encounter_one, show_encounters, ^$uncleared|Kanto/Fishing Is Fun/Super Rod (Route 12; 13; 17; 18)",
+                            "opt_encounter_ten, show_encounters, ^$uncleared|Kanto/Fishing Is Fun/Super Rod (Route 12; 13; 17; 18)"
                         ],
                         "access_rules": [
                             "^$CanReach|Route 12/13/17/18 Fishing"
                         ]
                     },
                     {
-                        "name": "Super Rod (Route 19/20/21/Cinnabar/Seafoam Island)",
+                        "name": "Super Rod (Route 19, 20, 21, Cinnabar, Seafoam Islands)",
                         "item_count": 4,
                         "chest_unopened_img": "images/items/superrod.png",
                         "chest_opened_img": "images/items/superrod_done.png",
                         "clear_as_group": false,
                         "visibility_rules": [
-                            "opt_encounter_one, show_encounters, ^$uncleared|Kanto/Fishing Is Fun/Super Rod (Route 19/20/21/Cinnabar/Seafoam Island)",
-                            "opt_encounter_ten, show_encounters, ^$uncleared|Kanto/Fishing Is Fun/Super Rod (Route 19/20/21/Cinnabar/Seafoam Island)"
+                            "opt_encounter_one, show_encounters, ^$uncleared|Kanto/Fishing Is Fun/Super Rod (Route 19; 20; 21; Cinnabar; Seafoam Islands)",
+                            "opt_encounter_ten, show_encounters, ^$uncleared|Kanto/Fishing Is Fun/Super Rod (Route 19; 20; 21; Cinnabar; Seafoam Islands)"
                         ],
                         "access_rules": [
                             "^$CanReach|Sea Routes/Cinnabar/Seafoam Fishing"
